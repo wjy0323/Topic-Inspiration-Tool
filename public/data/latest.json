@@ -1,491 +1,493 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-11-30T00:17:30+08:00",
+  "generated_at": "2026-12-01T04:09:36+08:00",
   "generation_error": false,
   "products": [
     {
-      "id": "1286312",
-      "name": "overads.io",
-      "name_zh": "overads.io",
-      "tagline_zh": "睡觉时也能运转的营销与市场拓展",
-      "description_zh": "overads 为创始人处理营销和市场拓展：任务描述一次即可按周运行，撰写、设计并排期发布 Instagram、Facebook、LinkedIn、X 和 Pinterest 的内容。它还监看 Meta 和 Google 广告，支持在聊天中暂停广告系列或调整预算，由 GTMgenie 处理邮件及 LinkedIn 主动获客；所有内容发出前须获你同意，统一套餐每月 59 美元。",
-      "intro_zh": "给兼顾营销的创始人用，把每周发帖和主动获客排成工作流，内容发出前由人确认。",
-      "url": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/RYHZG45LWOJYSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/0780240c-2cbe-4e25-bdd5-b842aa3c3c11.jpeg?auto=format",
-      "votes_count": 319,
+      "id": "1284051",
+      "name": "Nashra",
+      "name_zh": "Nashra",
+      "tagline_zh": "把专业知识做成可经营的内容主页",
+      "description_zh": "Nashra 是面向专家的内容主页：发布知识后，平台会将内容推给目标人群，并记录谁读过什么。它还提供可从 Claude 或 ChatGPT 处理跟进的 AI 助手；产品方称，500 名订阅者以内免费，主页可在 30 分钟内上线。",
+      "intro_zh": "面向想把专业内容转成客户关系的专家：发布知识、查看谁读过，再用 AI 跟进。",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/K6KZOHVVON64PV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/b8c658a6-229c-4611-b77c-c0fb8a489ace.png?auto=format",
+      "votes_count": 233,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "重复任务和审批方式清楚，实际省时仍需试用。"
+          "reason": "明确面向专家提供内容触达、读者记录和跟进，但实际获客效果没有材料支持。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "周期任务如何遵守逐次批准值得拆解，但具体机制未说明。"
+          "reason": "读者记录和 AI 跟进值得关注，具体实现与发送控制方式未说明。"
         },
         "transferability": {
           "score": 4,
-          "reason": "保存周期任务并在发送前确认，可借用于内容或获客工具。"
+          "reason": "把内容阅读记录用于后续联系的做法明确，适合有读者关系经营需求的产品参考。"
         }
       },
       "product_analysis": {
-        "target_problem": "创始人要持续发内容、看广告和联系潜在客户，麻烦在于这些事每周都要再做。",
-        "workflow": "描述一次任务，之后每周生成文案和设计并排期，发出前确认。广告可在聊天中暂停或调预算。",
-        "ai_value": "介绍没提 AI，主要靠定期运行任务和发送前确认来改善体验。",
-        "differentiation": "不用每周重新交代任务。可能的顾虑是要把广告操作权限交给它。",
-        "technical_note": ""
+        "target_problem": "想靠分享专业知识找到合作对象的专家，需要知道哪些人读过内容，并继续联系。简介没有说明他们此前具体用什么工具。",
+        "workflow": "发布所知内容；Nashra 将内容推给目标人群并记录谁读过什么；AI 助手配合 Claude 或 ChatGPT 处理跟进。简介没有说明需要哪些设置。",
+        "ai_value": "AI 负责后续跟进。资料没说它会起草消息、回答问题还是自动发送。",
+        "differentiation": "它把内容触达、阅读记录和跟进放在同一个 Hub。最可能的换用顾虑是读者是否会来这里；简介没有解释如何带来读者。"
       },
       "technical_analysis": {
-        "disclosed_facts": "支持按周工作流和聊天内广告操作，介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先保存任务并按周生成草稿，再连接发布平台；把最终稿交给用户确认后才发送。",
-        "tradeoffs": "最难的是让批准只对当前稿件生效；改稿或下周重跑若沿用旧批准，就可能发出用户没看过的内容。",
-        "unknowns": "聊天调预算是否也要确认，介绍没说。"
+        "disclosed_facts": "介绍称它会记录谁读过什么，并提供可从 Claude 或 ChatGPT 处理跟进的 AI 助手；没有说明具体技术。",
+        "possible_approach": "如果自己做，可以先发布内容并记录读者看过哪些页面，再把阅读记录交给 AI 起草跟进消息，由专家确认后发送。",
+        "tradeoffs": "最容易出错的是把阅读记录对应到具体读者；对应错了，AI 就可能根据错误的兴趣发起跟进。",
+        "unknowns": "AI 跟进是先生成草稿，还是会直接对外发送？"
       },
       "transferable_insights": [
-        "做内容或获客工具时，可把生成草稿与真正发出分开，让用户批准最终版本。"
+        "做专家社群或付费通讯时，可以把读者看过的内容作为后续沟通的背景；前提是能可靠识别读者。"
       ],
       "validation_questions": [
-        "改动一条已批准的文案后，是否要求重新确认才能发送？",
-        "聊天调预算时，是否先展示要改的广告系列和金额供确认？"
+        "让两名已知读者分别打开不同内容，检查记录能否准确对应读者和内容。",
+        "触发一次 AI 跟进，确认它会先给草稿，还是直接发送。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "每周复用任务安排比渠道数量更有吸引力；每轮新内容是否都需重新批准，仍需确认。"
+      "overall_reason": "把阅读记录接到后续沟通，能给专家提供更具体的联系起点；但 AI 是否会未经确认直接发送，仍不清楚。"
     },
     {
-      "id": "1316236",
-      "name": "RetainIQ",
-      "name_zh": "RetainIQ",
-      "tagline_zh": "知道哪些客户需要关注、为什么，以及下一步该做什么",
-      "description_zh": "RetainIQ 帮助面向企业的在线订阅软件团队，按可能损失的收入排列需要关注的客户，说明原因和下一步行动，并为每条建议提供证据。Recover 对失败付款安排处理优先级，Retain 展示流失证据和判断把握，Reactivate 找出值得联系的沉默客户；可免费试用 15 天，无需信用卡。",
-      "intro_zh": "给面向企业的订阅软件团队用，筛出需要关注的客户，查看原因与下一步建议。",
-      "url": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/4EFEO3FCBSLOOW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/d437a408-66d3-4b41-b424-60ea6474683d.png?auto=format",
-      "votes_count": 314,
+      "id": "1334936",
+      "name": "Skillland",
+      "name_zh": "Skillland",
+      "tagline_zh": "安装前先为 Agent 技能打分",
+      "description_zh": "Skillland 为 4,462 个常安装的 Agent 技能打分，并提供规格、描述、结构和安全四方面报告及完整文件。用户也可以粘贴自己的 SKILL.md，用免费验证器检查；检查可通过 GitHub Action 或开源 npm CLI 放进 CI，还提供描述、上下文预算和安全检查。",
+      "intro_zh": "面向维护 Agent 技能或挑选他人 SKILL.md 的人，检查文件质量和安全风险，帮助安装前筛选。",
+      "url": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/cf9d7d57-de8b-422a-9ae1-72d1923f4dda.png?auto=format",
+      "votes_count": 223,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "跟进对象和排序目标明确，但筛选准确性尚未验证。"
+          "reason": "目标用户和检查结果清楚，但实际能筛出多少问题尚无验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "规则有规范或文档出处，也能在 CI 运行；评分和安全扫描边界未说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "规则附出处、检查可复用到 CI，这两种做法明确且可借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "维护 Claude Code、Codex 或 Cursor 技能目录的人，以及准备安装他人 SKILL.md 的用户，可能需要先判断文件是否规范、有无安全风险。技能多时，逐份阅读和核对会费时间。",
+        "workflow": "用户可以查看收录技能的等级和四方面报告，也可以粘贴自己的 SKILL.md 到免费验证器。需要自动检查时，可用 GitHub Action 或 npm CLI 在 CI 中运行同一套检查。",
+        "ai_value": "介绍没提 AI，主要靠 58 条规则检查技能文件，并提供描述、上下文预算和安全扫描。",
+        "differentiation": "它把规则检查和报告放到安装前，减少逐个翻读文件的工作。可能让人犹豫的是：文件检查不一定能发现技能实际运行时的风险。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它覆盖 4,462 个常安装技能；58 条规则引用 Agent Skills 规范或厂商文档，并提供 GitHub Action 和开源 npm CLI。",
+        "possible_approach": "如果自己做，可以先读取 SKILL.md 的说明和结构，再按规范逐条检查并标出依据；然后把同一套规则接入 CI，让每次提交都能看到检查结果。",
+        "tradeoffs": "最难的是判断安全风险是否真实。只看文件规则可能误报正常内容，也可能漏掉运行时风险，让用户过度相信检查结果。",
+        "unknowns": "介绍没有说明等级如何由各项规则计算，也没说安全扫描的漏报情况。"
+      },
+      "transferable_insights": [
+        "做技能或插件市场时，可以把每项检查对应的规则出处一并展示，帮助用户安装前判断。",
+        "做文件规范检查时，可以让同一套规则既能手动运行，也能接入 CI。"
+      ],
+      "validation_questions": [
+        "用一份含明确格式错误的 SKILL.md 测试，检查报告是否指出对应规则和问题位置。",
+        "让同一份文件分别通过验证器和 CI 检查，确认两处结果一致。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把规范和安全检查整理成安装前可读的报告，能减少逐份初筛；但评分算法和安全扫描的漏报程度仍不清楚。"
+    },
+    {
+      "id": "1325736",
+      "name": "IconJar 3",
+      "name_zh": "IconJar 3",
+      "tagline_zh": "把你拥有的图标集中在 Mac 上的一个可搜索图库中",
+      "description_zh": "IconJar 在 Mac 上集中管理已有图标，支持导入可缩放的 SVG 图形、以字体文件保存的图标和 Lottie 动画，再查找、改色并导出为文件或代码。第 3 版新增 Apple Intelligence 标签、图标字体支持和本地 MCP 服务（让 AI 工具连接应用的服务）；厂商称能在数秒内找到图标，并支持任意格式或代码导出。",
+      "intro_zh": "给用 Mac 的设计师和开发者，把已有图标收进图库，搜索后改色并导出到项目中。",
+      "url": "https://www.producthunt.com/products/iconjar?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VWWY64HTLHZSP7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/0bbefafb-bd8e-48ac-a30d-3f3a4fcebaee/70907d4ea51a3ef05687ecc1af5720bb8f45ca37e0c5f5195bfdd6d2ada87c1e.png?auto=format",
+      "votes_count": 141,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "已有图标的查找和复用场景明确，导出范围仍需确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "区分异常与真实流失是具体问题，但介绍缺少判断方法。"
+          "reason": "多种格式转换后是否变样值得检查，具体做法未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "把建议与证据并列的做法，可借用于其他风险提醒产品。"
+          "reason": "找到素材后直接提供编辑和导出动作，可借给其他素材管理产品。"
         }
       },
       "product_analysis": {
-        "target_problem": "客户运营团队同时面对付款失败、流失风险和沉默客户时，麻烦在于判断先跟进谁。",
-        "workflow": "查看按可能损失收入排序的客户，再看建议及对应证据，据此决定先处理哪笔失败付款、跟进哪位客户。",
-        "ai_value": "介绍没提 AI，主要靠风险排序和证据展示帮助团队安排跟进。",
-        "differentiation": "它把跟进顺序和判断依据放在一起；接入现有客户资料若很费事，团队可能不愿换用。"
+        "target_problem": "素材散在不同图标包里时，设计师和开发者需要反复翻找，才能继续使用。",
+        "workflow": "导入已有图标，在图库中搜索；找到后改色，再导出为所需文件或代码。",
+        "ai_value": "Apple Intelligence 用于图标标签，可能减少手动标注，帮助用户找到素材。",
+        "differentiation": "搜索后可接着改色、导出；已有图库的人可能不愿重新整理素材。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先汇总付款和使用记录，用规则标出异常，再按可能损失的收入排序。每条建议附上触发它的记录。",
-        "tradeoffs": "最难的可能是判断沉默是否真有流失风险；误判会让团队联系本来无需干预的客户。",
-        "unknowns": "介绍没解释流失判断的把握程度是怎么得出的。"
+        "disclosed_facts": "介绍明确提到 Apple Intelligence 标签和本地 MCP 服务。",
+        "possible_approach": "如果自己做，可以先读取文件并生成预览，再用 AI 建议标签供搜索，最后按文件类型处理改色和导出。",
+        "tradeoffs": "最难的是改色和导出后仍保留图形细节；转换出错，用户可能得回原文件重新处理。",
+        "unknowns": "各类文件分别能导出成哪些格式、哪些代码，介绍未列明。"
       },
       "transferable_insights": [
-        "做风险提醒产品时，把触发判断的原始记录放在建议旁边，让用户先核对再决定行动。"
+        "做图片或模板库时，可以在搜索结果旁放常用编辑和导出动作，让用户找到素材后就能继续处理。"
       ],
       "validation_questions": [
-        "用一批已知续约结果的历史客户，检查流失判断与实际结果是否一致。",
-        "抽查一条建议，确认展示的证据能否对应到真实客户记录。"
+        "导入常用图标包后，按自己惯用的词搜索，能否找到目标图标？",
+        "把一个细节较多的图标导出为项目所需格式，外观是否保持一致？"
       ],
-      "category": "金融商业",
+      "category": "设计创意",
       "overall_suggestion": "优先研究",
-      "overall_reason": "按可能损失的收入安排跟进，有助于把精力放在影响更大的客户上；关键疑问是风险判断是否可靠。"
+      "overall_reason": "我看重的是让已经收集的图标更容易被再次使用；但没有具体导出格式清单，还无法判断能否直接用于现有项目。"
     },
     {
-      "id": "1313052",
-      "name": "GrayPass",
-      "name_zh": "GrayPass",
-      "tagline_zh": "在代理执行敏感操作前，核验谁在掌控",
-      "description_zh": "登录工具确认谁登录过，GrayPass 则在转账、修改收款设置或授予管理员权限前，结合行为和会话证据决定放行、重新核验、暂缓或拒绝。它的 Brainprint 学习打字、移动和滚动习惯，不采集输入内容，目标是在不要求每位用户都做多因素验证（使用不同类别的凭据验明身份）的情况下，补充对当前控制者的核验。",
-      "intro_zh": "给支付和权限系统的安全团队用，在转账或授权前，核验谁仍在控制操作。",
-      "url": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/BS7X47QRXB3HLY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/3a597113-581e-4495-8df4-3f700ce21769.jpeg?auto=format",
-      "votes_count": 204,
+      "id": "1328767",
+      "name": "Aide",
+      "name_zh": "Aide",
+      "tagline_zh": "面向 Mac 的简洁活动监视器",
+      "description_zh": "Aide 是 macOS 菜单栏活动监视器：Mac 的 CPU 和内存占用在设定限值内时，环中的圆点为灰色；超限后会变橙色，再变红色。点击图标可查看超限应用并暂停、退出或重启；限值用滑块设置，尖峰需持续约 10 秒才计入。它不发通知，唯一的高占用提示是橙色或红色圆点；可直接下载，免费试用 24 小时，之后一次性支付 9.99 美元授权。",
+      "intro_zh": "给想少盯着 Mac 资源占用的人：在菜单栏看 CPU、内存是否超限，再点开处理占用过高的应用。",
+      "url": "https://www.producthunt.com/products/aide-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/WDVKII7LITI5VJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/5a65fc1a-a6c7-4b64-bba1-eb61ef215fac/210d9eb9650a527c694dbd2d78e04a836f5fc874ba003c55a5a98b35c13c01bb.png?auto=format",
+      "votes_count": 106,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "敏感操作前再次核验的用途清楚，但误拦代价尚不明。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "如何区分正常习惯变化与账号接管，是具体且影响使用的问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "按操作风险决定是否追加核验，可借到支付和权限产品。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "支付和权限团队需要防范账号登录后换人控制，不能只凭登录身份批准后续敏感操作。",
-        "workflow": "转账、改收款设置或授予管理员权限前，检查行为和会话证据，再放行、重新核验、暂缓或拒绝。",
-        "ai_value": "介绍没提 AI，主要靠行为和会话证据判断是否放行。",
-        "differentiation": "它希望减少要求所有用户额外验证身份的打扰。接入时可能需要改动支付或权限系统，这是团队可能犹豫的地方。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "Brainprint 学习打字、移动和滚动习惯，不采集输入内容。",
-        "possible_approach": "如果自己做，可以先记录按键间隔等行为，再与本人历史习惯比较，结合当前会话信息决定敏感操作是否需要加验。",
-        "tradeoffs": "难在区分习惯变化和账号接管。换设备若被误判，正常付款也可能被暂缓。",
-        "unknowns": "代理（代人执行任务的软件）独立操作时，如何证明授权人仍在控制？"
-      },
-      "transferable_insights": [
-        "做支付或后台权限产品时，可把转账、授权单独设为核验点，减少低风险操作中的验证打扰。"
-      ],
-      "validation_questions": [
-        "本人换设备后发起测试转账，会不会被误拦？",
-        "本人停止交互后，代理发起测试操作，旧行为证据还能支持放行多久？"
-      ],
-      "category": "安全隐私",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我看重资金或权限变动前的再次核验，但代理独立操作时有没有足够的新证据，仍影响判断。"
-    },
-    {
-      "id": "1326649",
-      "name": "Tano",
-      "name_zh": "Tano",
-      "tagline_zh": "跳过已会词汇的韩语学习应用",
-      "description_zh": "Tano 是一款 iPhone 韩语词汇学习应用，先用简短测评跳过已会的词，再每天提供少量新词，配有例句和发音，并在次日、3 天后和一周后安排复习。词汇分为 20 种生活场景和 53 个主题，可通过选词义、句子填空或韩文书写练习，虚拟形象会从 아기（婴儿）成长为 어른（成人），可免费开始且无需账号。",
-      "intro_zh": "给用 iPhone 学韩语的人，跳过熟词，安排每天的生词学习和后续复习。",
-      "url": "https://www.producthunt.com/products/tano?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/NPBW5BM3ZTWPLZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/d3f9aafb-1e4c-4cad-be44-77c2be852cf3.jpeg?auto=format",
-      "votes_count": 204,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "跳过熟词和安排复习，解决了明确的学习准备问题。"
+          "reason": "超限提示和应用处理方式明确，但资料没有说明具体用户需求或实际效果。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "短测评如何避免误跳生词是具体难点，但判定方法未披露。"
+          "reason": "应用级资源归属和持续超限判断值得关注，实际监测实现未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "先测基础再分配内容，可借用于面向不同水平用户的课程。"
+          "reason": "可借用可调阈值、持续时间过滤和点开状态查看详情的设计。"
         }
       },
       "product_analysis": {
-        "target_problem": "已有基础的韩语学习者，可能不想反复学熟词，也不想自己记每次复习的日期。",
-        "workflow": "先做测评，再学习带例句和发音的新词，用选词义、填空或韩文书写练习。之后在次日、3 天后和一周后复习。",
-        "ai_value": "介绍没提 AI，主要靠测评筛词和定时复习改善学习安排。",
-        "differentiation": "把挑词和排复习放在一起，省去自己规划。每天少量新词的节奏，可能不适合突击备考的人。"
+        "target_problem": "适合想留意 Mac CPU 和内存占用、又希望快速定位超限应用的人。资料没说明用户原先怎么监控；可确认的麻烦是占用超限时需要找出相关应用并决定如何处理。",
+        "workflow": "用滑块分别设置 CPU 和内存限值；占用在限值内时圆点为灰色，超限约 10 秒后会变橙或红。点击图标查看超限应用，可暂停、退出或重启；产品不发通知。",
+        "ai_value": "介绍没提 AI；它通过用户设定限值、菜单栏颜色提示和超限应用列表来帮助查看与处理资源占用。",
+        "differentiation": "它把资源状态放在菜单栏，并能从超限应用列表直接处理。最可能不适合依赖主动提醒的人，因为它只靠圆点变色，不发通知。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先整理词条、例句和音频，再用测验筛词，并按学习日期生成复习安排。",
-        "tradeoffs": "最难的是凭短测评判断哪些词可以跳过。若把猜对当成掌握，用户会漏学本来不会的词。",
-        "unknowns": "测评跳过的词，用户能否重新加入学习？"
+        "disclosed_facts": "介绍明确了 CPU 和内存限值可用滑块设置，超限约持续 10 秒才计入；未说明具体监测技术。",
+        "possible_approach": "如果自己做，可以先按应用收集 CPU 和内存占用，再与用户设定的限值比较，并过滤短暂尖峰；之后在菜单栏显示状态，列出超限应用及可执行操作。",
+        "tradeoffs": "最难的是准确把占用归到具体应用，并让暂停、退出或重启操作可靠；误判可能打断工作，退出应用也可能造成未保存内容丢失。",
+        "unknowns": "暂停操作具体如何生效、能用于哪些应用，介绍没有说明。"
       },
       "transferable_insights": [
-        "做有前置基础的课程时，可先测已有知识，再把学习起点放到未掌握的部分。"
+        "做轻量监控工具时，可用颜色显示是否超限，再让用户点开查看具体对象和处理选项，减少常驻面板里的信息。",
+        "对短暂波动不必立刻告警时，可设置持续时间门槛，避免一次短尖峰改变状态。"
       ],
       "validation_questions": [
-        "记录测评中猜对的生词，检查它们是否被误跳过。",
-        "发现误跳后，能否把该词重新加入学习？"
-      ],
-      "category": "教育学习",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我看重把选词和复习日期一起安排好；但测评误跳后能否补回，会直接影响我是否敢依赖它。"
-    },
-    {
-      "id": "1330341",
-      "name": "Superrelay",
-      "name_zh": "Superrelay",
-      "tagline_zh": "你发布的各款应用，共用一个收件箱，不按工单计费",
-      "description_zh": "面向同时开发多款应用的团队，把聊天、邮件、WhatsApp、Slack 和应用内消息集中到一个客服收件箱，不按工单计费。AI 助手会引用来源并在行动前询问，另有 GitHub（代码与文档托管平台）文档同步，以及供编程助手读取工单的命令行工具（输入指令来操作）和 MCP（连接 AI 与外部工具的协议）。",
-      "intro_zh": "给同时维护多款应用的团队用，把分散的客服消息汇到一处，让客服和编程助手查看。",
-      "url": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/WBQVIF6V7W3QYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/4cb24f66-b215-4c22-b420-dba98b334598.png?auto=format",
-      "votes_count": 154,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "使用对象和消息分散的问题明确，但迁移条件及实际费用不明。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "多应用资料如何分清、执行前如何确认，都有具体问题可想。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "来源引用加行动确认，可以借到其他能执行操作的 AI 产品中。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "同时维护多款应用的团队，若求助散在聊天、邮件等渠道，查找上下文就容易费事。",
-        "workflow": "各渠道消息进入同一收件箱，再由团队处理。编程助手也能读取工单。",
-        "ai_value": "AI 给出来源供人核对，并在行动前询问，让人有机会先检查再决定。",
-        "differentiation": "集中查看可能减少跨渠道切换。已有客服系统的团队，可能会顾虑旧工单能否顺利迁入。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "文档可与 GitHub 同步，并提供命令行工具和 MCP 供编程助手读取工单。",
-        "possible_approach": "如果自己做，可以先汇集消息并标记所属应用，再让 AI 查对应文档、附上出处，执行前等待确认。",
-        "tradeoffs": "如果 AI 混用了另一款应用的文档，引用再完整，也可能给用户错误的操作步骤。",
-        "unknowns": "AI 具体能执行哪些操作，介绍没有说明。"
-      },
-      "transferable_insights": [
-        "做能执行操作的 AI 助手时，可以先展示依据，再请求确认，让用户判断是否继续。"
-      ],
-      "validation_questions": [
-        "用两款应用的不同说明发起提问，检查 AI 是否引用了对应应用的资料。",
-        "挑一个 AI 支持的操作，拒绝确认，检查它是否仍会执行。"
+        "把 CPU 或内存限值设在已知占用附近，检查短暂尖峰与持续约 10 秒的超限是否按预期改变颜色。",
+        "对列表中的应用执行暂停、退出和重启，检查各动作是否有效，以及退出前未保存内容会怎样处理。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "编程助手能读工单，可能省去开发前手动转述问题；我会先确认多款应用的资料不会串用。"
+      "overall_reason": "菜单栏提示超限并列出相关应用，能帮助用户更快找到处理对象；但暂停等操作的适用范围和可靠性仍不清楚。"
     },
     {
-      "id": "1319623",
-      "name": "Slopie",
-      "name_zh": "Slopie",
-      "tagline_zh": "在浏览器里免费查看各地滑雪场的 3D 地图",
-      "description_zh": "Slopie 在真实地形上以 3D 展示 69 个国家的 4,000 多个滑雪场，标出各条雪道和缆车。整张地图可在任意浏览器中免费查看，无需账号；iPhone 和 Apple Watch 应用还能在同一地图上记录滑雪日。",
-      "intro_zh": "给出发前了解雪场的滑雪者用，在浏览器里查看立体地形、雪道与缆车的位置。",
-      "url": "https://www.producthunt.com/products/slopie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/UDV7YDOK6MUW3F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/590a3f27-6565-4b7b-8278-85128976839c.jpeg?auto=format",
-      "votes_count": 125,
+      "id": "1316269",
+      "name": "ContentIn for Agents",
+      "name_zh": "ContentIn for Agents",
+      "tagline_zh": "免费从 Claude 或 ChatGPT 安排 LinkedIn 帖子发布",
+      "description_zh": "连接 Claude 或 ChatGPT 与 LinkedIn。免费版让 AI 参考你的写作风格摘要，用户确认确切文本后，可带自有图片安排或发布帖子，每天最多两篇；付费版还提供帖子表现、完整历史、保存的故事和数据，以及互动者线索评分。",
+      "intro_zh": "给用 Claude 或 ChatGPT 经营 LinkedIn 的人，确认帖子原文后排期或发布，并了解互动者线索评分。",
+      "url": "https://www.producthunt.com/products/contentin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7SLFNIVUFD2BUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/39961a2a-f896-41c4-8151-c4a4296f5b1a/0f1663823b888bf38d9e231478106ceb8f98f82806e30c07dfe3ab5075734332.png?auto=format",
+      "votes_count": 99,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "看雪场和记录滑雪的用途清楚，地图准确性还待确认。"
+          "reason": "发帖确认和付费版线索评分的用途清楚，但实际收益没有验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "线路与地形如何对齐是具体问题，但介绍没有实现细节。"
+          "reason": "提到 LinkedIn 官方 API 和线索评分，未说明连接方式或评分依据。"
         },
         "transferability": {
           "score": 4,
-          "reason": "把路线放到立体地形上的做法，可借给其他户外地图。"
+          "reason": "发布前确认确切文本，是可借鉴的具体做法。"
         }
       },
       "product_analysis": {
-        "target_problem": "滑雪者了解陌生雪场时，需要把雪道、缆车和坡面对应起来，判断线路怎样分布。",
-        "workflow": "在浏览器中查看雪场地图；也可用 iPhone 或 Apple Watch 应用记录滑雪日。",
-        "ai_value": "介绍没提 AI，主要靠地图展示和运动记录来改善体验。",
-        "differentiation": "线路放回立体地形后，可能更容易理解走向；若线路不准，用户可能仍会沿用熟悉的地图。"
+        "target_problem": "适合已用 Claude 或 ChatGPT 起草 LinkedIn 内容的人；若还要另行安排发布、回看表现或筛选互动者，会多做几步。",
+        "workflow": "连接 Claude 或 ChatGPT 与 LinkedIn，给帖子配自有图片；逐篇确认确切文本后可排期或发布，免费版最多每天两篇。",
+        "ai_value": "AI 参考写作风格摘要；付费版还能读取历史和表现数据、保存内容，并为互动者打线索分，帮助判断联系对象。",
+        "differentiation": "如果原本在助手里写稿、再去 LinkedIn 排期，它能省去这段转交；逐篇确认原文可能让追求自动发布的人觉得多一步。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍提到浏览器中的 3D 地图，没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先收集地形高度、雪道和缆车位置，再把线路按位置叠到立体地形上，放进网页。",
-        "tradeoffs": "最容易出错的是线路与地形对齐。雪道若贴到错误坡面，用户可能误判它的走向。",
-        "unknowns": "雪道和缆车资料多久更新一次，介绍没说。"
+        "disclosed_facts": "介绍明确说发布使用 LinkedIn 官方 API。",
+        "possible_approach": "如果自己做，可以先连接 Claude 或 ChatGPT 与 LinkedIn 的发帖通道，再加入发布前的原文确认；要做线索评分，再整理帖子表现和互动者记录，按明确规则评分。",
+        "tradeoffs": "最容易出错的是把互动记录对应到具体人并评分；对应错了，用户可能优先联系不合适的人。",
+        "unknowns": "付费版的线索评分依据哪些互动和数据？"
       },
       "transferable_insights": [
-        "做徒步地图时，可把路线和立体地形一起展示，帮助用户理解路线的起伏。"
+        "做会替用户公开发布内容的工具时，可以先展示最终文本并要求确认，再执行发布。"
       ],
       "validation_questions": [
-        "选一个熟悉的雪场，对照官方雪场图，检查线路位置是否一致。",
-        "用 iPhone 应用记录一个滑雪日，检查记录是否出现在同一地图上。"
+        "确认发布前批准的文本，是否与 LinkedIn 上实际发布的文本一致？",
+        "抽查线索评分，能否指出对应的互动记录和评分理由？"
       ],
-      "category": "社交生活",
+      "category": "AI工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "不用注册就能查看整张地图，方便临时了解陌生雪场；但资料更新频率不明，影响行前参考的可靠性。"
+      "overall_reason": "我看重它把最终文本确认放在发布前；但资料没说明线索评分依据，难判断推荐联系对象是否可信。"
     },
     {
-      "id": "1320696",
-      "name": "Microsoft-Decision-1.1",
-      "name_zh": "Microsoft-Decision-1.1",
-      "tagline_zh": "微软决策模型：官方称置信度经校准、速度达前版两倍，现已正式可用",
-      "description_zh": "Microsoft-Decision-1.1 用于在软件中从允许动作里作选择，而非撰写文本；它会报告置信度（对选择的把握分数），让应用能在模型不确定时暂缓执行，并支持图片输入。微软称其速度超过 v1 的两倍、成本大致相同，在 Artificial Analysis Decision Index 获得 68 分；继上月公开预览后，现已在 Microsoft Foundry、OpenRouter 和 Vercel 正式可用。",
-      "intro_zh": "给开发者用，让软件从允许的动作中选下一步，没把握时由应用暂缓执行。",
-      "url": "https://www.producthunt.com/products/microsoft-decision-1-1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/YEWZN5YVVC4TP3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/b615a91f-1d09-406a-8cf3-56756497b43a.png?auto=format",
-      "votes_count": 122,
+      "id": "1331908",
+      "name": "Voice Cursor",
+      "name_zh": "Voice Cursor",
+      "tagline_zh": "用语音操作电脑，让它处理后续工作",
+      "description_zh": "Voice Cursor 是电脑语音界面，可将语音转成格式整齐的文字，支持语音编辑、填入已保存的信息，并根据拼写修正学习。使用 Action Mode 说出要完成的事，它会拟定步骤，在已连接的应用中执行并展示结果。",
+      "intro_zh": "适合常在电脑上写字或操作应用的人：用语音输入、修改文字，也能口述任务让它操作已连接的应用。",
+      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format",
+      "votes_count": 347,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "动作选择与暂缓执行的用途明确，但具体业务准确率尚不清楚。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "置信度失真可能放行错误动作，是直接影响使用的技术难题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "限定选项并为不确定结果留人工出口，可借给分类和审核功能。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "做工单分流等功能时，开发者需要从固定选项里选下一步，也要处理拿不准的情况。",
-        "workflow": "给出任务和允许动作，可附带图片。模型返回选择和置信度，应用再决定执行或暂缓。",
-        "ai_value": "AI 负责判断应选哪个动作；选项受限也不代表一定选对。",
-        "differentiation": "相比先生成文本再转成操作，可少一层转换。已有流程若没有暂缓处理的出口，接入时可能还得补上。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "标语称置信度经过校准，即分数应能反映实际正确率。",
-        "possible_approach": "如果自己做，可以先列出允许动作，让模型返回选择和把握分数；再用有答案的样本检查分数，设定转人工门槛。",
-        "tradeoffs": "最难的是让把握分数可信。若模型选错却给高分，应用可能放行错误操作。",
-        "unknowns": "允许动作是否被强制限制，还是仅靠文字要求？"
-      },
-      "transferable_insights": [
-        "做自动分类时，可把“暂不判断”设为正式结果，留给人工处理，避免系统被迫选一个答案。"
-      ],
-      "validation_questions": [
-        "把已知答案的业务样本按把握分数分组，实际正确率是否接近分数？",
-        "故意要求选择列表外的动作，它是否仍只返回允许动作？"
-      ],
-      "category": "开发工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "最有用的是给应用提供暂缓执行的依据；但缺少具体业务中的校准结果，仍难判断转人工门槛该设在哪里。"
-    },
-    {
-      "id": "1333341",
-      "name": "NOVA",
-      "name_zh": "NOVA",
-      "tagline_zh": "从开发到上线，再到上线之后的工作。",
-      "description_zh": "NOVA 处理开发之后的工作，包括托管（让网站在线运行）、自有域名、搜索与 AI 搜索适配、版本历史和团队编辑。它还支持用一条命令交接到开发者终端（输入命令的窗口），从开发到上线共用一个账户和套餐。",
-      "intro_zh": "给需要发布和维护网站的小团队，把上线、后续修改和交给开发者接手的工作放在一起。",
-      "url": "https://www.producthunt.com/products/nova-26?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/N6FCJPUJDB622K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/e8134580-3745-447b-be32-ac0afc3e15ea.jpeg?auto=format",
-      "votes_count": 107,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "上线后的需求明确，但集中管理能省多少事尚未验证。"
+          "reason": "写作、填信息和跨应用操作的省事点明确，但没有效果数据或适用边界。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "交接后能否继续运行是具体问题，但实现信息很少。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "把开发者接手设计成明确操作，可借给建站类产品。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "网站小团队完成开发后，还要处理托管、域名和持续维护。需要开发者接手时，还得交代项目情况。",
-        "workflow": "开发后由 NOVA 托管并使用自有域名。后续可团队编辑、查看版本历史，或用一条命令交给开发者在终端接手。",
-        "ai_value": "提到的是适配 AI 搜索，没说明 AI 在产品内部执行什么任务。",
-        "differentiation": "上线和后续工作共用账户，少分头管理。已有部署流程的团队可能不愿迁移。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "支持单命令交接到开发者终端，介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先保存项目文件与修改记录，再接入托管和域名设置，最后用命令交出文件及启动所需的设置。",
-        "tradeoffs": "交接若漏了启动所需的设置，开发者拿到文件也可能跑不起来，还得回平台补找。",
-        "unknowns": "“AI 搜索适配”究竟替用户做了哪些事？"
-      },
-      "transferable_insights": [
-        "做建站工具时，可把“交给开发者”做成明确操作，提供项目文件和运行说明，减少重新交代。"
-      ],
-      "validation_questions": [
-        "用交接命令把项目放到一台新电脑后，能否启动运行？",
-        "能否查看 AI 搜索适配实际增加或调整了哪些内容？"
-      ],
-      "category": "开发工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我看重的是减少开发者接手前的准备；但交接后能否脱离平台继续维护，最影响判断。"
-    },
-    {
-      "id": "1320419",
-      "name": "Dex Telemetry",
-      "name_zh": "Dex Telemetry",
-      "tagline_zh": "面向数据分析的开源监测工具，对标 Datadog。",
-      "description_zh": "你用数据分析监测业务，但谁来监测分析系统本身？Dex Telemetry 提供数据处理流程的运行监测，并为智能体（按目标执行任务的程序）准备规则和上下文。",
-      "intro_zh": "给负责业务分析的数据团队用，监测数据处理流程，帮助发现分析系统自身的问题。",
-      "url": "https://www.producthunt.com/products/dex-by-exmergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/FPBVRLJH6IWLIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/4f89d3a2-fa89-4fe7-97a1-48c428ccd4d2.png?auto=format",
-      "votes_count": 184,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "监测分析流程的需求清楚，能省多少排查工作还不明确。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "怎样给智能体提供正确背景是具体问题，但介绍没有实现细节。"
+          "reason": "跨应用任务拆解和执行有具体可靠性问题，介绍未透露实现及错误处理。"
         },
         "transferability": {
           "score": 3,
-          "reason": "规则配背景信息的做法可借用，但具体组织方式未披露。"
+          "reason": "可借鉴语音入口、分步执行并展示结果的做法，适用范围仍待验证。"
         }
       },
       "product_analysis": {
-        "target_problem": "数据团队看到业务指标异常时，可能难以分清是业务变化，还是数据处理出了错。",
-        "workflow": "介绍只说明能观察数据处理流程，并提供面向智能体的规则和上下文。接入方式和结果如何查看，尚未说明。",
-        "ai_value": "介绍没明确提 AI，只说规则和上下文面向智能体，未说明智能体具体执行什么任务。",
-        "differentiation": "相比只看业务数字，监测处理过程可能减少排查时的摸索。已有类似监控的团队，可能不愿再维护一套。"
+        "target_problem": "常在电脑里写文字、填信息或处理应用任务的人，可能会觉得打字和逐项操作费时；资料没有说明他们原先固定怎么做。",
+        "workflow": "口述后，它把语音整理成格式化文字；用户可继续语音编辑，也能填入已保存的信息。用 Action Mode 说出任务后，它拟定步骤，在已连接的应用中执行并展示结果。",
+        "ai_value": "介绍没提 AI；明确写到的帮助是语音转写与编辑、补入已保存信息，以及按指令在已连接的应用中执行任务。",
+        "differentiation": "可少打字、少手动逐项操作；最可能的顾虑是它在应用里执行错任务，介绍未说明确认或撤销方式。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称其开源，提供数据处理流程监测，以及面向智能体的规则和上下文。",
-        "possible_approach": "如果自己做，可以先收集各步骤的运行记录，再用规则筛出异常，并附上前后步骤信息供智能体判断。",
-        "tradeoffs": "最容易出错的是把异常关联到错误的处理步骤。背景信息一旦配错，智能体可能把排查方向带偏。",
-        "unknowns": "能接入哪些现有数据处理工具，介绍没说。"
+        "disclosed_facts": "介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先把语音转成文字并整理格式，再识别编辑命令；跨应用任务则拆成小步骤，通过接口（软件互相传递指令的方式）操作应用，并展示结果。",
+        "tradeoffs": "最容易出错的是理解口述需求并选对应用；理解偏了，可能改错内容或操作错应用，用户还得检查和补救。",
+        "unknowns": "介绍没说明执行前能否让用户确认，也没说误操作后如何撤回。"
       },
       "transferable_insights": [
-        "做数据任务管理工具时，可让每条异常附带对应步骤的规则和运行记录，方便人工或程序继续排查。"
+        "做需要在多款应用里办事的桌面产品时，可把口述任务拆成可见步骤，结束后展示结果；适合结果容易检查的任务。"
       ],
       "validation_questions": [
-        "接入团队现有的一条数据处理流程，能否看到它的运行状况？",
-        "在测试流程中让一个步骤失败，提供的上下文能否指向该步骤？"
+        "口述一段含专有名词的文字，检查转写和格式是否能直接使用。",
+        "让它在已连接的应用里完成一项明确操作，检查目标应用和执行结果是否正确。"
       ],
-      "category": "数据分析",
+      "category": "效率工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "我更看重给智能体同时提供规则和背景的做法，可能省去重新整理故障材料的工作；但这些背景能否对应到正确步骤，还需验证。"
+      "overall_reason": "把语音输入和跨应用办事放在一个入口，可能减少手动操作；但执行前能否确认、出错后能否恢复仍不清楚。"
     },
     {
-      "id": "1329643",
-      "name": "Cognition SWE-2.1",
-      "name_zh": "Cognition SWE-2.1",
-      "tagline_zh": "面向长任务的编程模型，Ultrafast 模式据称快约 10 倍",
-      "description_zh": "SWE-2.1 是 Cognition 升级的编程模型，基于 Kimi K3，以纯强化学习（用奖励信号引导模型学习）训练来处理长任务；Cognition 称，FrontierCode 2.0、Terminal-Bench 4.1 和 ExploitBench 的成绩分别从 24.1、24.2、36.1 升至 41.3、50.0、80.0。Ultrafast 模式借助 Cerebras 运行，据称快约 10 倍；产品可在 Devin 桌面端、云端和命令行（输入文字命令来操作的界面）使用，介绍写明桌面端和命令行免费至 12 月 8 日，但未注明年份。",
-      "intro_zh": "给需要连续推进编程任务的开发者用，在 Devin 中用模型处理代码工作，也提供快速模式。",
-      "url": "https://www.producthunt.com/products/cognition-swe-2-1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/L4IXT5DC3OYSWZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/6c10013a-3410-43a3-b7c9-3fe713ee00f0.jpeg?auto=format",
-      "votes_count": 109,
+      "id": "1315331",
+      "name": "Earth Now",
+      "name_zh": "Earth Now",
+      "tagline_zh": "把此刻的地球放到 Mac 桌面壁纸上",
+      "description_zh": "Earth Now 会把 3D 地球放在 Mac 桌面图标后方；太阳位置按当前时刻计算，夜侧城市会发光，云层画面每 3 小时根据气象卫星数据更新。用户可选择地点、视角和地球运动方式并保存视图；它是菜单栏应用，支持 macOS 13 及以上，免费开源且无需账号或追踪，产品方称耗电较少。",
+      "intro_zh": "给想在 Mac 桌面查看动态地球的人用，可选地点和视角，并保存自己的画面。",
+      "url": "https://www.producthunt.com/products/earth-now?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/V77CK26T7IW4PW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/9e541751-6e11-4c32-ae2b-80982d30189f.jpeg?auto=format",
+      "votes_count": 172,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "长任务场景清楚，但提速能否减少实际工作耗时仍待确认。"
+          "reason": "用途和动态壁纸的特点清楚，但实际使用价值因人而异。"
         },
         "technical_insight": {
-          "score": 4,
-          "reason": "多轮修改如何不遗漏最初要求，是具体且重要的工程问题。"
+          "score": 3,
+          "reason": "日照按当前时刻计算、云图每三小时更新，时效性值得检查。"
         },
         "transferability": {
           "score": 3,
-          "reason": "单独提供快速模式可以借用，但质量代价尚不清楚。"
+          "reason": "让用户选择并保存视图的做法可借鉴，效果尚无实测材料。"
         }
       },
       "product_analysis": {
-        "target_problem": "开发者处理长编程任务时，可能需要反复补充要求、纠正模型偏离。它瞄准这类需要连续多步完成的工作。",
-        "workflow": "在 Devin 桌面端、云端或命令行中使用 SWE-2.1 处理编程任务。介绍未提供更细的操作步骤。",
-        "ai_value": "AI 用来承担多步编程工作。公布的测试成绩是能力线索，不能直接换算成真实项目的完成率。",
-        "differentiation": "Ultrafast 主打缩短等待，厂商称约快 10 倍；开发者可能因担心快速模式的代码质量而不切换。"
+        "target_problem": "想让桌面呈现地球昼夜和云层变化的 Mac 用户可能会需要它。若使用静态壁纸，就看不到随时刻变化的日照位置和定期更新的云图。",
+        "workflow": "选择地点、视角和地球运动方式，再保存视图；应用把动态地球放在桌面图标后方。",
+        "ai_value": "介绍没提 AI，主要通过按当前时刻计算太阳位置，并每三小时更新卫星云图来呈现变化。",
+        "differentiation": "相比静态壁纸，它能显示昼夜位置、夜侧城市灯光和定期更新的云层。最可能让人犹豫的是动态桌面是否值得长期耗电；产品方称耗电较少，但没有给出实测数据。"
       },
       "technical_analysis": {
-        "disclosed_facts": "模型基于 Kimi K3，以纯强化学习训练；Ultrafast 借助 Cerebras 运行。",
-        "possible_approach": "如果自己做，可以先让现成模型读取项目、拆分任务，再逐步修改代码并运行测试，把失败结果交回模型继续改。",
-        "tradeoffs": "最难的是多轮修改仍守住最初要求。一旦漏掉约束，用户可能要重新检查已经改过的代码。",
-        "unknowns": "“快 10 倍”具体按什么耗时口径比较？"
+        "disclosed_facts": "介绍称太阳位置按当前时刻计算，云图来自气象卫星并每三小时更新；应用支持 macOS 13 及以上，且开源。",
+        "possible_approach": "如果自己做，可以先准备地球底图和定时更新的云层图，再按当前时间计算日照位置并生成桌面画面，最后让用户选地点和视角并保存。",
+        "tradeoffs": "云图每三小时才更新一次，时效性最容易出问题；用户可能把上一张云图误认为此刻的天气。",
+        "unknowns": "介绍没说明云图来自哪些卫星、覆盖哪些地区，也没说明画面数据实际延迟多久。"
       },
       "transferable_insights": [
-        "做耗时较长的 AI 工具时，可以单独提供快速模式，让用户按任务紧急程度选择。"
+        "做桌面背景或环境展示产品时，可以让用户选择地点、视角和动态方式，并保存常用视图，适合需要长期展示个人偏好的场景。"
       ],
       "validation_questions": [
-        "用同一任务对比 SWE-2.1 与 Ultrafast，完成可验收结果的总用时差多少？",
-        "给长任务预先列出验收要求，最终代码是否遗漏了其中的要求？"
+        "在不同城市和时段核对昼夜分界是否符合当地时间。",
+        "连续使用一段时间观察耗电，再对照产品方“耗电较少”的说法。"
       ],
-      "category": "开发工具",
+      "category": "设计创意",
       "overall_suggestion": "值得参考",
-      "overall_reason": "我更看重少等模型的机会，但要看算上修正错误后，完整任务是否仍能更快完成。"
+      "overall_reason": "它把昼夜变化和卫星云图放进桌面，使用价值直观；但云图的来源、覆盖范围和时效尚不清楚。"
+    },
+    {
+      "id": "1327489",
+      "name": "GLM-5.4",
+      "name_zh": "GLM-5.4",
+      "tagline_zh": "Z.ai 首款面向编程的 Loop Transformer 模型",
+      "description_zh": "GLM-5.4 是 Z.ai 首款基于 Loop Transformer 的旗舰模型：同一组网络层会运行两次，Z.ai 称这样无需增加参数也能进行更深入的推理，并达到 2T—3T 参数模型的水平。它面向游戏、3D 场景、CAD 和视频等代码生成任务；Z.ai 称非高峰时速度最高可达每秒 200 个 token，并可通过 Z.ai Chat、ZCode 或 Coding Plan 使用，API 即将推出，开放权重也在计划中。",
+      "intro_zh": "面向需要用代码制作游戏、3D 场景、CAD 或视频的开发者，可在 Z.ai 的聊天和编程产品中使用它。",
+      "url": "https://www.producthunt.com/products/z-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SKQFIMSPT23AQN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6b43427f-7edd-46f1-a802-5feb2f18b5e1.jpeg?auto=format",
+      "votes_count": 124,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "目标任务范围明确，但资料没有展示生成结果或实际收益。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "介绍了重复运行共享层的设计，实际效果仍需验证。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "多领域代码任务可按真实产物评测，但尚无评测结果可借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要用代码制作游戏、3D 场景、CAD 或视频的人可能会用到它。资料没有说明他们原先具体怎样完成这些工作。",
+        "workflow": "可通过 Z.ai Chat、ZCode 或 Coding Plan 使用模型处理编程任务。介绍没有给出从输入需求到交付结果的具体步骤。",
+        "ai_value": "它是面向编程的模型，目标是协助生成多种代码作品。资料没有说明它如何理解需求或检查生成结果。",
+        "differentiation": "它主打同一组网络层运行两次，Z.ai 称这能在不增加参数的情况下加深推理。API 尚在计划中，想接入自有软件的人需要先确认是否能通过现有产品完成工作。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它采用 Loop Transformer，共享的一组网络层运行两次；“匹配 2T—3T 参数模型”是 Z.ai 的说法。",
+        "possible_approach": "如果自己做，可以先让同一组网络层处理输入，再把结果交给它再次处理；最后用游戏、3D 或 CAD 等实际编码任务检查效果。关键是确认重复计算确实改善结果，而非只增加处理步骤。",
+        "tradeoffs": "最该检查的是生成代码能否运行、产物是否符合要求；若不符合，用户仍要排错和修改。介绍没有提供这类任务的成功率或测试样例。",
+        "unknowns": "介绍没有展示游戏、3D、CAD 和视频任务各自的实际表现。"
+      },
+      "transferable_insights": [
+        "做面向多种创作任务的代码工具时，可分别用真实产物测试每类任务，避免用单一编程题代表整体能力。"
+      ],
+      "validation_questions": [
+        "在 Z.ai Chat 或 ZCode 中让它生成一个小型 3D 场景，代码能否运行，画面是否符合要求？",
+        "让它完成一个小型游戏任务，记录还需要多少轮修改才能得到可用结果。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "它把游戏、3D 和 CAD 等代码任务列为目标；但资料没有给出这些任务的实际结果，难以判断是否真能减少返工。"
+    },
+    {
+      "id": "1333880",
+      "name": "Munito AI",
+      "name_zh": "Munito AI",
+      "tagline_zh": "面向欧洲的开放模型推理 API，默认注重隐私",
+      "description_zh": "Munito AI 是面向欧洲的开放模型云服务，API 可调用 DeepSeek、GLM、Qwen 等模型，推理和存储留在欧盟。它还提供沙盒和云端编程代理，面向关键行业团队。",
+      "intro_zh": "给欧洲团队用 API 调用开放模型，并提供沙盒和云端编程代理。",
+      "url": "https://www.producthunt.com/products/munito-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/4A5556UPWPRIDZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/8ae193b7-a6ef-4725-b3f1-517693fa67ab.png?auto=format",
+      "votes_count": 113,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "面向谁、数据留在欧盟的用途都说得清楚，实际收益未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "数据驻留要求明确，但介绍没有解释具体实现。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "可借鉴明确标出数据所在区域，适用场景较具体。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要在欧盟处理数据的团队，可能想用开放模型又受数据存放地限制。若自行托管，还需处理模型和 GPU 部署。",
+        "workflow": "团队通过 API 请求其托管的模型并取得推理结果，也可使用沙盒或云端编程代理。介绍未说明具体配置步骤。",
+        "ai_value": "AI 用于运行开放模型并生成推理结果；介绍未说明沙盒和编程代理的具体工作方式。",
+        "differentiation": "托管 GPU 可能省去团队自行维护算力的工作。是否符合内部隐私要求，是最可能影响接入的疑问。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称 API 在其管理的 GPU 上提供 DeepSeek、GLM、Qwen 等模型推理，并将推理和存储留在欧盟。",
+        "possible_approach": "如果自己做，可以先把模型部署在欧盟区域的 GPU 上，再提供 API 接收请求、选择模型并返回结果，同时限定存储区域。",
+        "tradeoffs": "容易漏掉日志或备份的存放位置；若数据离开欧盟，敏感团队可能无法满足内部要求。",
+        "unknowns": "介绍没说请求内容是否留存、保留多久，隐私承诺是否覆盖日志和备份也不清楚。"
+      },
+      "transferable_insights": [
+        "做面向企业的 AI 服务时，明确写出推理和存储所在地区，适合数据驻留要求影响采购的场景。"
+      ],
+      "validation_questions": [
+        "用现有调用端发起请求，检查 API 格式是否兼容、需要改多少代码。",
+        "核实请求内容、日志和备份的实际存放区域及保留期限。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "把 GPU 托管与欧盟内推理放在同一服务中，可能减少自管负担；但“默认注重隐私”覆盖哪些数据仍不明确。"
+    },
+    {
+      "id": "1334942",
+      "name": "Yalqen Browser",
+      "name_zh": "Yalqen Browser",
+      "tagline_zh": "面向开发者的开源 Arc 替代浏览器",
+      "description_zh": "Arc 即将停止服务，但你的浏览习惯不必跟着改变。Yalqen 是一款免费的开源 Chromium 浏览器，提供垂直标签页、Spaces、分屏、内置广告拦截、开发者工具和可选 AI 面板；可导入 Arc 的 Spaces 与固定标签页，无需账号。",
+      "intro_zh": "给想从 Arc 迁移、尤其是开发者用的用户，把空间、固定标签页和开发工具放进一款浏览器。",
+      "url": "https://www.producthunt.com/products/yalqen-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/S5UM4B3N5OEH2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/bd1de71f-3a87-44cd-96e2-0ed5813add38.png?auto=format",
+      "votes_count": 104,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "面向 Arc 用户的迁移需求明确，但实际效果尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "导入空间和固定标签涉及数据映射，具体实现与保留程度未说明。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "空间整理与标签迁移可借鉴，但是否适合其他浏览器仍待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "依赖 Arc 的用户，尤其是开发者，可能想保留空间和固定标签的组织方式；换浏览器时重新整理会很麻烦。",
+        "workflow": "用户可导入 Arc 的 Spaces 和固定标签页，再用垂直标签、分屏、开发者工具等功能浏览；AI 面板是可选项。",
+        "ai_value": "介绍只说提供可选 AI 面板，没有说明它能做什么，暂时无法判断它对浏览有什么帮助。",
+        "differentiation": "它把 Arc 的空间和固定标签迁移作为卖点；如果导入后组织结构不完整，用户可能仍得手动整理。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它是免费的开源 Chromium 浏览器，支持垂直标签、Spaces、分屏、内置广告拦截、开发者工具和可选 AI 面板。",
+        "possible_approach": "如果自己做，可以先以 Chromium 为基础，再实现垂直标签、空间和分屏；迁移前先确认 Arc 能提供什么数据，再把空间和固定标签映射过来。",
+        "tradeoffs": "最容易出错的是迁移映射；若标签或空间对应不上，用户就得手动整理，迁移带来的省事感会减弱。",
+        "unknowns": "介绍没说明导入能否保留完整空间结构、标签顺序和其他设置。"
+      },
+      "transferable_insights": [
+        "做浏览器或工作台时，可以把相关标签放进独立空间，方便用户按任务切换。",
+        "做替代工具时，可以优先迁移用户已有的分组和固定项，减少重新整理的工作。"
+      ],
+      "validation_questions": [
+        "导入一组含多个 Spaces 和固定标签的 Arc 数据，核对分组与固定项是否保留。",
+        "打开常用开发站点，检查内置开发者工具能否满足日常调试需求。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "迁移 Arc 空间和固定标签可能省去重新整理；导入后能否完整保留原有组织方式仍是关键疑问。"
     }
   ]
 }
