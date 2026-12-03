@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-02",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-03T17:07:53+08:00",
+  "generation_error": false,
+  "products": [
+    {
+      "id": "1333286",
+      "name": "Wellows 2.0",
+      "name_zh": "Wellows 2.0",
+      "tagline_zh": "让 ChatGPT 和 Google AI 引用你，并持续引用",
+      "description_zh": "简介援引 SISTRIX 称，ChatGPT 引用的网址每周有 85% 会变化，Wellows 用来查看哪些引用持续出现、哪些地方需要修改。新版提供外联（联系其他网站）与引用持续性评分、附证据的逐页修改建议（含站内页面相互竞争和内部链接修复）、结合实时搜索结果及大语言模型（能生成文字的 AI）分析并遵循品牌规范的内容创作、按优先级排列的 30 天计划、可换上代理商品牌的报告，以及含 27 项检查、满分 100 分和具体修复建议的技术审查。",
+      "intro_zh": "给品牌内容团队和代理商用，找出 AI 持续引用的页面，并整理网站修改和内容计划。",
+      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/243GL5ZFTVGP75?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/375a6310-6a36-469f-9b3e-b01c778f2740.png?auto=format",
+      "votes_count": 359,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "逐页改法和优先级明确，但能否提高引用仍未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "引用反复变化时，如何测出持续性是具体难题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "持续性筛选可以借用于曝光监测和目标选择。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "争取 AI 引用时，团队要决定先改哪页、联系哪些网站，单次引用结果不足以支持这些选择。",
+        "workflow": "用持续性评分筛选外联页面，查看逐页修改建议，再参考排好顺序的 30 天计划安排工作。",
+        "ai_value": "大语言模型分析用于辅助内容创作，并结合品牌规范；介绍没说明 AI 是否也负责逐页诊断。",
+        "differentiation": "逐页给改法和证据，减少自行排查；已有优化工具的团队，可能不愿再维护一份任务清单。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到实时搜索结果、大语言模型分析，以及含 27 项检查、满分 100 分的技术审查。",
+        "possible_approach": "如果自己做，可以先固定一组问题，定期记录 AI 回答引用的网址，再按重复出现比例排序，关联页面修改清单。",
+        "tradeoffs": "同一问题的回答可能波动。把偶然引用当成稳定信号，可能让用户把外联精力投错页面。",
+        "unknowns": "持续性评分依据多长时间的观测？"
+      },
+      "transferable_insights": [
+        "做曝光监测时，可以连续记录同一批目标，区分偶然出现和持续出现，再帮助用户安排投入顺序。"
+      ],
+      "validation_questions": [
+        "重复查询同一组问题，检查高分页面是否仍经常被引用。",
+        "抽查一条修改建议，核对所附证据能否支持这项改动。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重把引用观察变成具体改页任务；但持续性评分是否可靠，还需要重复查询验证。"
+    },
+    {
+      "id": "1330659",
+      "name": "readywhen",
+      "name_zh": "readywhen",
+      "tagline_zh": "手机上的个人助手",
+      "description_zh": "readywhen 是手机上的个人助手，可通过电话、消息或语音留言交代事情，帮你记下答应做的事、提示谁在等你，也能接收留待回看的照片、查找团队聚会地点和记录收据。任何内容发出前都要经你确认，iPhone 可免费下载。",
+      "intro_zh": "给需要跟进承诺的人用，用电话或消息交代事情，让助手记下待办并提醒谁在等自己。",
+      "url": "https://www.producthunt.com/products/readywhen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/2QGL4QRXF2SMTL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/23672c69-65ed-4d2f-a7b7-8b891eff4f7f/f57b7343cf4066eb267e3beb37c138c75b5327086f1481e3c3b5e07e0a6dc28a.png?auto=format",
+      "votes_count": 270,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "承诺跟进和杂事记录的用途清楚，实际能省多少操作尚不明确。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "从口述中分清承诺与讨论是具体难点，但处理方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把准备内容与确认发送分开，适合会代用户发内容的助手。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "适合要跟进多件承诺的人。麻烦是既要记住答应做什么，也要记住谁在等。",
+        "workflow": "用电话、消息或语音留言交代事情，也可发照片或收据。它整理待办、查地点或记收据，对外发送前由你确认。",
+        "ai_value": "介绍没提 AI，主要靠接收口述和图片、整理事项及发送前确认来改善体验。",
+        "differentiation": "几类杂事能交给同一个助手，可能少切换工具。若结果还要抄回常用工具，用户可能不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先把口述转成文字，再找出“谁答应做什么”并存成待办。查地点和记收据分别处理，对外发送另设确认步骤。",
+        "tradeoffs": "最需防的是把讨论误记成承诺，否则用户还得清理本没答应的待办。",
+        "unknowns": "它从哪些内容判断你作出了承诺，介绍没说明。"
+      },
+      "transferable_insights": [
+        "做会替用户发消息的助手时，把内容准备与真正发送分开，发送前让用户明确确认。"
+      ],
+      "validation_questions": [
+        "发一段含“还没答应”的语音，检查它是否错记成待办。",
+        "拒绝一次发送确认，检查内容是否仍被发出。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把发送决定留给用户，是我最认可的取舍；下载虽免费，实际使用是否收费仍会影响能否长期用。"
+    },
+    {
+      "id": "1324569",
+      "name": "Thrivea",
+      "name_zh": "Thrivea",
+      "tagline_zh": "初创公司免费招聘，入职后继续管理人事",
+      "description_zh": "产品称可免费发布不限数量的职位、邀请全团队参与招聘、完成录用通知签署，并自动更新候选人进展。录用后，候选人会在 Thrivea 中转为员工记录，随后可请 Claude、ChatGPT、Slack 或 Pops 创建入职安排，使用时无需信用卡。",
+      "intro_zh": "给初创公司的招聘和人事同事用，将录用的候选人转成员工，再借助对话工具创建入职安排。",
+      "url": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/HAVQDTL6ZU6NII?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/bb831f7b-da33-4f90-973c-889f6fb29521.png?auto=format",
+      "votes_count": 269,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "招聘接入员工管理的用途明确，但入职安排能做到哪一步还不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "对话工具如何安全使用员工资料值得关注，但连接方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把上一步结果直接转成下一步记录，是具体可借用的做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "初创团队招到人后，还要准备入职。招聘与人事分开处理时，同一批资料可能要再录一次。",
+        "workflow": "发布职位，邀请团队参与招聘，完成录用通知签署。录用者转为员工后，可通过 Claude 等所列工具请求创建入职安排。",
+        "ai_value": "AI 用来创建入职安排，可能减少从零编写入职计划的工作。",
+        "differentiation": "介绍称全团队参与招聘也免费。已有招聘系统的团队，可能仍不愿为此迁移资料。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到可用 Claude、ChatGPT、Slack 或 Pops 创建入职安排，没说明具体连接方式。",
+        "possible_approach": "如果自己做，可以先把录用结果转成员工记录，再按提问者权限读取岗位和入职日期，让 AI 生成安排。",
+        "tradeoffs": "最容易出错的是资料读取权限。若不限制提问者能看的范围，AI 可能回答出他人的私人信息。",
+        "unknowns": "创建的入职安排是文字计划，还是系统中可操作的任务？"
+      },
+      "transferable_insights": [
+        "做采购审批产品时，可把获批申请直接转成采购单，不让用户再填一遍相同资料。"
+      ],
+      "validation_questions": [
+        "用无权查看某员工资料的账号提问，检查是否仍会返回该员工的信息？",
+        "从 Claude 请求创建入职安排，检查结果是可操作任务还是一段文字？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重录用资料能继续用于入职；但安排能否直接变成任务，会明显影响它到底省多少事。"
+    },
+    {
+      "id": "1322083",
+      "name": "Landbase",
+      "name_zh": "Landbase",
+      "tagline_zh": "面向 AI 智能体的商业数据，支持网页搜索之外的分析。",
+      "description_zh": "Landbase 称，它为 AI 智能体（能代人执行任务的软件）提供覆盖超 8 亿人和超 4000 万家公司的结构化数据（按字段整理的数据），并支持结合用户自有数据。它可用于比较数千家公司、分析公司特征和相关线索，回答复杂问题，给出计算结果或可用数据集，而不只返回网页链接和摘要。",
+      "intro_zh": "给需要批量比较企业的团队用，让 AI 智能体结合外部资料和自有记录，返回计算结果或数据集。",
+      "url": "https://www.producthunt.com/products/landbase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/6U5QVNNTUBYSUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/df05de7b-c4db-4c6c-ab88-7444c3c1cb93.png?auto=format",
+      "votes_count": 259,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "批量比较企业和结合内部记录的需求明确，实际收益仍需验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "内外部公司记录如何匹配值得深挖，但介绍没有实现细节。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把回答做成可继续处理的数据集，适合数据助手借用。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "业务团队筛选大量公司时，找到网页还不够。要回答比较、统计问题，还需要结合自己的记录。",
+        "workflow": "让智能体使用 Landbase 数据及自有记录，提出复杂问题，获取计算结果或数据集。介绍未说明具体接入步骤。",
+        "ai_value": "AI 智能体利用这些数据回答复杂问题。如何理解问题中的条件、执行计算，介绍没有展开。",
+        "differentiation": "可能省下手工拼接企业资料的工作。但自有记录要整理到什么程度，可能决定团队愿不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "向 AI 智能体提供人员及企业的结构化数据，支持结合自有数据，未披露具体实现技术。",
+        "possible_approach": "如果自己做，可以先用名称、网址匹配内外部公司记录，再让 AI 把问题转成筛选或统计条件，交给程序计算。",
+        "tradeoffs": "最难的是认对公司。同名企业若被合并，内部记录就可能算到另一家公司头上。",
+        "unknowns": "企业资料多久更新一次？"
+      },
+      "transferable_insights": [
+        "做客户筛选助手时，可以按条件返回公司数据表，而不只给链接，方便团队继续筛选和计算。"
+      ],
+      "validation_questions": [
+        "用两家同名公司的记录测试，检查是否会被错误合并。",
+        "选一条近期变更的企业信息，检查库中是否已经更新。"
+      ],
+      "category": "数据分析",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重能拿到可继续处理的数据集；但资料是否及时更新，会直接影响筛选结果是否可信。"
+    },
+    {
+      "id": "1339424",
+      "name": "Amazon Ergo",
+      "name_zh": "Amazon Ergo",
+      "tagline_zh": "Amazon 的编程 AI，权重（模型内部数值）可下载，标称每秒生成超 400 个词元（模型处理文字的片段）",
+      "description_zh": "Amazon Ergo 是面向编程、AI 智能体（代人执行任务的程序）和复杂专业任务的推理模型（能分步分析问题），总参数 1.1 万亿、每次计算启用 550 亿，一次最多处理 100 万词元。厂商称，它在 Amazon Bedrock 上每秒生成超 400 词元，输入、输出每百万词元分别收费 1、3 美元，限量预览的 Turbo 模式可达每秒 2,200 词元；模型可下载、微调（用自有数据继续训练）、修改，并在自有设备上商用部署。",
+      "intro_zh": "给开发者和编程助手团队用的模型，可辅助处理代码任务，也能下载后在自有设备部署。",
+      "url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/LKEAIVFAWQDDVF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/616b03cf-b837-4e40-88e4-38f4d8c098ab.jpeg?auto=format",
+      "votes_count": 142,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "编程用途和部署选择清楚，但实际任务效果尚无材料支持。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "总参数与每次启用参数的差别，带出了具体的自建设备问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "在线调用与下载版本并行，适合借给有自建需求的开发者工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发编程助手的团队，会关心生成代码要等多久，也会关心能否按自家任务修改模型。",
+        "workflow": "可在 Amazon Bedrock 上调用，也可下载模型，按需微调或修改，再部署到自有设备。",
+        "ai_value": "AI 用来生成代码、分析复杂问题。介绍没有给出代码质量测试，输出快不等于少返工。",
+        "differentiation": "对需要定制模型的团队，可下载比只能在线调用多了修改空间；但团队可能不愿额外维护运行环境。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "总参数 1.1 万亿、每次计算启用 550 亿，一次最多处理 100 万词元，支持下载和自行部署。",
+        "possible_approach": "如果自己做，可以先选允许修改和分发的模型，用代码样例继续训练，再提供在线调用和下载版本。",
+        "tradeoffs": "自建时若只按每次启用的参数估算设备需求，可能忽略完整模型的存放和加载，导致下载后仍跑不起来。",
+        "unknowns": "介绍没有给出自建部署的最低设备配置。"
+      },
+      "transferable_insights": [
+        "做面向企业的 AI 工具，可同时提供在线调用和下载版本，让团队先测试任务效果，再决定是否自行部署。"
+      ],
+      "validation_questions": [
+        "用现有项目的测试，检查模型生成的代码修改能否通过。",
+        "在计划使用的设备上，检查模型能否完成加载。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重能按自家代码任务修改模型；但设备要求不明，允许自建不代表团队现有设备就能运行。"
+    },
+    {
+      "id": "1333124",
+      "name": "GWork",
+      "name_zh": "GWork",
+      "tagline_zh": "让员工在日常工作环境中安全使用 AI",
+      "description_zh": "GWork 是 GPTBots.ai 的企业 AI 工作区，可连接公司已有系统和工具，把员工的日常请求转成报告、分析结果、文档和幻灯片。IT 可以在一处管理访问权限、获准使用的 AI 能力、安全、用量和费用。",
+      "intro_zh": "给企业员工用的 AI 工作区，连接公司已有工具，把日常需求转成报告和文档。",
+      "url": "https://www.producthunt.com/products/gptbots-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ZEQD75MQ2F4RGE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/51e3d105-3442-4eca-8e2b-25ac9e52f3f2.jpeg?auto=format",
+      "votes_count": 119,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "员工做材料、IT 管使用的分工清楚，实际省时程度待验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "保留原系统权限是具体难题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "先限定可用能力再开放使用，可借给企业 AI 产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "员工要在现有办公环境里完成报告等工作，IT 还要管好谁能用 AI、能用哪些能力。",
+        "workflow": "连接公司现有系统后，员工提出需求，获得报告等材料。IT 在一处管理权限、可用能力、用量和费用。",
+        "ai_value": "AI 负责把请求转成工作材料。介绍没说明它如何查找所需资料或核对生成结果。",
+        "differentiation": "把内容生成接到已有工具上，可能少搬资料。但企业若担心越权读取，仍可能不愿接入。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到连接现有系统，但没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先接一个办公系统，按员工权限读取资料，再让 AI 生成文档。让 IT 设置可用能力，并记录用量和费用。",
+        "tradeoffs": "难点是读取资料时保留原系统的权限。否则员工可能从生成的报告里看到本来无权查看的信息。",
+        "unknowns": "支持哪些现有办公系统，介绍没有列出。"
+      },
+      "transferable_insights": [
+        "做企业 AI 工具时，可让 IT 先划定员工能用的能力，再向员工开放，适合需要统一管理的公司。"
+      ],
+      "validation_questions": [
+        "用无权查看某份文档的账号提问，生成结果会不会泄露该文档内容？",
+        "选一个团队常用的办公系统，能否直接接入？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重 IT 能统一限制可用能力并管理费用；但权限能否沿用原系统的设置，仍需验证。"
+    },
+    {
+      "id": "1339303",
+      "name": "Next Gen Zaps by Zapier",
+      "name_zh": "Next Gen Zaps by Zapier",
+      "tagline_zh": "智能助手搭建流程，Zapier 负责持续运行。",
+      "description_zh": "向 Claude、ChatGPT 或 Cursor 描述任务，智能助手会搭建 Zap（自动化流程），关闭聊天后它仍会继续运行。介绍称，这些流程可跨 10,000 多个应用运行，每次使用相同步骤，仅在需要判断时使用 AI，出错时由 Zapier 自动生成修复方案。",
+      "intro_zh": "经常跨应用处理重复任务的团队，可以用聊天描述要求，让助手搭建持续运行的流程。",
+      "url": "https://www.producthunt.com/products/zapier?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/Y3D57RKH4GEW44?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/4c326785-b526-4612-a7d8-26fbf66919aa.jpeg?auto=format",
+      "votes_count": 115,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "持续执行和故障修复对应明确需求，但修复效果尚未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "固定步骤与按需判断的分工清楚，修复不改规则是具体难点。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "固定操作交给程序、判断交给 AI，适合重复处理任务的工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "经常跨应用处理重复任务的团队，既要搭好流程，还要处理运行故障。",
+        "workflow": "向 Claude、ChatGPT 或 Cursor 描述任务，助手会生成 Zap。关闭聊天后，流程仍会运行。",
+        "ai_value": "AI 负责搭建流程；执行时，只在需要判断的步骤介入。",
+        "differentiation": "除了生成流程，还会生成修复方案，意在减少后续维护。已有稳定流程的团队，可能不愿为换工具重新配置。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称 Zaps 可跨 10,000 多个应用运行。",
+        "possible_approach": "如果自己做，可以先把任务拆成固定步骤，连接所需应用，再交给聊天之外的程序持续执行。需要判断时用 AI，修复方案先用样例检查。",
+        "tradeoffs": "最难的是修复时不改掉原任务规则。若改错后投入运行，流程可能不报错，却处理错事。",
+        "unknowns": "生成的修复方案会直接生效，还是等用户确认？"
+      },
+      "transferable_insights": [
+        "做工单分派工具时，可让程序负责转交，只让 AI 判断该交给哪组人。"
+      ],
+      "validation_questions": [
+        "关闭聊天后，已生成的流程还能否完成下一次任务？",
+        "用样例让某一步失败，检查生成的修复方案是否仍符合原业务规则？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "固定步骤可能让出错原因更好查；但修复何时生效，介绍没有交代。"
+    },
+    {
+      "id": "1157747",
+      "name": "Kanbanq",
+      "name_zh": "Kanbanq",
+      "tagline_zh": "面向游戏团队的任务看板，让机器人成为队友",
+      "description_zh": "Kanbanq 是面向朋友小队到工作室的简洁实时任务看板，整队统一收费，可免费开始使用。0.4 版支持粘贴游戏设计文档让助手建板、邀请各有独立资料的机器人、让接入的 AI 了解文件与卡片及评论、用 GitHub（代码托管平台）提交移动卡片；卡片内可播放音频、拖动视频进度、旋转三维模型，还能为游戏、客户或合作方分别建立空间。",
+      "intro_zh": "给游戏开发团队用的实时任务看板，把任务和相关素材放在一起，供成员和机器人协作。",
+      "url": "https://www.producthunt.com/products/kanbanq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/JAYYRGYIYWABPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/227093bf-521c-4d2b-98ce-91d8c602186b/25e627dd7426dee732f02417c2ac6345fff0e52f3dcbecc46a9ba955aaa3f8fb.jpeg?auto=format",
+      "votes_count": 104,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "建板、素材查看和进度管理的用途明确，省时程度未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "资料更新后机器人是否同步知情，是具体且影响使用的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把素材预览放进任务卡，可借用于同样依赖素材协作的产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "游戏团队进入开发时，需要把设计文档变成可跟踪的任务，还要把讨论与对应素材放在一起。",
+        "workflow": "粘贴游戏设计文档，让助手搭好看板；可邀请机器人作为成员加入。每个游戏、客户或合作方都能设独立空间。",
+        "ai_value": "接入的 AI 能了解文件、卡片和评论，可能减少反复向助手交代项目背景的工作。",
+        "differentiation": "卡片内就能听音频、拖动视频进度、转动模型，减少切换查看工具的需要；已有看板的团队可能不愿搬任务。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "GitHub 代码提交可以触发任务卡片移动。",
+        "possible_approach": "如果自己做，可以先让 AI 把设计文档整理成任务草稿，再让机器人按项目读取文件、卡片和评论。",
+        "tradeoffs": "难点是让机器人及时读到更新；若评论改了、它还用旧内容，建议就可能过时。",
+        "unknowns": "AI 能读到附件正文，还是只能知道有哪些文件？"
+      },
+      "transferable_insights": [
+        "做音视频或三维素材协作工具时，可把预览放进任务卡，让讨论和待办指向同一份素材。"
+      ],
+      "validation_questions": [
+        "粘贴一份已有设计文档，检查生成看板有没有漏掉关键任务。",
+        "修改卡片评论后，请机器人复述新要求，检查它是否读到了更新。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重助手能带着项目资料工作；但“了解文件”是否包含文件正文，会影响它究竟能帮多少忙。"
+    },
+    {
+      "id": "1339433",
+      "name": "Willow for Android",
+      "name_zh": "Willow for Android",
+      "tagline_zh": "在任何应用中，把语音变成可直接发送的文字",
+      "description_zh": "Willow 现已推出安卓版，点击悬浮麦克风说话，就能在当前应用中得到整理好格式的文字。你可以保留常用键盘，用 100 多种语言听写，把姓名加入词典，并在发送前调整语气、语法或长度。",
+      "intro_zh": "给在安卓手机上写消息的人用，把口述整理成文字，放进正在使用的应用里。",
+      "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3XTL6UKSYE6DFB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6b33afaa-7654-4b45-b63b-9be0c3fef5a6.jpeg?auto=format",
+      "votes_count": 102,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "听写和发送前改写解决了明确的输入需求。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "跨应用填字有具体难点，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "发送前调整措辞的做法，可以借给客服回复工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "安卓用户要写较长消息、又不想逐字输入时会需要它。口述提供内容，发送前还可以整理措辞。",
+        "workflow": "点悬浮麦克风说话，文字会出现在当前应用。发送前可按语气、语法或长度改写。",
+        "ai_value": "介绍没提 AI，主要靠语音听写和发送前改写来减少手动输入与修改。",
+        "differentiation": "可以保留常用键盘，不必为听写更换键盘。悬浮按钮若挡住操作，可能让人不愿常开。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确支持百余种语言听写和自定义词典，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先把录音转成文字，再按用户要求改写，最后在用户授权后填入当前输入框。",
+        "tradeoffs": "最容易出错的是把文字填到正确位置。若写错输入框或覆盖原文，用户就得重新编辑。",
+        "unknowns": "录音是否会上传到手机以外，介绍没说。"
+      },
+      "transferable_insights": [
+        "做客服回复工具时，可以把语气和长度调整放在发送前，让用户改完再发。"
+      ],
+      "validation_questions": [
+        "在常用应用已有文字的输入框里听写，能否准确插入光标所在位置？",
+        "对含姓名和数字的句子做改写，能否保留原意？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重的是在当前应用里完成听写和改写，可能少些手动编辑；但“任何应用”的实际支持范围还要确认。"
+    },
+    {
+      "id": "1316470",
+      "name": "Buildrship",
+      "name_zh": "Buildrship",
+      "tagline_zh": "粘贴链接，宣称 30 秒内可向受众发布产品",
+      "description_zh": "Buildrship 由一位自称 14 岁的开发者创建，面向没有粉丝的首次发布者；v2.5 让 AI 助手 Arc 审查链接，称 30 秒内上线，要求先访问再投票，并宣称没有机器人。它支持免费发布，提供免费的搜索优化和 AI 适配检查、每日四次 DR（域名评分）追踪及分享卡片，以及每周榜单、优惠、评价、回顾和新界面，称排名看作品而非人脉。",
+      "intro_zh": "给缺少粉丝的产品作者用，提交链接发布作品，面向平台受众展示产品。",
+      "url": "https://www.producthunt.com/products/buildrship?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VZIDBSBJSJH5HJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/7d44fc14-7e1f-425f-a9ae-aeefe68542b0/d768c7f037e8727d06ce2d0eb61c748da7c452c246368d10e48f019f35ebd607.jpeg?auto=format",
+      "votes_count": 95,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "免费发布的用途清楚，但能带来多少真实关注尚不明确。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "访问记录能否证明真人参与，是一个具体的防刷票问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "投票前先打开作品的规则，可以借到作品社区。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "首次发布又缺少粉丝的作者，需要让人看到产品。仅把产品上线，并不能解决曝光问题。",
+        "workflow": "在 Launch Chat 中粘贴链接，Arc 审查后发布。平台称可在 30 秒内完成。",
+        "ai_value": "AI 负责发布前的链接审查。介绍没说具体检查哪些内容，不能将其当作产品质量认证。",
+        "differentiation": "免费提供现成的展示入口，但受众规模不明，可能让作者不愿把发布精力押在这里。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到 AI 助手 Arc，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先读取网页内容，交给 AI 按发布规则审查，再生成展示页；投票前核对访问记录。",
+        "tradeoffs": "难在判断访问者是不是真人。自动程序也可能先访问再投票，继续干扰榜单。",
+        "unknowns": "平台能给新产品带来多少真实访问，介绍没说。"
+      },
+      "transferable_insights": [
+        "做作品社区时，可以把打开作品设为投票前提，给用户一个先了解作品再表态的机会。"
+      ],
+      "validation_questions": [
+        "用带来源标记的产品链接发布，检查一周内平台带来的访问量。",
+        "在获准的测试中，让自动程序先访问再投票，检查是否被拦截。"
+      ],
+      "category": "金融商业",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "免费发布让新作者能低成本尝试；但没有受众数据，不能把上线速度当成推广效果。"
+    }
+  ]
+}
