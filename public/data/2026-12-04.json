@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-04",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-06T00:18:39+08:00",
+  "generation_error": false,
+  "products": [
+    {
+      "id": "1302849",
+      "name": "SoduWork",
+      "name_zh": "SoduWork",
+      "tagline_zh": "让 AI 为不同岗位工作",
+      "description_zh": "SoduWork 是一个开源工作区，用户设定标准，AI 智能体负责执行任务。用户写下目标和验收条件后，AI 会规划、执行并展示过程；用户可在人工检查点审批，并依据证据签核交付物。它支持在聊天中启用 37 种以上工作技能、接入已有 AI 智能体并记录操作；产品称采用 MIT 许可证，目前处于公开测试版。",
+      "intro_zh": "面向需要把任务交给 AI 的团队，用目标和验收条件派活，并在交付前检查过程与证据。",
+      "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ZY3GAZ4OGNA62R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format",
+      "votes_count": 397,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "任务标准、执行过程和审批方式说得清楚，但实际能省多少检查时间尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "人工检查和证据签核提出了具体问题，但智能体接入方式等实现细节未说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "目标、验收条件和人工检查点的做法明确，能借鉴到需要审核 AI 产出的任务中。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "适合要把有明确交付标准的工作交给 AI、又需要人工把关的团队。目标、验收条件和结果证据都要核对；介绍没有说明团队原来如何处理这些事。",
+        "workflow": "用户写下目标和验收条件，再把任务交给 AI。AI 规划、执行并展示过程，用户在检查点审批，最后依据证据签核交付物；聊天中还可启用工作技能或接入已有智能体。",
+        "ai_value": "AI 负责规划和执行任务，并展示过程。工作技能可在聊天中启用；介绍没有说明 AI 使用什么模型。",
+        "differentiation": "它把验收条件、人工审批点和证据签核放进任务过程，方便团队检查 AI 交付物。最可能的阻碍是现有智能体能否顺利接入，介绍没有给出接入细节。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称产品开源并采用 MIT 许可证，支持 37 种以上工作技能、接入已有 AI 智能体并记录操作；未说明模型或接入方式。",
+        "possible_approach": "如果自己做，可以先让用户写清目标和验收条件，再让智能体规划、执行并保存过程证据，最后交给人在检查点审批。关键是让每条证据对应到具体验收项。",
+        "tradeoffs": "最容易出错的是证据没有真正证明交付物符合验收条件。用户可能因此误批结果，或仍得自己重新核查。",
+        "unknowns": "没有说明支持接入哪些智能体、如何连接；这决定团队能否沿用已有工具。"
+      },
+      "transferable_insights": [
+        "做会产出文案或分析的产品时，可以先让用户写验收条件，再要求 AI 展示对应依据供人检查；适合需要人工把关的任务。"
+      ],
+      "validation_questions": [
+        "接入团队常用的一个智能体，检查能否完成任务并留下可查看的操作记录。",
+        "用一项有明确验收条件的真实任务，检查每条证据是否确实支持对应结果。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把验收条件和证据放进 AI 任务审批过程，可能减少只凭最终结果判断的麻烦；但现有智能体能否顺利接入仍不清楚。"
+    },
+    {
+      "id": "1333200",
+      "name": "finerd split",
+      "name_zh": "finerd split（群聊分账工具）",
+      "tagline_zh": "用于群聊分摊开销的 AI 助手",
+      "description_zh": "把 finerd split 加入现有的 WhatsApp、Telegram 或 iMessage 群聊，发送“我付了 300 美元的 Airbnb 费用”，它会记录支出并计算成员间的欠款。产品称可减少催款，不必让朋友另装 Splitwise 或 Tricount，并免费支持任意币种。",
+      "intro_zh": "面向常在群里共同消费的人，把垫付金额发进聊天，查看成员间谁欠谁。",
+      "url": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/4f591a23-ea68-45fe-9179-47d19e8ca7dc.png?auto=format",
+      "votes_count": 373,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "群聊记账和计算欠款的用途明确，但是否能处理实际还款尚不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "自然语言记账容易遇到分摊对象不明确的问题，具体实现没有说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把记账入口放进已有群聊的做法明确，适合多人共同消费的场景。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "多人共同消费时，要记下谁垫了钱、哪些人参与，再算各自欠款。若用单独的分账应用，还要切换聊天并让成员加入。",
+        "workflow": "把 finerd split 加进 WhatsApp、Telegram 或 iMessage 群聊；在群里发送付款金额和用途，它会记录支出并计算谁欠谁。",
+        "ai_value": "AI 根据群聊里的文字识别支出并计算欠款。介绍没有说明它如何确认哪些成员参与分摊。",
+        "differentiation": "把记账入口放在已有群聊里，少一次切换应用；但全组要接受把消费记录发在群聊中。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它是 AI agent，支持 WhatsApp、Telegram、iMessage 群聊和任意币种；介绍没说具体用什么技术实现。",
+        "possible_approach": "如果自己做，可以先从消息里识别付款人、金额和用途，再确认参与分摊的人和规则，最后累计每人垫付与应付的金额。",
+        "tradeoffs": "最容易出错的是判断谁参与、如何分摊。若系统猜错，群成员看到的欠款金额就会不对，还得重新核对。",
+        "unknowns": "产品是否能代为收款，还是只计算谁欠谁，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做多人共同消费产品时，可以把记账入口放进大家已经在用的群聊，减少切换应用的步骤。"
+      ],
+      "validation_questions": [
+        "在群里记一笔多人消费，检查参与分摊的人和每人应付金额是否符合预期。",
+        "核实“拿回垫付款”是指产品实际处理收款，还是只展示欠款金额。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "在现有群聊里记账能省去另开分账应用的步骤；但资料没说它是否处理实际收款。"
+    },
+    {
+      "id": "1186391",
+      "name": "Otari by Mozilla AI",
+      "name_zh": "Otari by Mozilla AI",
+      "tagline_zh": "智能体所需的模型与工具，一处接入。",
+      "description_zh": "Otari 是 Mozilla AI 开发的开源 AI 网关，让智能体通过一个 API 调用开放权重模型、前沿模型、网页搜索、代码执行和 MCP（连接智能体与外部工具的协议）。它可以按智能体设置可用模型和工具、检查每次请求、记录调用而不保存提示词或回复，并在服务商故障时切换备用项。",
+      "intro_zh": "做智能体的开发者，以前若分别接入模型和工具，现在可用一个入口配置调用权限。",
+      "url": "https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SLPSJ2ER5R52BR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/a4ca2ef2-d94d-454b-8397-91bf722ad121.png?auto=format",
+      "votes_count": 317,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "用途和管理功能明确，但实际省时效果没有验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "统一调用和故障回退涉及兼容问题，具体实现未说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按智能体设权限、少存敏感内容和配置备用服务都可借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者要让智能体使用多种模型和工具时，可能需要分别处理接入和权限；若还要追踪调用，也得考虑记录哪些信息。",
+        "workflow": "把智能体接到统一入口，再为它设置可用模型和工具；网关检查请求、记录调用，服务商故障时尝试备用项。",
+        "ai_value": "介绍没有说 Otari 自己用 AI 执行任务；它负责管理智能体对模型和工具的调用。",
+        "differentiation": "若原先分别接入各家服务，统一入口可减少分开配置。最可能的换用顾虑是现有智能体是否兼容，以及迁移是否要改调用方式。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它是开源 AI 网关，提供单一 API（软件之间传请求的入口）、权限设置、请求防护、调用记录和故障回退；具体实现技术未说明。",
+        "possible_approach": "如果自己做，可以先设一个统一请求入口，把智能体的请求转给对应模型或工具；再配置每个智能体的权限、请求检查和调用记录，最后设置备用服务。难点是让不同服务的请求和结果都能对上。",
+        "tradeoffs": "最容易出错的是不同模型或工具的请求格式、返回结果不兼容；智能体可能拿不到预期结果，故障回退也可能无法接着原任务工作。",
+        "unknowns": "介绍未说明具体支持哪些模型和工具，也未说明故障时如何选择备用项。"
+      },
+      "transferable_insights": [
+        "做多模型产品时，可以按智能体设置可用服务，避免所有智能体默认拥有相同权限。",
+        "记录调用时可以只保留排查所需信息；适用于不希望日志包含用户输入或模型回复的场景。"
+      ],
+      "validation_questions": [
+        "查看调用日志，确认其中没有提示词或模型回复。",
+        "让一个模型服务故障，检查备用项能否返回智能体可用的结果。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "按智能体设权限并避免在日志中保存对话内容，可能简化管理；但服务兼容范围和故障回退表现仍不清楚。"
+    },
+    {
+      "id": "1333591",
+      "name": "Pictory",
+      "name_zh": "Pictory",
+      "tagline_zh": "在 Pictory、Claude 或 ChatGPT 中制作完整视频",
+      "description_zh": "团队已有的创意、文章、演示文稿和录音，可作为制作视频的材料。Pictory 3 的 AI 视频代理会规划脚本、生成场景、挑选素材并加入旁白和音乐；用户可逐场修改、检查脚本与场景，选择 Lite、Standard 或 Max Mode，并在渲染前确认费用。",
+      "intro_zh": "面向手头有文章、演示稿或录音的团队，把材料交给它生成视频脚本、场景、素材、旁白和音乐。",
+      "url": "https://www.producthunt.com/products/pictory?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/C7UP7HI3LS5JWP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7eebe6a4-0776-4e95-bf66-0d20dea230cb.jpeg?auto=format",
+      "votes_count": 288,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "对象和制作任务说得清楚，但实际成片质量和省时程度没有验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "脚本与画面匹配是关键难点，介绍没有说明具体技术或效果。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "逐场检查和渲染前确认费用，可借鉴到有生成成本的创作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "内容团队有文章、演示稿或录音，想把它们做成视频时，脚本、画面、旁白和音乐都要安排。制作过程的这些环节可能比较费事。",
+        "workflow": "用户向 AI 视频代理说明需求，它规划脚本、生成场景、挑选素材并添加旁白和音乐。用户检查脚本和场景，按场修改，再选择 Lite、Standard 或 Max Mode，并在渲染前确认费用。",
+        "ai_value": "AI 负责把需求整理成脚本和场景，并为视频挑选素材、添加旁白与音乐。",
+        "differentiation": "它把脚本、场景和素材安排交给 AI 先生成，用户还能逐场改。仍需检查画面是否合适；如果团队审核很细，修改可能占去省下的时间。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称其 AI 视频代理可规划脚本、创建场景、挑选素材并添加旁白和音乐；没有说明具体使用什么技术。",
+        "possible_approach": "如果自己做，可以先把文章拆成旁白脚本和场景，再为每场匹配素材、配音和音乐，最后允许逐场修改并在渲染前显示费用。",
+        "tradeoffs": "最容易出错的是场景与素材匹配不准；画面若没表现脚本所说的内容，用户就得手动换素材或重改场景。",
+        "unknowns": "Lite、Standard 和 Max Mode 的费用及成片差异分别是什么？"
+      },
+      "transferable_insights": [
+        "做 AI 图片或视频工具时，可以让用户先检查分段结果、逐段修改，再开始耗费资源的生成。",
+        "做按生成量收费的工具时，可以在执行前展示预计费用，让用户先选质量或成本档位。"
+      ],
+      "validation_questions": [
+        "拿一篇团队已有的文章生成视频，检查脚本和每个场景是否准确对应原文。",
+        "选择一种模式渲染，核对渲染前显示的费用是否与最终费用一致。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "它能先替团队安排脚本、场景和素材，并允许渲染前确认费用；但各模式实际费用与成片差异尚不清楚。"
+    },
+    {
+      "id": "1342382",
+      "name": "Deeta",
+      "name_zh": "Deeta",
+      "tagline_zh": "记住你需要了解的联系人信息",
+      "description_zh": "Deeta 会记住你了解到的联系人信息，例如孩子姓名、愿望清单和喜欢的餐厅，并从 iPhone 通讯录开始、与 Apple 通讯录同步。你可用日常语言提问，由设备本地或你选择的 AI 回答；分享资料后，对方的副本会保持更新，资料在 iPhone 上加密，相关密码学经 Cure53 审计。",
+      "intro_zh": "给常用 iPhone 通讯录的人，记录朋友偏好并用日常语言查找；也可把自己的资料分享给联系人。",
+      "url": "https://www.producthunt.com/products/deeta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/NKZE2VV2LGN2PR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7c989ce5-4545-46f9-9b22-8df1c7aeccd7.png?auto=format",
+      "votes_count": 171,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "用途和联系人细节查询场景清楚，但手动补充信息的负担未知。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "本机或自选 AI 回答、联系人同步和加密值得关注，具体实现未说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把补充信息关联现有联系人并支持分享更新，是可借鉴的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "适合想记住朋友偏好、孩子姓名等细节的人。麻烦在于需要时想不起这些信息；资料没有说明用户原来怎么记录。",
+        "workflow": "从 iPhone 通讯录开始，把了解到的信息告诉 Deeta；之后用日常语言提问，也可以分享自己的资料，让对方的副本保持更新。",
+        "ai_value": "AI 可回答关于联系人的自然语言问题，也可选择在设备本地回答。资料说需要用户告诉它新信息，没有提到自动提取。",
+        "differentiation": "它把联系人细节和 Apple 通讯录同步，并支持分享更新。最可能的使用阻力是需要主动补充新信息。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它同步 Apple 通讯录，可由设备本地或用户选择的 AI 回答；信息在 iPhone 上加密，密码学经 Cure53 审计。",
+        "possible_approach": "如果自己做，可以先把补充信息关联到联系人，再让用户用自然语言查找；分享时同步选定条目，并处理双方修改冲突。",
+        "tradeoffs": "最容易出错的是共享副本同步；更新延迟或冲突可能让对方看到旧信息，或覆盖新内容。",
+        "unknowns": "介绍没说明用户能否选择分享条目或撤回分享，这会影响录入个人信息时的顾虑。"
+      },
+      "transferable_insights": [
+        "做通讯录或客户管理产品时，可把零散备注挂到现有联系人上，再支持自然语言查找；适合已有稳定联系人清单的场景。"
+      ],
+      "validation_questions": [
+        "录入容易混淆的联系人偏好，再用自然语言提问，答案是否对应正确的人？",
+        "分享一条资料后修改原记录，对方的副本是否随之更新？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把联系人细节关联到现有通讯录，查找时更直接；手动录入负担和分享控制方式仍不清楚。"
+    },
+    {
+      "id": "1342986",
+      "name": "Propello",
+      "name_zh": "Propello",
+      "tagline_zh": "把 Claude / Codex 订阅变成类似 Lovable 的应用构建工具",
+      "description_zh": "Propello 可连接 Claude、Codex、Gemini 或 Cursor，让用户用已有的 AI 订阅构建网站和全栈应用。它提供带登录、数据库、文件存储、实时预览及发布前检查的云端工作区；构建免费，每个在线应用每月 8 美元，含 40 小时构建时间和每月 50 万次访问，也可导出代码或使用开源模板。",
+      "intro_zh": "面向用 Claude、Codex 等编程助手做应用的人，连接云端工作区来构建、预览并发布网站或全栈应用。",
+      "url": "https://www.producthunt.com/products/propello-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ATJZYJDB7RKBK6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/3af9d27d-88e8-404c-a798-58ee77fd9038/d1316f4761eb8787ed7d8e6e88dbf5bdcc242f5fc7b5a18abce8f2193451e345.png?auto=format",
+      "votes_count": 128,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标用户、配套服务和收费方式明确，实际构建效果未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "涉及助手接入和发布检查，但未说明具体实现与检查标准。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把编程助手、预览和应用所需服务放进同一工作区的做法可借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用编程助手做网站或全栈应用的人，可能还要另行准备登录、数据库、文件存储和发布环境。",
+        "workflow": "连接 Propello 与 Claude、Codex、Gemini 或 Cursor，用助手构建应用；在工作区预览并完成发布前检查，再发布到自己的域名，也可导出代码。",
+        "ai_value": "AI 助手用于构建网站和应用；Propello 提供配套工作区。介绍未说明 AI 如何生成或修改代码。",
+        "differentiation": "它把编程助手、云端服务、预览和发布前检查放在一起，可能减少自行拼接服务的工作。每个在线应用的月费和使用上限可能让人犹豫。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍列出登录、数据库、文件存储、实时预览，以及设计、搜索引擎优化、速度和安全检查。",
+        "possible_approach": "如果自己做，可以先让编程助手连接到可预览的云工作区，再接上登录、数据库和文件存储，最后在发布前跑检查。",
+        "tradeoffs": "最容易出错的是生成的代码与登录或数据库配置没对上；预览能打开，发布后登录或保存数据仍可能失败。",
+        "unknowns": "介绍未说明自动检查怎样判断问题是否通过。"
+      },
+      "transferable_insights": [
+        "做面向编程助手用户的建站工具时，可把预览、登录和数据存储放进同一工作区，减少用户自行拼接服务的准备工作。"
+      ],
+      "validation_questions": [
+        "用它做一个带登录和数据保存的应用，发布后这两项能否正常工作？",
+        "发布前检查能否发现实际问题，并给出可执行的修改方向？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把常用编程助手接到带登录和数据存储的工作区，能省去部分环境准备；但自动检查能否发现真实问题还不清楚。"
+    },
+    {
+      "id": "1304445",
+      "name": "Mikama for Stripe",
+      "name_zh": "Mikama for Stripe",
+      "tagline_zh": "把 Stripe Dashboard 用作一套完整账簿",
+      "description_zh": "Mikama 将 Stripe Dashboard 作为会计系统，是一款读取 Stripe 数据并结合银行流水建立复式账簿的应用；产品称它只从 Stripe 读取数据，由 Synder 团队开发。它会把每笔打款与银行入账匹配，报表数字可追到对应分录，Claude 或 ChatGPT 也能读取账簿；产品称可免费在测试模式下 5 分钟试用。",
+      "intro_zh": "给用 Stripe 收款并要做账的商家，把 Stripe 交易和银行流水整理成复式账簿，并核对每笔打款。",
+      "url": "https://www.producthunt.com/products/mikama-for-stripe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/X55AGRKYQIUCKT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/2bece1e4-f11b-4e92-b73d-797f23807488/14d87961c74db2f92b354836c8d0f69ee09d469df69f7d7540a00c3cfec3c014.png?auto=format",
+      "votes_count": 126,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "明确说明了账簿、打款对账和分录追溯能解决的具体工作。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "复式记账和银行对账有具体实现难点，但介绍没说明处理规则。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "报表数字可追到分录、AI读取同一账簿，都是可借鉴的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "使用 Stripe 收款、还要核对银行入账和维护账簿的商家可能需要它。麻烦在于 Stripe 收款记录、银行流水和会计分录要能对得上。",
+        "workflow": "应用从 Stripe 数据和银行流水建立复式账簿；每笔打款匹配银行入账。用户可从报表数字查看对应分录，也可让 Claude 或 ChatGPT 读取账簿。",
+        "ai_value": "介绍只说 Claude 或 ChatGPT 可以读取账簿，没说 AI 会自动记账或分析。报表数字来自账簿。",
+        "differentiation": "账簿和打款对账集中在 Stripe Dashboard，报表还能追到分录。若现有会计系统仍要作为正式账本，可能会需要维护两套记录。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是 Stripe App，用 Stripe 数据和银行流水建立复式账簿；产品称对 Stripe 只读，并支持 Claude 或 ChatGPT 读取账簿。",
+        "possible_approach": "如果自己做，可以先把 Stripe 交易和银行流水整理成统一记录，再按借贷规则生成分录，接着匹配打款与银行入账，最后让报表数字能打开对应分录。",
+        "tradeoffs": "最容易出错的是打款与银行入账的匹配；若匹配错，账簿和报表数字都会偏，用户还得手动查账。",
+        "unknowns": "介绍没说明银行流水如何接入、支持哪些账户。"
+      },
+      "transferable_insights": [
+        "做财务报表时，让用户从汇总数字直接查看对应分录，方便核对数字来源。",
+        "若要让 AI 回答账务问题，可让它读取账簿中的数字，并保留数字对应的分录出处。"
+      ],
+      "validation_questions": [
+        "挑一笔含手续费的 Stripe 打款，检查它与银行入账及账簿记录是否匹配。",
+        "让 Claude 或 ChatGPT 查询一项报表数字，检查回答能否对应到账簿分录。"
+      ],
+      "category": "金融商业",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "报表数字能追到实际分录，便于核对；但银行流水的接入方式和账户覆盖范围还不清楚。"
+    },
+    {
+      "id": "1340733",
+      "name": "Rho SAFEs",
+      "name_zh": "Rho SAFEs",
+      "tagline_zh": "投资人点头后，快速发出 SAFE 融资协议。",
+      "description_zh": "可在 Rho 内创建、签署并发送 SAFE，公司与投资人可在同一处签名。投资人签署后会自动收到付款信息；团队可跟踪协议状态，也能用自然语言查询 SAFE。",
+      "intro_zh": "面向通过 SAFE 融资的公司，创建并发送协议、收齐双方签名，再跟踪款项状态。",
+      "url": "https://www.producthunt.com/products/rho?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/36RMIYSSYPEVOX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/2130267f-4b77-47b3-9335-531a22acc264.jpeg?auto=format",
+      "votes_count": 123,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "签署、付款信息发送和状态跟踪的用途明确，实际省时效果没有验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "签署后发送信息的触发条件和到账状态值得核实，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "“签完后触发下一步”可用于合同等流程，具体到账确认方式仍需设计。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要用 SAFE（未来股权融资协议）融资的公司，要确认双方签完、付款信息已交付，并继续追踪是否到账。若这些状态分散管理，容易漏跟。",
+        "workflow": "在 Rho 内创建、签署并发送 SAFE，公司和投资人在同一处签名。投资人签署后会自动收到付款信息；团队可跟踪草拟、已签和已到账状态，也可用自然语言查询。",
+        "ai_value": "介绍没有明确提到 AI。自然语言查询通过 Rho 的 API 和 MCP server 提供，但没有说明由什么技术理解问题；主要便利是自动发送付款信息和集中跟踪。",
+        "differentiation": "它把签署、付款信息发送和协议状态放在 Rho 内。最可能的顾虑是公司是否愿意把 SAFE 和融资进度交由 Rho 管理，介绍未说如何接入现有流程。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到可通过 Rho 的 API（软件连接接口）和 MCP server（供兼容工具调用服务功能的连接端）用自然语言查询 SAFE；未说明内部实现。",
+        "possible_approach": "如果自己做，可以先记录协议和双方签署状态，再在投资人签署后发送付款信息；最后单独记录到账状态，并提供按状态查询。到账信息需要有可靠来源。",
+        "tradeoffs": "容易把“已签”误当成“已到账”；若状态跟着签署自动变成 funded，团队可能把未付款协议当成已完成。",
+        "unknowns": "介绍没说 funded 状态如何确认，是人工标记还是读取到账数据；这决定追踪是否可信。"
+      },
+      "transferable_insights": [
+        "做合同或融资产品时，可把“签署完成”设为发送下一步信息的条件，同时单独记录到账状态，避免把签约误当收款。"
+      ],
+      "validation_questions": [
+        "投资人签署后，付款信息是否送达正确的收件人？",
+        "已签但尚未到账的 SAFE，是否仍显示为未 funded？"
+      ],
+      "category": "金融商业",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "签署后自动发送付款信息能省去一轮追问；但 funded 状态如何确认未交代，关系到列表能否反映真实到账。"
+    },
+    {
+      "id": "1340597",
+      "name": "Google Search Console AI Insights",
+      "name_zh": "Google Search Console AI Insights",
+      "tagline_zh": "跟踪网站在 Google AI 搜索中的可见度",
+      "description_zh": "Google Search Console 正在增加 AI 搜索表现报告，覆盖 AI Mode 和 AI Overviews。用户可以跟踪 AI 带来的点击，了解网站可见度和内容表现。",
+      "intro_zh": "给网站运营和内容团队查看 AI 搜索表现，了解哪些内容获得点击、网站是否被看见。",
+      "url": "https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/KTSDAGATLETPBT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7e3c27c5-b417-4a0d-ba9f-0840be99c4f7.png?auto=format",
+      "votes_count": 166,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "用途和关注指标说得清楚，但报告能支持哪些具体判断还不明确。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "AI 流量归类是否可靠会影响数据，但介绍没说明统计口径。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "单独查看新流量来源的做法可借鉴，前提是数据能辨认来源。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "网站运营或内容团队想知道 AI 搜索带来多少点击、内容表现如何。产品提供这类专门报告；原有报告是否缺少这些数据，介绍没有交代。",
+        "workflow": "在 Search Console 查看针对 AI Mode 和 AI Overviews 的表现报告，跟踪点击、可见度和内容表现。介绍没写设置或筛选步骤。",
+        "ai_value": "介绍没说 AI 用来分析；AI 指 AI Mode 和 AI Overviews 这两类搜索入口，工具报告它们带来的点击和可见度。",
+        "differentiation": "它把 AI 搜索表现单独呈现，团队可以更直接地查看这部分流量。若统计口径不清，团队可能难以据此调整内容。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确说会提供针对 AI Mode 和 AI Overviews 的表现报告，可跟踪 AI 驱动的点击、可见度和内容表现。",
+        "possible_approach": "如果自己做，可以先定义两类 AI 搜索的流量口径，再按入口汇总点击和页面表现；前提是数据源能辨认流量来自哪里。",
+        "tradeoffs": "最容易出错的是把 AI 搜索点击归到错误入口；报告会失真，团队可能误判哪些内容带来了流量。",
+        "unknowns": "介绍没说明点击和可见度的统计口径，也没说明能否按页面或搜索词拆分。"
+      },
+      "transferable_insights": [
+        "做新流量渠道分析时，可以单列来源和指标，让团队先看清点击与内容表现再决定改什么；适用于数据能辨认来源的产品。"
+      ],
+      "validation_questions": [
+        "报告能否按页面和日期查看，并清楚区分 AI Mode 与 AI Overviews？",
+        "同一时间范围内，AI 驱动点击的统计是否与 Search Console 总点击口径一致，且没有重复计算？"
+      ],
+      "category": "数据分析",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "单独查看 AI 搜索带来的点击有助于判断内容表现；但统计口径和拆分粒度未说明，影响团队能否据此行动。"
+    },
+    {
+      "id": "1342226",
+      "name": "MAI Transcribe 2.5",
+      "name_zh": "MAI Transcribe 2.5",
+      "tagline_zh": "支持 65 种语言的语音转文字，每小时音频收费 0.10 美元。",
+      "description_zh": "MAI Transcribe 2.5 是 Microsoft AI 的语音识别模型，支持 65 种语言和自动识别语种。微软称它每小时音频可在 6 秒内转写，在 60 种共有语言上的词错误率（转写中出错词的比例）比 MAI Transcribe 2 低 23%，并改进说话人区分；它支持最多 10,000 个识别提示词，收费为每小时音频 0.10 美元，可通过 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel AI Gateway 使用。",
+      "intro_zh": "面向要处理多语种录音的团队，把音频转成文字，并自动识别语言、区分说话人。",
+      "url": "https://www.producthunt.com/products/mai-image-2-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YULYOBB3MLHQVL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/c309ad3b-0e49-431b-a2bd-a718e9e8d813.jpeg?auto=format",
+      "votes_count": 122,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "覆盖语言、价格和用途说得清楚，但准确度与速度尚无独立验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "语种识别、关键词提示和说话人区分都明确，实际表现条件未说明。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "可借鉴自动判断语言和提供识别词表，适用效果仍需验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要把多语种录音变成文字的人会用到它。过去可以人工听写或使用其他转写工具；它把转写和自动识别语种放在一起。",
+        "workflow": "把音频交给模型，模型自动判断语种并生成文字；还支持识别提示词和区分说话人。介绍列出四个可用平台，但没说明具体操作步骤。",
+        "ai_value": "AI负责识别语音、判断语种和区分说话人。微软称转写一小时音频不到 6 秒；这是厂商数据，不是独立测试结果。",
+        "differentiation": "相比人工听写，可少做录入，也省去预先判断语种的步骤。是否愿意换用，可能取决于它对目标语言、口音和噪声的转写准确度。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到支持 65 种语言、自动识别语种、最多 10,000 个识别提示词和说话人区分。",
+        "possible_approach": "如果自己做，可以先用语音识别把音频转成文字，再判断语种、标出说话人，并允许用户修正人名和术语；行业词表可作为识别提示。",
+        "tradeoffs": "最容易出错的是专有名词或重叠发言；转写错词会让用户返工，说话人标错则会把发言归给错误的人。",
+        "unknowns": "介绍没说明不同口音、噪声条件下的准确度。"
+      },
+      "transferable_insights": [
+        "做录音整理产品时，可让用户提供行业词表，帮助识别产品名、人名等常见专有词。"
+      ],
+      "validation_questions": [
+        "用目标语言的真实录音核对人名和术语是否转写准确。",
+        "用多人对话检查说话人标签是否经常标错。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "65 种语言和每小时音频 0.10 美元让使用范围与标价都很明确；但目标语言和录音条件下的准确度还没有资料支持。"
+    }
+  ]
+}
