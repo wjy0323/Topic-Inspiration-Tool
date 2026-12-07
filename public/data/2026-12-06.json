@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-06",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-08T04:45:03+08:00",
+  "generation_error": false,
+  "products": [
+    {
+      "id": "1338542",
+      "name": "2026 Year in Code",
+      "name_zh": "2026 Year in Code（2026 编程年度回顾）",
+      "tagline_zh": "用 GitHub Wrapped 总结你的编程年度",
+      "description_zh": "GitHub Wrapped 在 2026 年回归。输入 GitHub 用户名后，它会把提交数、最长连续记录、表现最佳的月份和日期、星标、主要语言、排名与能力等级整理成短故事，并提供 4 种样式、5 种配色的分享卡下载；无需登录或授权，只读取个人资料中公开的信息。产品称免费且非官方。",
+      "intro_zh": "面向想回顾并分享年度 GitHub 活动的开发者，输入用户名查看数据摘要并下载分享卡。",
+      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/QABHUA3D6DGNCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/5229d2bd-bc32-41f6-84e5-a3d8a6bd946e.png?auto=format",
+      "votes_count": 287,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标人群和输出明确，但全年数据是否完整尚未说明。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "公开资料能否支持连续天数等年度统计，是关键但未解释的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把多项指标写成短故事并配分享卡，适合有数据和分享需求的产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "公开 GitHub 活动的开发者，可能想快速回顾一年提交、语言等情况。介绍没有说明他们原先具体怎么整理这些信息。",
+        "workflow": "输入 GitHub 用户名，查看包含多项年度指标的短故事，再下载分享卡，并从 4 种样式和 5 种配色中选择。",
+        "ai_value": "介绍没提 AI；产品把公开活动指标整理成短故事和分享卡。",
+        "differentiation": "省去自己归纳指标和制作回顾卡的步骤。只统计公开资料，期待纳入私有仓库活动的人可能觉得覆盖不足。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它读取 GitHub 个人资料中的公开信息，无需登录或授权；没有说明具体使用什么技术。",
+        "possible_approach": "如果自己做，可以先确认公开资料能否覆盖所需的全年数据，再计算各项指标，最后生成短故事和分享卡。",
+        "tradeoffs": "最容易出错的是可取得的记录没有覆盖全年；连续天数或最佳日期可能算偏，用户看到的回顾就不可信。",
+        "unknowns": "介绍没说明数据回溯范围，这会影响年度统计是否完整。"
+      },
+      "transferable_insights": [
+        "做开发者数据回顾时，可把多项指标整理成短故事，再提供几种可下载的分享卡样式；适合用户有分享意愿的场景。"
+      ],
+      "validation_questions": [
+        "抽查一个公开账号的年度提交数和最长连续天数，与可见活动记录对照，确认数据覆盖范围。",
+        "下载分享卡，核对卡片上的指标是否与页面摘要一致。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "它能把年度代码指标整理成可分享的回顾；最影响判断的是公开活动记录能否支撑完整、准确的年度统计。"
+    },
+    {
+      "id": "1345312",
+      "name": "Spyfolio",
+      "name_zh": "Spyfolio",
+      "tagline_zh": "每 48 小时通过邮件获取 SaaS 竞品变化",
+      "description_zh": "Spyfolio 是一款面向 SaaS 创始人的免费 AI 竞品分析工具，每 48 小时发送一封邮件，概述竞品变化。它可以从你的网站发现竞品、并排比较两家竞品的定价、套餐限制、功能、集成、试用和招聘信息，并用公开来源核对发现。",
+      "intro_zh": "面向 SaaS 创始人，从自家网站发现竞品、并排比较信息，再通过邮件追踪变化。",
+      "url": "https://www.producthunt.com/products/spyfolio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/KS5I5X74C4WRYO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/d295c689-0d83-4628-9f2e-e4739b7e7eed.jpeg?auto=format",
+      "votes_count": 133,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标用户、比较内容和定期提醒都明确，实际提醒质量仍待验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "公开来源核验提供了检查依据，但变化识别方法和准确性未知。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "固定比较维度并定期推送变化，可借鉴到其他监测产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "SaaS 创始人想掌握竞品的定价、功能和招聘变化时，信息散落在不同公开页面，持续比较费时间。",
+        "workflow": "从自家网站发现竞品，选两家并排比较多个维度；每 48 小时收到变化邮件，并可用公开来源核对发现。",
+        "ai_value": "简介称它是 AI 竞品分析工具，但没说明 AI 具体负责哪一步。明确的结果包括竞品发现、信息比较和变化邮件。",
+        "differentiation": "它把比较项目集中展示并定期邮件提醒，减少手工整理；若变化识别不准，提醒容易变成噪声。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它是 AI 竞品分析工具，并支持用公开来源核对发现；没说明模型或信息采集方式。",
+        "possible_approach": "如果自己做，可以先从用户网站整理产品定位，再找候选竞品；接着对照公开页面记录价格和功能，定期复查并邮件汇总变化。",
+        "tradeoffs": "最容易出错的是把网页排版变化当成产品变化，用户会收到无关提醒，久而久之可能不再查看。",
+        "unknowns": "变化邮件是否附有对应页面和具体证据，方便用户核实？"
+      },
+      "transferable_insights": [
+        "做竞品监测或运营工具时，可把比较内容固定成价格、功能等字段，再定期汇总变化推送。"
+      ],
+      "validation_questions": [
+        "输入一个 SaaS 网站后，发现的竞品是否与它实际争夺同类用户？",
+        "挑一条价格或功能变化，能否从邮件中的公开来源核实？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "定期邮件能省去重复整理竞品变化的时间；判断价值的关键疑问是提醒能否准确对应真实变化。"
+    },
+    {
+      "id": "1342770",
+      "name": "Qwen4-35B-A3B",
+      "name_zh": "Qwen4-35B-A3B",
+      "tagline_zh": "首款面向本地部署的开放权重 Qwen4 模型",
+      "description_zh": "Qwen4-35B-A3B 将 Qwen4 架构带到本地硬件运行，标称有 3B 活跃参数、原生支持 100 万 token 上下文，并能理解图像和视频、调用工具。它以 Apache 2.0 许可发布，并在发布首日获得多种常用推理引擎支持。",
+      "intro_zh": "面向要在本地硬件运行大模型的开发者，处理长文本、图像和视频，并让模型调用工具。",
+      "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/UUE5BQBVQF6QCG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/fd4eeaf6-8fb7-447d-9e32-0b0142ac5cdf.jpeg?auto=format",
+      "votes_count": 118,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "本地运行、长上下文和多模态用途说得清楚，但硬件门槛与实际效果未说明。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "活跃参数与超长上下文带来明确的本地资源问题，具体配置仍未知。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "可以借鉴按目标设备和推理引擎验证能力的做法，实际条件未披露。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要在本地硬件运行模型，又要处理长文本、图像或视频的开发者可能会关注它。介绍没有说明他们现在具体用什么替代；它主打把这些能力带到本地部署。",
+        "workflow": "在支持它的本地推理引擎（在设备上运行模型的软件）中运行，再交给它文本、图像或视频；需要时可调用工具。具体安装步骤和可接工具类型没有交代。",
+        "ai_value": "它本身是 AI 模型，标称支持原生 100 万 token 上下文、图像和视频理解及工具调用。3B 活跃参数是否能让目标设备轻松运行，介绍没有给出实测。",
+        "differentiation": "运行地点在本地，可减少对远程推理服务的依赖；用户需要准备兼容引擎和足够的设备资源。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它采用 Qwen4 架构，有 3B 活跃参数和原生 100 万 token 上下文，支持图像、视频理解及工具调用，以 Apache 2.0 许可发布，并获多种常用推理引擎首日支持。",
+        "possible_approach": "如果自己做，可以先定目标设备，再接入本地推理引擎，分别验证长文本、图像视频输入和工具调用。最难的是在设备资源限制下装载并运行模型；介绍没有给出具体配置。",
+        "tradeoffs": "容易把 3B 活跃参数误当成设备只需容纳 3B 参数。模型装载和长上下文都要占用资源，可能导致无法运行或用不上完整上下文。",
+        "unknowns": "介绍没有列出具体支持哪些推理引擎，用户难以确认现有运行环境能否直接使用。"
+      },
+      "transferable_insights": [
+        "做本地 AI 产品时，可以把目标设备、支持的运行软件和上下文长度放在一起说明，帮助开发者先判断能否部署。"
+      ],
+      "validation_questions": [
+        "在目标设备和计划使用的推理引擎上，模型能否加载并运行接近 100 万 token 的输入？",
+        "让模型完成一个需要调用工具的任务时，它能否生成正确、可执行的调用内容？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "长上下文和图像、视频能力可在本地部署；实际设备需要多少内存，决定这份能力能否在目标机器上用起来。"
+    },
+    {
+      "id": "1332839",
+      "name": "SixWings",
+      "name_zh": "SixWings",
+      "tagline_zh": "把 GEO 变成代理商可销售、可交付的服务",
+      "description_zh": "多数 GEO 工具只给分数，SixWings 面向代理商提供 GEO 服务的销售与交付工具：可用品牌化获客报告和销售手册争取客户，并整理客户的理想客户画像、产品与竞品信息。它据此分析 ChatGPT、Claude、Gemini、Perplexity、Grok 和 Google AI Overviews，给出网站、内容和信息来源的优先改进路线图；每项发现关联到实际 AI 回答，按客户收固定费用，Premium Partner 可用白标门户。",
+      "intro_zh": "面向营销代理商，整理客户资料、检查品牌在 AI 回答中的呈现，并生成可交付的 GEO 改进路线图。",
+      "url": "https://www.producthunt.com/products/sixwings?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/5SZIIM5GD5KJXQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6bda7ea8-0c20-4765-a57c-cf02a3a0851b.jpeg?auto=format",
+      "votes_count": 105,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "代理商用户和交付内容说得清楚，但实际收益和资料维护成本未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "跨平台对照并把发现连回原回答有具体技术难点，资料未说明如何保证结果可比。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "获客报告、销售手册和改进路线图衔接的做法明确，适用效果仍待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "服务品牌客户的营销代理商，可能需要把 GEO（生成式引擎优化，让品牌更容易出现在 AI 回答中）变成可销售的服务。只看分数时，代理商还得自行解释问题并安排后续改进。",
+        "workflow": "代理商先用品牌化获客报告和销售手册争取客户；再整理客户的理想客户画像、产品和竞品信息；随后查看多个 AI 平台的分析结果和对应回答，拿到网站、内容及信息来源的优先改进路线图。",
+        "ai_value": "介绍没说明 SixWings 内部是否用 AI 生成分析。它明确会检查品牌在多个 AI 回答平台中的呈现，并把发现连回具体回答。",
+        "differentiation": "相比只给分数的工具，它把获客材料接到客户改进路线图上。代理商可能还要持续维护每个客户的画像、产品和竞品资料。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术；只说明会分析六个平台，并将每项发现关联到实际 AI 回答。",
+        "possible_approach": "如果自己做，可以先整理客户的理想客户画像、产品和竞品，再用一组固定问题收集各平台回答；然后把发现连到原回答，人工核对后按网站、内容和来源列出优先级。",
+        "tradeoffs": "最容易出错的是不同平台的回答不稳定或无法直接比较；报告若把变化误当成真实差异，代理商就可能给客户排错改进顺序。",
+        "unknowns": "介绍没说多久重查一次 AI 回答，难判断路线图能否及时反映变化。"
+      },
+      "transferable_insights": [
+        "做代理商工具时，可让获客报告展示客户问题，再配销售手册和改进路线图，帮助代理商从介绍服务接到实际交付。"
+      ],
+      "validation_questions": [
+        "抽查报告中的发现，是否都能对应到相关平台的实际回答？",
+        "检查路线图排在前面的改动，是否具体到网站、内容或信息来源？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "代理商可把获客报告接到按客户资料生成的改进路线图；但回答的采集和更新方式未说明，结论是否稳定还需核对。"
+    },
+    {
+      "id": "1329417",
+      "name": "Human Required",
+      "name_zh": "Human Required",
+      "tagline_zh": "面向 AI 编程的 Mac 专注应用",
+      "description_zh": "Human Required 是面向 AI 编程的 Mac 专注应用，会监测支持的本地 Codex 和 Claude Code 会话；代理需要你时，会暂停所选网站和 Mac 应用。你可为 Chrome、Safari 和 macOS 应用设定拦截规则，在代理工作时浏览，待它需要输入或完成时回去处理；要求 macOS 15 或更新版本。",
+      "intro_zh": "给使用 Codex 或 Claude Code 的 Mac 开发者，按会话状态暂停指定网站和应用。",
+      "url": "https://www.producthunt.com/products/human-required?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/4N75NVQNNJJQJB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/b60a9ee6-3a47-42f8-bb83-5953bb656d0b.jpeg?auto=format",
+      "votes_count": 99,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标场景和想省的注意力清楚，实际拦截效果未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "会话状态识别是明确难点，但介绍未说具体实现。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按任务状态启停用户自选干扰项的做法具体可借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "使用本地编码代理的 Mac 开发者，想在代理运行时做别的事，也不想反复检查它是否需要输入。具体原先怎么查看进度，介绍没说。",
+        "workflow": "用户为 Chrome、Safari 网站和 macOS 应用设拦截规则；应用监测本地 Codex、Claude Code 会话。代理工作时用户可浏览，需输入或完成时再切回处理。",
+        "ai_value": "Codex 或 Claude Code 负责编码；Human Required 监测这些会话，并暂停所选网站和应用。介绍没说它本身使用 AI。",
+        "differentiation": "它把拦截规则和编码代理状态相连，减少自行盯会话的需要。最可能的换用门槛是只支持所列的本地 Codex、Claude Code 会话。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持本地 Codex 和 Claude Code 会话，可设定 Chrome、Safari 网站及 macOS 应用的拦截规则；要求 macOS 15 或更新版本。",
+        "possible_approach": "如果自己做，可以先识别本地会话何时运行、等输入或结束，再按用户设置暂停指定网站和应用。",
+        "tradeoffs": "最难是准确判断状态变化；判错会在代理需要人时没挡住干扰，或在用户仍需查资料时误拦网站和应用。",
+        "unknowns": "介绍未说明状态检测方式，也未说明不同状态如何触发暂停或恢复。"
+      },
+      "transferable_insights": [
+        "做有后台任务的工具时，可让用户自选干扰项，并按任务状态启停；适合状态明确且能及时检测的场景。"
+      ],
+      "validation_questions": [
+        "让支持的会话依次运行、等待输入、完成，检查拦截是否按预期启停。",
+        "在 Chrome、Safari 和一个 macOS 应用中检查，暂停后能否按预期恢复使用。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "好处是把拦截绑定到代理状态，帮助用户把注意力放回需处理的会话；但状态识别和恢复规则不明，误判会影响交接。"
+    },
+    {
+      "id": "1321414",
+      "name": "Mira",
+      "name_zh": "Mira",
+      "tagline_zh": "为持续交付的开发者打造的智能体工作空间",
+      "description_zh": "Mira 是一个 AI 工作空间，供用户调度多个智能体，并用 AI 分诊和跨会话 @ 交接来协作。产品称它可在一个方案中使用多种前沿模型，也支持自带模型密钥；还提供多平台工具、云端与手机审批、本地普通文件，以及从 Cursor 和 Orca T3 Code 一键导入。",
+      "intro_zh": "面向同时使用多个编码智能体的开发者，用一个工作空间分派任务、交接会话并审批工作。",
+      "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format",
+      "votes_count": 345,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "清楚瞄准多智能体和多会话协作，但实际省时效果没有验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "跨会话交接和任务分诊涉及具体协作难点，介绍未说明实现细节。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "多会话交接和手机审批可借鉴，适用效果仍需试用确认。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同时调度多个编码智能体、处理不同会话任务的开发者，可能需要集中查看任务和交接进度。产品针对的是单人编码窗口难以覆盖的协作场景；具体原有流程没有说明。",
+        "workflow": "用户在 Mira 中调度多个智能体，由 AI 分诊，并通过跨会话 @ 交接任务；还可使用云端和手机审批、连接工具，或导入 Cursor 与 Orca T3 Code 内容。",
+        "ai_value": "介绍明确提到 AI 分诊和调度多个智能体，但没说分诊依据、智能体如何接任务，也没说明 AI 如何参与交接。",
+        "differentiation": "它把多智能体调度、跨会话交接和手机审批放进同一工作空间。最可能影响迁移的是：介绍没有说明导入后原有项目设置和工作状态能保留多少。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称文件保存在本地普通文件，并列出 35 个平台、128 个 API 和 60 多个 MCP；没有说明具体模型或系统架构。",
+        "possible_approach": "如果自己做，可以先把每个智能体的任务和进度放在共享工作区，再让用户明确选择要交接的会话和内容。最后加上手机审批入口，让用户在离开电脑时也能批准操作。",
+        "tradeoffs": "最容易出错的是跨会话交接时漏掉关键背景；接手的智能体可能重复工作或给出不合适的结果，用户还得重新解释。",
+        "unknowns": "交接时会传递哪些上下文，用户能否检查和修改？"
+      },
+      "transferable_insights": [
+        "做多智能体开发工具时，可以把跨会话交接做成明确动作，并显示交接内容，减少接手方缺少背景的风险。",
+        "有耗时任务的协作产品可以考虑加入手机审批，让用户不必一直守在电脑前。"
+      ],
+      "validation_questions": [
+        "连续交接几个不同编码任务后，检查接手的智能体是否拿到了必要背景，用户是否还要重复说明。",
+        "用手机审批一次正在进行的任务，检查用户能否看懂待批准内容并确认结果。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "跨会话交接可能减少同时管理多个编码任务的负担；但交接实际保留多少背景，介绍没有交代。"
+    },
+    {
+      "id": "1319582",
+      "name": "Ultramock",
+      "name_zh": "Ultramock",
+      "tagline_zh": "用于制作产品展示视觉的设计工具",
+      "description_zh": "把应用、网站和 SaaS 界面转成精修图片与动态画面。用于产品发布、营销、网站展示和作品集。",
+      "intro_zh": "面向需要展示应用、网站或 SaaS 产品的设计与营销人员，把界面做成发布、推广、网站和作品集可用的图片或动态画面。",
+      "url": "https://www.producthunt.com/products/ultramock?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/5OV4Y4F32VLT3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/f6bd6043-29f7-454d-99f2-aa5aac12661b.jpeg?auto=format",
+      "votes_count": 314,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "用途和受众清楚，但资料没有说明具体能省多少时间或制作步骤。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "界面细节在动态画面中能否保持清晰是关键问题，具体实现资料未说明。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "可借鉴把现有产品界面直接转成发布素材的思路，适用条件仍需验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "产品团队、设计师和营销人员在发布或推广时，需要把已有界面整理成适合展示的视觉素材。资料未说明他们现在具体怎样制作，也没量化能省多少时间。",
+        "workflow": "将应用、网站或 SaaS 界面转成图片与动态视觉，再用于发布、营销、网站或作品集。输入方式、编辑步骤和导出格式未说明。",
+        "ai_value": "介绍没提 AI，主要是把产品界面转成精修图片和动态画面；具体怎样生成没有说明。",
+        "differentiation": "它围绕产品界面产出静态和动态展示素材，减少把界面另做成宣传画面的环节。若样式控制不够，团队可能仍需在熟悉的设计工具里返工。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术，只明确可把应用、网站和 SaaS 界面转成图片与动态画面。",
+        "possible_approach": "如果自己做，可以先让用户提供产品界面，再提供静态与动态的展示编排，最后输出适合发布和营销的素材；关键是让界面内容保持清晰。",
+        "tradeoffs": "最容易出错的是排版或动效影响界面可读性；按钮和文字一旦看不清，素材就得返工。",
+        "unknowns": "界面转成成品后，用户能控制到什么程度？简介没说明。"
+      },
+      "transferable_insights": [
+        "做产品发布或营销工具时，可以借鉴把现有产品界面直接转成静态和动态展示素材的做法。"
+      ],
+      "validation_questions": [
+        "拿一张文字较多的真实界面生成动态画面，检查文字和按钮是否仍清楚。",
+        "用一组品牌素材制作发布图，检查能否调到团队现有的视觉规范。"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "把现有产品界面直接转成发布和营销素材，可能省去一段视觉制作；但简介没交代成品的可编辑程度，难判断它能否适应团队日常需求。"
+    },
+    {
+      "id": "1343080",
+      "name": "PandaProbe",
+      "name_zh": "PandaProbe",
+      "tagline_zh": "帮助你的智能体少犯错。",
+      "description_zh": "PandaProbe 记录智能体的执行过程，并评估哪些做法有效。它会针对错误提出运行规则修改建议，由你的检查决定是否保留。",
+      "intro_zh": "面向维护智能体的产品与工程团队，记录运行表现、评估结果，并审核规则修改建议。",
+      "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CAWWOERL57BZO5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/9221cdee-4263-4f77-b36b-bf0ee851c935/716ac0c55c878f7e4db3039c92f09c4723626612e27debf4f1a4b0907d57e3e9.png?auto=format",
+      "votes_count": 249,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "用途和目标用户较清楚，但实际能减少多少复盘工作尚无材料。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "规则改动由检查把关的做法明确，检查如何工作尚不清楚。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "“先提修改建议，再经检查决定是否采纳”可借鉴，适用效果待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "维护智能体的团队需要判断它为什么出错、哪些做法有效，并决定要不要改运行规则。手动回看执行过程并整理改进建议可能费时。",
+        "workflow": "产品记录智能体做过什么，评估哪些做法有效，再提出运行规则修改建议；用户的检查决定哪些建议保留。",
+        "ai_value": "介绍没提 AI；它描述的改进方式是记录执行、评估效果，再提出规则修改建议，由检查决定是否保留。",
+        "differentiation": "它把运行记录、效果判断和规则修改建议放在一起，减少从错误整理到改进方案的手工工作。最可能的阻力是团队需要先维护检查标准，才能放心采纳建议。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到记录执行过程、评估效果、提出规则修改建议，并由检查决定是否保留。",
+        "possible_approach": "如果自己做，可以先保存每次运行记录，再按检查项判断结果，最后提出规则改动并经检查后采纳。",
+        "tradeoffs": "最容易出错的是检查标准不准；系统可能接受有害的规则改动，或挡掉有效改动，让智能体继续犯错或迟迟无法改进。",
+        "unknowns": "介绍没说明检查由谁设置、如何判定改动可保留；这关系到建议能否可靠采用。"
+      },
+      "transferable_insights": [
+        "做会调整自身行为的智能体时，可先让它提交规则改动建议，再由明确的检查决定是否采纳，避免未经验证的改动直接生效。"
+      ],
+      "validation_questions": [
+        "用一段已知会失败的运行记录，检查它能否提出对应且不过度的规则修改。",
+        "提供一项违反检查标准的修改，确认它不会被保留。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "它把错误复盘变成受检查约束的规则建议，可能减少人工整理；但检查标准如何设置、误判时如何处理仍不清楚。"
+    },
+    {
+      "id": "1343135",
+      "name": "Rex by Superlogical",
+      "name_zh": "Rex by Superlogical",
+      "tagline_zh": "一款神奇又现代的终端",
+      "description_zh": "Rex 是一种新式终端，目标是让世界各地的机器用起来像本机。它由 Ghostty 的制作者开发，macOS/iOS 版永久免费；Windows/Linux 客户端仍在测试，服务器支持 Linux、FreeBSD 和 Windows。",
+      "intro_zh": "面向需要操作远端服务器的开发者和运维人员，用终端管理不同系统的机器。",
+      "url": "https://www.producthunt.com/products/superlogical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/A4KJDWGOWJQ72G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/aba53923-b4cf-4cca-8fa2-b5e0fbc138be.png?auto=format",
+      "votes_count": 146,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "用途明确，但具体操作流程和实际收益没有说明。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "远程终端的连接与断线处理值得关注，产品实现细节未公开。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "把远端操作做得接近本机终端是个具体方向，适用条件仍待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要管理远端机器的人，想在终端操作不同系统的服务器。资料没有说明他们原先最麻烦的环节。",
+        "workflow": "用户通过客户端操作远端服务器。具体如何连接、登录和下命令没写明；Windows/Linux 客户端仍在测试。",
+        "ai_value": "介绍没提 AI；它主要靠终端覆盖多种远端系统，目标是让远端机器用起来像本机。",
+        "differentiation": "它想减少操作远端机器时的环境切换感。连接流程未说明，难判断它能否融入现有运维习惯。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称 macOS/iOS 客户端可用，Windows/Linux 客户端仍在测试；服务器支持 Linux、FreeBSD 和 Windows。",
+        "possible_approach": "如果自己做，可以先确认用户有权登录并建立安全连接，再传输命令和终端输出；这是可行思路，资料没说 Rex 是否这样实现。",
+        "tradeoffs": "最难的是处理连接中断：如果断线后命令状态无法接续，用户可能要重新登录，还得确认任务是否执行完。",
+        "unknowns": "介绍没说连接和登录验证方式，无法判断接入难度与权限安全。"
+      },
+      "transferable_insights": [
+        "做远程开发或运维工具时，可以让远端操作尽量沿用用户熟悉的终端体验；前提是连接稳定、目标系统受支持。"
+      ],
+      "validation_questions": [
+        "在受支持的服务器上连接并执行只读命令，检查目标平台组合是否可用。",
+        "网络中断后重新连接，检查正在运行的命令能否接续。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "把不同系统的远端机器放进熟悉的终端体验是它明确主张的便利；连接和登录机制未说明，难判断实际接入是否顺手、安全。"
+    },
+    {
+      "id": "1335268",
+      "name": "Where Did I Go? Travel Recap",
+      "name_zh": "Where Did I Go? Travel Recap（我去了哪里？旅行回顾）",
+      "tagline_zh": "从照片中找出你去过的国家。",
+      "description_zh": "它读取照片的拍摄地点，整理出到过的国家、地区和旅程；照片在 iPhone 上处理，不会上传。没有旅行照片时，可在首页查看示例旅程；Plus 提供年度回顾、旅程回放、无水印 1080p 视频和旅程照片书 PDF，可按月、按年或一次性购买。",
+      "intro_zh": "给想整理旅行足迹的人用：读取照片地点，归纳到过的国家、地区和旅程。",
+      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/K2NFTJIK2RZRDW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/c7dca1c2-6d96-42f4-a9be-a7b1a2265b5c/0659bf1df03acf36e1c5a3536a2de9c64beb59ff2e893c806587e1b29d58591c.png?auto=format",
+      "votes_count": 93,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "用途和免手动点选的好处清楚，识别效果尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "说明了本机处理，没讲旅程如何划分或地点如何识别。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "利用已有照片信息并提供示例的做法具体，适用效果待确认。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "常旅行、想回顾足迹的人，可能不想逐个点选去过的国家，也不想手动整理每次旅程。",
+        "workflow": "它读取照片拍摄地点，整理出国家、地区和旅程。没有旅行照片时，可在首页查看示例旅程；付费版还提供回顾、视频和照片书。",
+        "ai_value": "介绍没提 AI；明确的做法是读取照片地点，再整理旅行足迹。",
+        "differentiation": "它省去逐国手动点选。若照片缺少地点记录，足迹可能不全，用户就难以依赖它回顾旅行。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称照片在 iPhone 上处理且不会上传，并读取照片拍摄地点。",
+        "possible_approach": "如果自己做，可以先读取照片的拍摄坐标，再映射到国家和地区；之后按时间、地点把照片归成旅程。",
+        "tradeoffs": "照片没有准确地点时，国家可能识别不全，旅程也可能被漏掉或分错。",
+        "unknowns": "介绍没说明按什么规则把照片划分成一次旅程。"
+      },
+      "transferable_insights": [
+        "做个人回顾产品时，可先用用户已有的照片信息生成足迹，并提供示例数据，让暂时没有资料的人也能看懂结果。"
+      ],
+      "validation_questions": [
+        "用拍摄地点明确的一批照片，对照预先整理的国家和地区清单检查识别结果。",
+        "检查处理照片时是否有数据上传，核对本机处理的说法。"
+      ],
+      "category": "其他",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "自动整理能省去逐国记录；判断它能否替代手动足迹表，关键看照片地点是否足够完整、准确。"
+    }
+  ]
+}
