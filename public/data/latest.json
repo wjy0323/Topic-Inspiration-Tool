@@ -1,491 +1,493 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-12-08T04:45:03+08:00",
+  "generated_at": "2026-12-09T03:32:13+08:00",
   "generation_error": false,
   "products": [
     {
-      "id": "1338542",
-      "name": "2026 Year in Code",
-      "name_zh": "2026 Year in Code（2026 编程年度回顾）",
-      "tagline_zh": "用 GitHub Wrapped 总结你的编程年度",
-      "description_zh": "GitHub Wrapped 在 2026 年回归。输入 GitHub 用户名后，它会把提交数、最长连续记录、表现最佳的月份和日期、星标、主要语言、排名与能力等级整理成短故事，并提供 4 种样式、5 种配色的分享卡下载；无需登录或授权，只读取个人资料中公开的信息。产品称免费且非官方。",
-      "intro_zh": "面向想回顾并分享年度 GitHub 活动的开发者，输入用户名查看数据摘要并下载分享卡。",
-      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/QABHUA3D6DGNCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/5229d2bd-bc32-41f6-84e5-a3d8a6bd946e.png?auto=format",
-      "votes_count": 287,
+      "id": "1335159",
+      "name": "OpenPencil",
+      "name_zh": "OpenPencil",
+      "tagline_zh": "开源、可自托管且兼容 Figma 的设计工作区",
+      "description_zh": "可打开和保存 .fig 文件，并与 Figma 双向复制粘贴；可在 Motion 时间线上制作动画，并导出带 CSS 或 Tailwind 的交互式 React、Vue 组件。也可用 Markdown 写带实时组件和设计令牌的规格、把网页转成可编辑图层，并在画布上运行 Claude Code、Codex 或通过 MCP 接入其他代理；支持点对点语音协作，无需账号，提供 macOS、Windows 和 Linux 桌面版。",
+      "intro_zh": "面向做界面设计并要交付前端的团队，用同一画布编辑设计稿、协作并导出组件。",
+      "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3RMNI2CHH4HEKZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/7f41556f-bab9-4f21-bc5f-966f67facb10.jpeg?auto=format",
+      "votes_count": 223,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "目标人群和输出明确，但全年数据是否完整尚未说明。"
+          "reason": "目标任务和交付物写得清楚，但兼容情况和实际收益尚未验证。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "公开资料能否支持连续天数等年度统计，是关键但未解释的问题。"
+          "score": 4,
+          "reason": "文件往返兼容和代理接入带来具体实现难点，内部做法未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "把多项指标写成短故事并配分享卡，适合有数据和分享需求的产品。"
+          "reason": "Markdown 内嵌实时组件、代理使用独立光标，都是可借鉴的具体做法。"
         }
       },
       "product_analysis": {
-        "target_problem": "公开 GitHub 活动的开发者，可能想快速回顾一年提交、语言等情况。介绍没有说明他们原先具体怎么整理这些信息。",
-        "workflow": "输入 GitHub 用户名，查看包含多项年度指标的短故事，再下载分享卡，并从 4 种样式和 5 种配色中选择。",
-        "ai_value": "介绍没提 AI；产品把公开活动指标整理成短故事和分享卡。",
-        "differentiation": "省去自己归纳指标和制作回顾卡的步骤。只统计公开资料，期待纳入私有仓库活动的人可能觉得覆盖不足。"
+        "target_problem": "做界面设计并需交付前端的团队可能会用到它，尤其是要处理 .fig 文件、导出组件或让代理参与画布时。资料没有说明他们原来的具体流程。",
+        "workflow": "可打开或保存 .fig 文件，也可与 Figma 双向复制粘贴；在画布编辑后，可导出 React 或 Vue 组件。网页转图层、动画、规格编写和协作是其他可选用途。",
+        "ai_value": "可在画布运行 Claude Code 和 Codex，并显示各自的光标；其他代理也可经 MCP（让代理连接软件工具的协议）接入。介绍没说代理具体能执行哪些操作。",
+        "differentiation": "它把设计编辑、前端组件导出和代理协作放进一个桌面工作区。最可能劝退人的问题是 .fig 往返兼容度；若图层或样式有差异，用户可能还得回原工具修稿。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称它读取 GitHub 个人资料中的公开信息，无需登录或授权；没有说明具体使用什么技术。",
-        "possible_approach": "如果自己做，可以先确认公开资料能否覆盖所需的全年数据，再计算各项指标，最后生成短故事和分享卡。",
-        "tradeoffs": "最容易出错的是可取得的记录没有覆盖全年；连续天数或最佳日期可能算偏，用户看到的回顾就不可信。",
-        "unknowns": "介绍没说明数据回溯范围，这会影响年度统计是否完整。"
+        "disclosed_facts": "介绍明确提到开源、可自托管、打开和保存 .fig 文件、与 Figma 双向复制粘贴，并支持代理经 MCP 接入；未说明具体实现技术。",
+        "possible_approach": "如果自己做，可以先实现 .fig 导入、保存和 Figma 复制粘贴，再做画布编辑与组件导出；难点是文件来回转换后仍保留设计结构和样式。",
+        "tradeoffs": "最容易出错的是 .fig 往返兼容；若图层或样式保存后变样，设计师还得返工修稿，交接时间可能被抵消。",
+        "unknowns": "介绍没说点对点协作如何处理断线或多人同时编辑；这会影响团队能否放心共编。"
       },
       "transferable_insights": [
-        "做开发者数据回顾时，可把多项指标整理成短故事，再提供几种可下载的分享卡样式；适合用户有分享意愿的场景。"
+        "做设计交付工具时，可让规格页直接嵌入实时组件，方便对照设计与实现。",
+        "做画布协作产品时，可给不同代理显示独立光标，让用户看清代理正在画布哪里操作。"
       ],
       "validation_questions": [
-        "抽查一个公开账号的年度提交数和最长连续天数，与可见活动记录对照，确认数据覆盖范围。",
-        "下载分享卡，核对卡片上的指标是否与页面摘要一致。"
+        "打开、编辑并保存一份包含多个图层和样式的 .fig 文件，检查内容是否保留。",
+        "让一个 MCP 代理完成一次画布操作，检查它能访问的内容和返回结果是否符合预期。"
       ],
-      "category": "开发工具",
+      "category": "设计创意",
       "overall_suggestion": "优先研究",
-      "overall_reason": "它能把年度代码指标整理成可分享的回顾；最影响判断的是公开活动记录能否支撑完整、准确的年度统计。"
+      "overall_reason": "设计稿能导出前端组件是最直接的好处；判断能否替代现有流程，关键要看 .fig 往返后图层和样式是否完整。"
     },
     {
-      "id": "1345312",
-      "name": "Spyfolio",
-      "name_zh": "Spyfolio",
-      "tagline_zh": "每 48 小时通过邮件获取 SaaS 竞品变化",
-      "description_zh": "Spyfolio 是一款面向 SaaS 创始人的免费 AI 竞品分析工具，每 48 小时发送一封邮件，概述竞品变化。它可以从你的网站发现竞品、并排比较两家竞品的定价、套餐限制、功能、集成、试用和招聘信息，并用公开来源核对发现。",
-      "intro_zh": "面向 SaaS 创始人，从自家网站发现竞品、并排比较信息，再通过邮件追踪变化。",
-      "url": "https://www.producthunt.com/products/spyfolio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/KS5I5X74C4WRYO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/d295c689-0d83-4628-9f2e-e4739b7e7eed.jpeg?auto=format",
-      "votes_count": 133,
+      "id": "1345497",
+      "name": "Motn 2.0",
+      "name_zh": "Motn 2.0",
+      "tagline_zh": "在 Claude 和 ChatGPT 中制作视频广告，再到画布上编辑",
+      "description_zh": "Motn 是面向每天制作视频广告团队的 AI 动效设计工具。用户可通过 Claude 或 ChatGPT 中的 Motn MCP，或应用内的 Mo 助手生成广告，并在画布上编辑图片、视频片段、动效、音乐、配音和转场。",
+      "intro_zh": "给高频制作视频广告的团队，用提示词生成广告，再在画布里逐项修改和适配尺寸。",
+      "url": "https://www.producthunt.com/products/motn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VZPSNICIAKE53Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/ca0a5024-f3ad-4b00-9a68-3d20f786ee94.jpeg?auto=format",
+      "votes_count": 132,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "目标用户、比较内容和定期提醒都明确，实际提醒质量仍待验证。"
+          "reason": "明确说明了目标团队和局部修改、省去重复生成的用途，实际成片质量仍待确认。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "公开来源核验提供了检查依据，但变化识别方法和准确性未知。"
+          "score": 4,
+          "reason": "可编辑节点和助手接入带来具体实现问题，但资料没说明内部做法。"
         },
         "transferability": {
-          "score": 4,
-          "reason": "固定比较维度并定期推送变化，可借鉴到其他监测产品。"
+          "score": 3,
+          "reason": "保存有效广告为工作流、再适配尺寸的做法明确，适用范围尚不清楚。"
         }
       },
       "product_analysis": {
-        "target_problem": "SaaS 创始人想掌握竞品的定价、功能和招聘变化时，信息散落在不同公开页面，持续比较费时间。",
-        "workflow": "从自家网站发现竞品，选两家并排比较多个维度；每 48 小时收到变化邮件，并可用公开来源核对发现。",
-        "ai_value": "简介称它是 AI 竞品分析工具，但没说明 AI 具体负责哪一步。明确的结果包括竞品发现、信息比较和变化邮件。",
-        "differentiation": "它把比较项目集中展示并定期邮件提醒，减少手工整理；若变化识别不准，提醒容易变成噪声。"
+        "target_problem": "每天制作视频广告的团队，常要改文案、换语言或调整尺寸。反复重做整条广告会增加编辑工作。",
+        "workflow": "用户在 Claude 或 ChatGPT 中通过 Motn MCP 输入提示词，或向应用内的 Mo 助手描述需求；生成内容出现在画布上，可逐项编辑。团队还可以保存有效方案为工作流，并适配其他尺寸。",
+        "ai_value": "AI 根据提示词生成广告内容；用户可修改单个文字或视频部分，也可做本地化，减少整条广告重生成的需要。",
+        "differentiation": "它把广告拆成画布上可编辑的部分，方便只改局部。若团队必须严格遵守品牌规范，生成内容能否顺利通过现有审核仍需确认。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称它是 AI 竞品分析工具，并支持用公开来源核对发现；没说明模型或信息采集方式。",
-        "possible_approach": "如果自己做，可以先从用户网站整理产品定位，再找候选竞品；接着对照公开页面记录价格和功能，定期复查并邮件汇总变化。",
-        "tradeoffs": "最容易出错的是把网页排版变化当成产品变化，用户会收到无关提醒，久而久之可能不再查看。",
-        "unknowns": "变化邮件是否附有对应页面和具体证据，方便用户核实？"
+        "disclosed_facts": "介绍提到 Claude/ChatGPT 的 Motn MCP（让对话助手调用外部工具的连接方式）、应用内的 Mo 助手，以及可编辑节点和代码驱动的动效。",
+        "possible_approach": "如果自己做，可以先按提示生成广告素材和结构，再把文字、画面、动效拆成可单独编辑的部分放进画布；之后支持保存有效方案并调整尺寸。难点是改一处时仍要保持整条广告的节奏和版式协调。",
+        "tradeoffs": "局部修改可能意外影响其他画面或节奏，用户就得重新检查整条广告，抵消省下的编辑时间。",
+        "unknowns": "介绍没说明可导出的格式和分辨率是否满足常见投放平台要求。"
       },
       "transferable_insights": [
-        "做竞品监测或运营工具时，可把比较内容固定成价格、功能等字段，再定期汇总变化推送。"
+        "如果你做需要频繁换文案或语言的营销工具，可以把文案和画面拆成独立编辑项，减少整份内容重做。"
       ],
       "validation_questions": [
-        "输入一个 SaaS 网站后，发现的竞品是否与它实际争夺同类用户？",
-        "挑一条价格或功能变化，能否从邮件中的公开来源核实？"
+        "给一条已生成广告只改文案，检查其他画面和节奏是否保持不变。",
+        "把同一条广告适配到两种投放尺寸，检查文字和主体是否仍完整可读。"
       ],
       "category": "AI工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "定期邮件能省去重复整理竞品变化的时间；判断价值的关键疑问是提醒能否准确对应真实变化。"
+      "overall_reason": "保存有效方案并适配其他尺寸，可能减少重复搭建；但投放所需的导出规格尚未说明。"
     },
     {
-      "id": "1342770",
-      "name": "Qwen4-35B-A3B",
-      "name_zh": "Qwen4-35B-A3B",
-      "tagline_zh": "首款面向本地部署的开放权重 Qwen4 模型",
-      "description_zh": "Qwen4-35B-A3B 将 Qwen4 架构带到本地硬件运行，标称有 3B 活跃参数、原生支持 100 万 token 上下文，并能理解图像和视频、调用工具。它以 Apache 2.0 许可发布，并在发布首日获得多种常用推理引擎支持。",
-      "intro_zh": "面向要在本地硬件运行大模型的开发者，处理长文本、图像和视频，并让模型调用工具。",
-      "url": "https://www.producthunt.com/products/qwen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/UUE5BQBVQF6QCG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/fd4eeaf6-8fb7-447d-9e32-0b0142ac5cdf.jpeg?auto=format",
-      "votes_count": 118,
+      "id": "1340510",
+      "name": "SubQ Savant",
+      "name_zh": "SubQ Savant",
+      "tagline_zh": "面向长文档和代码的 400 万 token 推理模型",
+      "description_zh": "SubQ Savant 是 Subquadratic 推出的推理模型，提供 400 万 token 上下文，可处理大型代码库、金融文件和多来源资料。产品方称它在 RULER（4M tokens）得分 92.6、AA-LCR 得分 84.5，生成速度为每秒 386 个输出 token；API 按量收费，输入每百万 token 0.10 美元、输出 0.50 美元。",
+      "intro_zh": "给维护大型代码库或整理金融资料的人，把多份材料放进一次提问里，让模型一起分析。",
+      "url": "https://www.producthunt.com/products/subq-savant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/5OO7SLIXSXBOFS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/2d69a074-2907-4edc-8e7f-d5741c76e61f.png?auto=format",
+      "votes_count": 111,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "本地运行、长上下文和多模态用途说得清楚，但硬件门槛与实际效果未说明。"
+          "reason": "目标任务、上下文容量和 API 价格都明确，实际回答质量仍待验证。"
         },
         "technical_insight": {
           "score": 4,
-          "reason": "活跃参数与超长上下文带来明确的本地资源问题，具体配置仍未知。"
+          "reason": "超长上下文带来具体的可靠性问题，但实现细节没有披露。"
         },
         "transferability": {
           "score": 3,
-          "reason": "可以借鉴按目标设备和推理引擎验证能力的做法，实际条件未披露。"
+          "reason": "可借鉴一次处理多份资料的交互方式，适用效果尚无验证。"
         }
       },
       "product_analysis": {
-        "target_problem": "需要在本地硬件运行模型，又要处理长文本、图像或视频的开发者可能会关注它。介绍没有说明他们现在具体用什么替代；它主打把这些能力带到本地部署。",
-        "workflow": "在支持它的本地推理引擎（在设备上运行模型的软件）中运行，再交给它文本、图像或视频；需要时可调用工具。具体安装步骤和可接工具类型没有交代。",
-        "ai_value": "它本身是 AI 模型，标称支持原生 100 万 token 上下文、图像和视频理解及工具调用。3B 活跃参数是否能让目标设备轻松运行，介绍没有给出实测。",
-        "differentiation": "运行地点在本地，可减少对远程推理服务的依赖；用户需要准备兼容引擎和足够的设备资源。"
+        "target_problem": "需要查大型代码库或多份金融材料的人，可能得先筛选、拆分资料再提问。它的长上下文旨在让更多原文能放进同一次分析。",
+        "workflow": "通过按量 API 提交代码、文件或多来源资料和问题，模型处理后返回回答。介绍没有说明更具体的调用步骤。",
+        "ai_value": "它是推理模型，重点是处理长文档、代码和多来源资料；介绍没有说明其他 AI 功能。",
+        "differentiation": "以前可能要分批挑资料，现在可以尝试把更多内容放进一次请求。需要开发者接入 API，非技术用户未必能直接使用。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称它采用 Qwen4 架构，有 3B 活跃参数和原生 100 万 token 上下文，支持图像、视频理解及工具调用，以 Apache 2.0 许可发布，并获多种常用推理引擎首日支持。",
-        "possible_approach": "如果自己做，可以先定目标设备，再接入本地推理引擎，分别验证长文本、图像视频输入和工具调用。最难的是在设备资源限制下装载并运行模型；介绍没有给出具体配置。",
-        "tradeoffs": "容易把 3B 活跃参数误当成设备只需容纳 3B 参数。模型装载和长上下文都要占用资源，可能导致无法运行或用不上完整上下文。",
-        "unknowns": "介绍没有列出具体支持哪些推理引擎，用户难以确认现有运行环境能否直接使用。"
+        "disclosed_facts": "介绍称上下文窗口为 400 万 token，并提供兼容 OpenAI 的按量 API；基准分数和生成速度是产品方给出的数据。",
+        "possible_approach": "如果自己做，可以先把相关文件和问题交给模型，再检查答案是否覆盖关键内容；用兼容 OpenAI 的 API（让软件按约定方式调用模型的连接方式）接入。",
+        "tradeoffs": "资料很长时，模型仍可能漏掉分散在不同文件里的细节，用户就得回原文核对，甚至重新提问。",
+        "unknowns": "介绍没有说明回答能否标出对应的原文出处，金融资料核查时这点很关键。"
       },
       "transferable_insights": [
-        "做本地 AI 产品时，可以把目标设备、支持的运行软件和上下文长度放在一起说明，帮助开发者先判断能否部署。"
+        "做代码检索或资料问答时，可让用户一次提交多份相关材料，再围绕具体问题提问；适合需要对照多个来源的场景。"
       ],
       "validation_questions": [
-        "在目标设备和计划使用的推理引擎上，模型能否加载并运行接近 100 万 token 的输入？",
-        "让模型完成一个需要调用工具的任务时，它能否生成正确、可执行的调用内容？"
+        "用一个跨多个文件的问题检查回答是否覆盖所有相关细节。",
+        "问一项金融文件中的具体数字，检查回答能否指出原文出处。"
       ],
       "category": "AI工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "长上下文和图像、视频能力可在本地部署；实际设备需要多少内存，决定这份能力能否在目标机器上用起来。"
+      "overall_reason": "一次提交更多代码和资料，可能省去反复筛选的功夫；但答案能否可靠覆盖长文中的细节、是否能给出处，介绍没有交代。"
     },
     {
-      "id": "1332839",
-      "name": "SixWings",
-      "name_zh": "SixWings",
-      "tagline_zh": "把 GEO 变成代理商可销售、可交付的服务",
-      "description_zh": "多数 GEO 工具只给分数，SixWings 面向代理商提供 GEO 服务的销售与交付工具：可用品牌化获客报告和销售手册争取客户，并整理客户的理想客户画像、产品与竞品信息。它据此分析 ChatGPT、Claude、Gemini、Perplexity、Grok 和 Google AI Overviews，给出网站、内容和信息来源的优先改进路线图；每项发现关联到实际 AI 回答，按客户收固定费用，Premium Partner 可用白标门户。",
-      "intro_zh": "面向营销代理商，整理客户资料、检查品牌在 AI 回答中的呈现，并生成可交付的 GEO 改进路线图。",
-      "url": "https://www.producthunt.com/products/sixwings?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/5SZIIM5GD5KJXQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/6bda7ea8-0c20-4765-a57c-cf02a3a0851b.jpeg?auto=format",
-      "votes_count": 105,
+      "id": "1346193",
+      "name": "Index for Mac",
+      "name_zh": "Index for Mac",
+      "tagline_zh": "一款会替你找文件的 Mac Finder",
+      "description_zh": "Index 是一款适用于 Mac 的 Finder：即使文件名是 IMG_4802，也能按内容描述查找；你还可以询问“我的 VIN 是什么？”，从自己的文件中得到答案。它会创建名为 Spaces 的文件夹，围绕工作自动整理，并像 Mac 上的普通文件夹一样使用；可接入已有 ChatGPT 订阅、OpenAI 或 Claude 密钥，也可不使用 AI。",
+      "intro_zh": "给常在 Mac 上找文件的人用：按内容描述定位文件，也能查询文件里的具体信息。",
+      "url": "https://www.producthunt.com/products/unite-for-macos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YAWKBXHIUUFDZH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/80697251-599d-445f-8fda-189f6a57230d.png?auto=format",
+      "votes_count": 98,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "代理商用户和交付内容说得清楚，但实际收益和资料维护成本未验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "跨平台对照并把发现连回原回答有具体技术难点，资料未说明如何保证结果可比。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "获客报告、销售手册和改进路线图衔接的做法明确，适用效果仍待验证。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "服务品牌客户的营销代理商，可能需要把 GEO（生成式引擎优化，让品牌更容易出现在 AI 回答中）变成可销售的服务。只看分数时，代理商还得自行解释问题并安排后续改进。",
-        "workflow": "代理商先用品牌化获客报告和销售手册争取客户；再整理客户的理想客户画像、产品和竞品信息；随后查看多个 AI 平台的分析结果和对应回答，拿到网站、内容及信息来源的优先改进路线图。",
-        "ai_value": "介绍没说明 SixWings 内部是否用 AI 生成分析。它明确会检查品牌在多个 AI 回答平台中的呈现，并把发现连回具体回答。",
-        "differentiation": "相比只给分数的工具，它把获客材料接到客户改进路线图上。代理商可能还要持续维护每个客户的画像、产品和竞品资料。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术；只说明会分析六个平台，并将每项发现关联到实际 AI 回答。",
-        "possible_approach": "如果自己做，可以先整理客户的理想客户画像、产品和竞品，再用一组固定问题收集各平台回答；然后把发现连到原回答，人工核对后按网站、内容和来源列出优先级。",
-        "tradeoffs": "最容易出错的是不同平台的回答不稳定或无法直接比较；报告若把变化误当成真实差异，代理商就可能给客户排错改进顺序。",
-        "unknowns": "介绍没说多久重查一次 AI 回答，难判断路线图能否及时反映变化。"
-      },
-      "transferable_insights": [
-        "做代理商工具时，可让获客报告展示客户问题，再配销售手册和改进路线图，帮助代理商从介绍服务接到实际交付。"
-      ],
-      "validation_questions": [
-        "抽查报告中的发现，是否都能对应到相关平台的实际回答？",
-        "检查路线图排在前面的改动，是否具体到网站、内容或信息来源？"
-      ],
-      "category": "AI工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "代理商可把获客报告接到按客户资料生成的改进路线图；但回答的采集和更新方式未说明，结论是否稳定还需核对。"
-    },
-    {
-      "id": "1329417",
-      "name": "Human Required",
-      "name_zh": "Human Required",
-      "tagline_zh": "面向 AI 编程的 Mac 专注应用",
-      "description_zh": "Human Required 是面向 AI 编程的 Mac 专注应用，会监测支持的本地 Codex 和 Claude Code 会话；代理需要你时，会暂停所选网站和 Mac 应用。你可为 Chrome、Safari 和 macOS 应用设定拦截规则，在代理工作时浏览，待它需要输入或完成时回去处理；要求 macOS 15 或更新版本。",
-      "intro_zh": "给使用 Codex 或 Claude Code 的 Mac 开发者，按会话状态暂停指定网站和应用。",
-      "url": "https://www.producthunt.com/products/human-required?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/4N75NVQNNJJQJB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/mcp-draft-media/b60a9ee6-3a47-42f8-bb83-5953bb656d0b.jpeg?auto=format",
-      "votes_count": 99,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "目标场景和想省的注意力清楚，实际拦截效果未验证。"
+          "reason": "针对文件名难记和文件内信息难找，目标清楚；实际命中效果未说明。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "会话状态识别是明确难点，但介绍未说具体实现。"
+          "reason": "内容提取和答案准确性值得验证，但介绍没有说明实现方式。"
         },
         "transferability": {
           "score": 4,
-          "reason": "按任务状态启停用户自选干扰项的做法具体可借鉴。"
+          "reason": "按内容找文件的做法可用于命名不统一的素材库，实际效果仍待验证。"
         }
       },
       "product_analysis": {
-        "target_problem": "使用本地编码代理的 Mac 开发者，想在代理运行时做别的事，也不想反复检查它是否需要输入。具体原先怎么查看进度，介绍没说。",
-        "workflow": "用户为 Chrome、Safari 网站和 macOS 应用设拦截规则；应用监测本地 Codex、Claude Code 会话。代理工作时用户可浏览，需输入或完成时再切回处理。",
-        "ai_value": "Codex 或 Claude Code 负责编码；Human Required 监测这些会话，并暂停所选网站和应用。介绍没说它本身使用 AI。",
-        "differentiation": "它把拦截规则和编码代理状态相连，减少自行盯会话的需要。最可能的换用门槛是只支持所列的本地 Codex、Claude Code 会话。"
+        "target_problem": "常在 Mac 找文件、记得内容却不记得文件名的人会用到它。像 IMG_4802 这样的名字难以反映内容；查 VIN 等信息也需要找到相关文件。",
+        "workflow": "用户描述文件内容来查找，也可以直接询问文件里的信息。Spaces 会围绕工作自动整理，并作为普通文件夹使用。",
+        "ai_value": "AI 可按描述找文件，也可从文件中回答问题。介绍称可以不使用 AI，但没说明不用时这些能力如何工作。",
+        "differentiation": "搜索可以从文件名扩展到内容描述和文件内提问。Spaces 的自动整理规则不明，用户可能想先确认能否按自己的习惯调整。"
       },
       "technical_analysis": {
-        "disclosed_facts": "支持本地 Codex 和 Claude Code 会话，可设定 Chrome、Safari 网站及 macOS 应用的拦截规则；要求 macOS 15 或更新版本。",
-        "possible_approach": "如果自己做，可以先识别本地会话何时运行、等输入或结束，再按用户设置暂停指定网站和应用。",
-        "tradeoffs": "最难是准确判断状态变化；判错会在代理需要人时没挡住干扰，或在用户仍需查资料时误拦网站和应用。",
-        "unknowns": "介绍未说明状态检测方式，也未说明不同状态如何触发暂停或恢复。"
+        "disclosed_facts": "介绍称可用已有 ChatGPT 订阅、OpenAI 或 Claude 密钥，也可不使用 AI；没说明具体技术。",
+        "possible_approach": "如果自己做，可以先提取文件名和可读文本，再按描述查找；回答问题时从命中文件中找依据。难处是不同格式的内容能否读全。",
+        "tradeoffs": "若找到相似但错误的文件，VIN 等答案可能张冠李戴，用户还得回原文核对。",
+        "unknowns": "介绍没说文件内容是否会发送给外部 AI 服务，这会影响敏感文件能否纳入。"
       },
       "transferable_insights": [
-        "做有后台任务的工具时，可让用户自选干扰项，并按任务状态启停；适合状态明确且能及时检测的场景。"
+        "做命名不统一的素材库时，可让用户按记得的内容找文件，不必先记住文件名。"
       ],
       "validation_questions": [
-        "让支持的会话依次运行、等待输入、完成，检查拦截是否按预期启停。",
-        "在 Chrome、Safari 和一个 macOS 应用中检查，暂停后能否按预期恢复使用。"
+        "用一组文件名杂乱、内容已知的文件，检查按描述能否找到目标。",
+        "询问文件里的 VIN，核对答案是否与原文一致、能否指出出处。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "好处是把拦截绑定到代理状态，帮助用户把注意力放回需处理的会话；但状态识别和恢复规则不明，误判会影响交接。"
+      "overall_reason": "按内容查找和询问文件信息能减少对文件名的依赖；判断前要确认文件内容会不会交给外部 AI。"
     },
     {
-      "id": "1321414",
-      "name": "Mira",
-      "name_zh": "Mira",
-      "tagline_zh": "为持续交付的开发者打造的智能体工作空间",
-      "description_zh": "Mira 是一个 AI 工作空间，供用户调度多个智能体，并用 AI 分诊和跨会话 @ 交接来协作。产品称它可在一个方案中使用多种前沿模型，也支持自带模型密钥；还提供多平台工具、云端与手机审批、本地普通文件，以及从 Cursor 和 Orca T3 Code 一键导入。",
-      "intro_zh": "面向同时使用多个编码智能体的开发者，用一个工作空间分派任务、交接会话并审批工作。",
-      "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format",
-      "votes_count": 345,
+      "id": "1340495",
+      "name": "Postproxy Ads",
+      "name_zh": "Postproxy Ads",
+      "tagline_zh": "通过 API 或 AI agent 推广帖子、投放广告",
+      "description_zh": "Postproxy Ads 可通过一个 API，或让 AI agent 经由 MCP，创建和管理 Meta、Google Ads、Pinterest、TikTok、X 与 ChatGPT 上的付费广告。它支持推广已发布内容、按自定受众、关键词和素材搭建广告，并用统一名称读取花费、点击率、每次点击成本、广告支出回报率和转化数据。",
+      "intro_zh": "给投放团队和营销工具开发者用，通过一个 API 或 AI agent 管理多平台广告并查看效果数据。",
+      "url": "https://www.producthunt.com/products/postproxy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/OHWNZRMZTTOK2V?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/2f56d36f-cd8b-4f1e-bf65-2cd4f6eb2c86/798266ac4752c369338822bde62c98c3615410e439e2ff5bb8ee574553c23731.png?auto=format",
+      "votes_count": 92,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "清楚瞄准多智能体和多会话协作，但实际省时效果没有验证。"
+          "reason": "多平台投放和统一查看指标的用途明确，但实际节省多少时间没有材料支持。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "跨会话交接和任务分诊涉及具体协作难点，介绍未说明实现细节。"
+          "reason": "跨平台统一操作和指标有具体适配难点，但实现细节与支持范围未披露。"
         },
         "transferability": {
-          "score": 3,
-          "reason": "多会话交接和手机审批可借鉴，适用效果仍需试用确认。"
+          "score": 4,
+          "reason": "统一指标名称、沿用现有 API 和 agent 入口都是可借鉴的具体做法。"
         }
       },
       "product_analysis": {
-        "target_problem": "同时调度多个编码智能体、处理不同会话任务的开发者，可能需要集中查看任务和交接进度。产品针对的是单人编码窗口难以覆盖的协作场景；具体原有流程没有说明。",
-        "workflow": "用户在 Mira 中调度多个智能体，由 AI 分诊，并通过跨会话 @ 交接任务；还可使用云端和手机审批、连接工具，或导入 Cursor 与 Orca T3 Code 内容。",
-        "ai_value": "介绍明确提到 AI 分诊和调度多个智能体，但没说分诊依据、智能体如何接任务，也没说明 AI 如何参与交接。",
-        "differentiation": "它把多智能体调度、跨会话交接和手机审批放进同一工作空间。最可能影响迁移的是：介绍没有说明导入后原有项目设置和工作状态能保留多少。"
+        "target_problem": "同时管理多个广告平台的投放团队，以及要把投放能力接进自家产品的开发者，会需要统一入口。分别处理广告创建和各平台指标，可能比较费工。",
+        "workflow": "连接广告账户后，可通过 API 或 AI agent 经 MCP 操作：推广已发布的帖子，或按自定受众、关键词和素材创建广告系列、广告组及广告；之后读取统一名称的花费和效果指标。",
+        "ai_value": "AI agent 可经 MCP 调用投放和查询能力。介绍没说它会自动选择受众、生成素材或调整预算，也没说明使用什么模型。",
+        "differentiation": "一个 API 可覆盖多个平台，并用相同名称读取指标，减少逐个平台接入和对照字段的工作。团队可能不愿迁移的原因是要把广告账户权限交给新服务。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称文件保存在本地普通文件，并列出 35 个平台、128 个 API 和 60 多个 MCP；没有说明具体模型或系统架构。",
-        "possible_approach": "如果自己做，可以先把每个智能体的任务和进度放在共享工作区，再让用户明确选择要交接的会话和内容。最后加上手机审批入口，让用户在离开电脑时也能批准操作。",
-        "tradeoffs": "最容易出错的是跨会话交接时漏掉关键背景；接手的智能体可能重复工作或给出不合适的结果，用户还得重新解释。",
-        "unknowns": "交接时会传递哪些上下文，用户能否检查和修改？"
+        "disclosed_facts": "介绍明确提到一个 API（软件间传数据的接口）和 MCP（让 AI agent 调用工具的协议），支持六个平台并统一指标名称；未说明底层实现。",
+        "possible_approach": "如果自己做，可以先接通各平台的账户、建广告和读指标操作，再整理共同字段，并保留平台特有设置；最后把这些操作交给统一 API 和 MCP。最难的是不同平台的广告结构和指标口径未必相同。",
+        "tradeoffs": "最容易出错的是把同名指标当成同一口径；若平台的计算或归因方式不同，汇总数字看似可比，可能导致错误的投放判断。",
+        "unknowns": "介绍没说明各平台支持哪些广告类型和投放设置，因而无法判断它能否覆盖团队现有的投放需求。"
       },
       "transferable_insights": [
-        "做多智能体开发工具时，可以把跨会话交接做成明确动作，并显示交接内容，减少接手方缺少背景的风险。",
-        "有耗时任务的协作产品可以考虑加入手机审批，让用户不必一直守在电脑前。"
+        "做多平台运营后台时，可以统一常用指标名称和查询入口，同时保留平台原字段供核对；适合需要横向比较表现的团队。",
+        "如果已有管理帖子、评论和私信的社媒工具，可以考虑让广告操作沿用现有账户连接和 agent 入口，减少重复配置。"
       ],
       "validation_questions": [
-        "连续交接几个不同编码任务后，检查接手的智能体是否拿到了必要背景，用户是否还要重复说明。",
-        "用手机审批一次正在进行的任务，检查用户能否看懂待批准内容并确认结果。"
+        "用一个目标平台的测试广告账户，检查能否按预期创建一条广告。",
+        "抽取同一账户同一周期的数据，对照平台后台确认统一指标的数值是否一致。"
       ],
-      "category": "开发工具",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "跨会话交接可能减少同时管理多个编码任务的负担；但交接实际保留多少背景，介绍没有交代。"
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "统一读取多平台广告指标能省去逐一对字段的工作；但各平台的广告类型和设置是否都能覆盖，仍会影响它能否接入现有投放流程。"
     },
     {
-      "id": "1319582",
-      "name": "Ultramock",
-      "name_zh": "Ultramock",
-      "tagline_zh": "用于制作产品展示视觉的设计工具",
-      "description_zh": "把应用、网站和 SaaS 界面转成精修图片与动态画面。用于产品发布、营销、网站展示和作品集。",
-      "intro_zh": "面向需要展示应用、网站或 SaaS 产品的设计与营销人员，把界面做成发布、推广、网站和作品集可用的图片或动态画面。",
-      "url": "https://www.producthunt.com/products/ultramock?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/5OV4Y4F32VLT3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/f6bd6043-29f7-454d-99f2-aa5aac12661b.jpeg?auto=format",
-      "votes_count": 314,
+      "id": "1341842",
+      "name": "Featurebase",
+      "name_zh": "Featurebase",
+      "tagline_zh": "把所有面向客户的工具放在一处",
+      "description_zh": "它把客服、文档和反馈放进一个应用，面向现代软件团队，并称可用一个平台和一张账单替代 Intercom、Mintlify、Customer.io 与 Canny，也可免费开始。厂商称 Fibi AI Agent 可在 8 个以上渠道处理最多 80% 的支持请求；收件箱、帮助中心、API 文档、反馈、产品导览和定期触达活动共用客户数据，已有 1700 多家公司使用，包括 Polymarket、n8n 和 Raycast。",
+      "intro_zh": "面向需要同时维护客服、文档和产品反馈的软件团队，把这些工作放进同一平台处理。",
+      "url": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/G2VXGOS5L3NIUJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/10f202a6-a54e-43f2-b31b-675d51a09a03/8a2ae765d91af6952bb0d6036cc6b85709808b4ece962b6ba2f3b8c82c164065.png?auto=format",
+      "votes_count": 279,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "用途和受众清楚，但资料没有说明具体能省多少时间或制作步骤。"
+          "reason": "合并多种客户工具的用途清楚，但节省多少时间尚无验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "界面细节在动态画面中能否保持清晰是关键问题，具体实现资料未说明。"
+          "reason": "跨渠道共用客户数据和 AI 处理支持请求值得关注，具体实现未披露。"
         },
         "transferability": {
           "score": 3,
-          "reason": "可借鉴把现有产品界面直接转成发布素材的思路，适用条件仍需验证。"
+          "reason": "统一工作台的做法明确，但是否适合其他团队取决于其客户触点数量。"
         }
       },
       "product_analysis": {
-        "target_problem": "产品团队、设计师和营销人员在发布或推广时，需要把已有界面整理成适合展示的视觉素材。资料未说明他们现在具体怎样制作，也没量化能省多少时间。",
-        "workflow": "将应用、网站或 SaaS 界面转成图片与动态视觉，再用于发布、营销、网站或作品集。输入方式、编辑步骤和导出格式未说明。",
-        "ai_value": "介绍没提 AI，主要是把产品界面转成精修图片和动态画面；具体怎样生成没有说明。",
-        "differentiation": "它围绕产品界面产出静态和动态展示素材，减少把界面另做成宣传画面的环节。若样式控制不够，团队可能仍需在熟悉的设计工具里返工。"
+        "target_problem": "同时维护客服、文档和反馈的软件团队可能要在多种工具间切换。Featurebase 把这些工作放在同一平台，并让它们共用客户数据。",
+        "workflow": "客户可通过聊天、邮件、Slack、WhatsApp 等渠道联系支持团队。团队在同一平台处理客服，并管理帮助中心、API 文档、反馈、产品导览和定期触达活动。",
+        "ai_value": "厂商称 Fibi AI Agent 可在 8 个以上渠道处理支持请求，最高比例为 80%。介绍没有说明它如何判断答案是否正确，或何时交给人工。",
+        "differentiation": "相比把客服、文档和反馈分散在不同工具里，它减少了切换工具的需要。迁移已有客服记录和流程可能让团队不愿换，介绍没有说明迁移安排。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术，只明确可把应用、网站和 SaaS 界面转成图片与动态画面。",
-        "possible_approach": "如果自己做，可以先让用户提供产品界面，再提供静态与动态的展示编排，最后输出适合发布和营销的素材；关键是让界面内容保持清晰。",
-        "tradeoffs": "最容易出错的是排版或动效影响界面可读性；按钮和文字一旦看不清，素材就得返工。",
-        "unknowns": "界面转成成品后，用户能控制到什么程度？简介没说明。"
+        "disclosed_facts": "介绍提到 Fibi AI Agent、8 个以上支持渠道，以及客服、文档和反馈等功能共用客户数据；没有说明具体技术实现。",
+        "possible_approach": "如果自己做，可以先把各渠道的问题归到同一客户记录，再让 AI 根据帮助文档起草答案，交由人工确认不确定的内容。",
+        "tradeoffs": "最容易出错的是把不同渠道中同一客户的记录对齐。若认错人或漏掉历史信息，客服可能依据错误上下文回复。",
+        "unknowns": "“解决 80%”按什么标准计算，介绍没有说明。"
       },
       "transferable_insights": [
-        "做产品发布或营销工具时，可以借鉴把现有产品界面直接转成静态和动态展示素材的做法。"
+        "做面向客户的产品时，可以把客服、文档和反馈放在同一客户数据旁；这适合客户触点分散、团队需要频繁切换工具的场景。"
       ],
       "validation_questions": [
-        "拿一张文字较多的真实界面生成动态画面，检查文字和按钮是否仍清楚。",
-        "用一组品牌素材制作发布图，检查能否调到团队现有的视觉规范。"
+        "抽取一组常见支持问题，确认 AI 回复是否有依据，并符合团队的解决标准。",
+        "同一客户换渠道联系后，团队能否看到正确的历史记录？"
       ],
-      "category": "设计创意",
+      "category": "效率工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "把现有产品界面直接转成发布和营销素材，可能省去一段视觉制作；但简介没交代成品的可编辑程度，难判断它能否适应团队日常需求。"
+      "overall_reason": "把客服、文档和反馈放在同一客户数据下，可能减少团队切换工具的时间；但 AI 声称解决 80% 支持请求的口径尚不清楚。"
     },
     {
-      "id": "1343080",
-      "name": "PandaProbe",
-      "name_zh": "PandaProbe",
-      "tagline_zh": "帮助你的智能体少犯错。",
-      "description_zh": "PandaProbe 记录智能体的执行过程，并评估哪些做法有效。它会针对错误提出运行规则修改建议，由你的检查决定是否保留。",
-      "intro_zh": "面向维护智能体的产品与工程团队，记录运行表现、评估结果，并审核规则修改建议。",
-      "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/CAWWOERL57BZO5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/9221cdee-4263-4f77-b36b-bf0ee851c935/716ac0c55c878f7e4db3039c92f09c4723626612e27debf4f1a4b0907d57e3e9.png?auto=format",
-      "votes_count": 249,
+      "id": "1336386",
+      "name": "Human Context MCP",
+      "name_zh": "Human Context MCP（Socialprofiler 联系人背景工具）",
+      "tagline_zh": "为每位联系人提供背景线索和破冰话题",
+      "description_zh": "你的 CRM 记录姓名和职位，Socialprofiler 补充联系人背景。它整理高管摘要、破冰话题、共同点、应避话题和潜在风险，供 ChatGPT、Claude、兼容 MCP 的代理及 CRM 工作流使用。",
+      "intro_zh": "面向需要联系陌生客户的销售和 CRM 用户，按姓名等线索查找联系人，整理个性化沟通所需的社交背景。",
+      "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/E43OCWRSEMP5NI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/25728793-89d6-4a0a-9837-71938ede61fe.png?auto=format",
+      "votes_count": 243,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "用途和目标用户较清楚，但实际能减少多少复盘工作尚无材料。"
+          "reason": "使用场景和可提供的沟通线索明确，但资料没有说明准确性。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "规则改动由检查把关的做法明确，检查如何工作尚不清楚。"
+          "reason": "社交资料匹配身份是关键问题，具体获取和核验方式未披露。"
         },
         "transferability": {
           "score": 3,
-          "reason": "“先提修改建议，再经检查决定是否采纳”可借鉴，适用效果待验证。"
+          "reason": "把背景整理成可用于开场的线索可以借鉴，实际效果仍待验证。"
         }
       },
       "product_analysis": {
-        "target_problem": "维护智能体的团队需要判断它为什么出错、哪些做法有效，并决定要不要改运行规则。手动回看执行过程并整理改进建议可能费时。",
-        "workflow": "产品记录智能体做过什么，评估哪些做法有效，再提出运行规则修改建议；用户的检查决定哪些建议保留。",
-        "ai_value": "介绍没提 AI；它描述的改进方式是记录执行、评估效果，再提出规则修改建议，由检查决定是否保留。",
-        "differentiation": "它把运行记录、效果判断和规则修改建议放在一起，减少从错误整理到改进方案的手工工作。最可能的阻力是团队需要先维护检查标准，才能放心采纳建议。"
+        "target_problem": "需要联系陌生客户的销售等人员，可能只有 CRM 里的姓名和职位，缺少可用于个性化开场的背景线索。",
+        "workflow": "按姓名、职位、用户名或美国电话号码查找联系人，再获取摘要、共同点、破冰话题等信息，并在 ChatGPT、Claude、兼容 MCP 的代理或 CRM 工作流中使用。",
+        "ai_value": "介绍称它帮助 AI 代理理解联系人，并提供摘要、话题和潜在风险等信息；没有说明这些内容如何生成。",
+        "differentiation": "它把社交背景整理成沟通线索，可能减少自己逐项搜集和归纳的工作；若用户无法确认资料确属此人，就可能不愿据此联系。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确提到记录执行过程、评估效果、提出规则修改建议，并由检查决定是否保留。",
-        "possible_approach": "如果自己做，可以先保存每次运行记录，再按检查项判断结果，最后提出规则改动并经检查后采纳。",
-        "tradeoffs": "最容易出错的是检查标准不准；系统可能接受有害的规则改动，或挡掉有效改动，让智能体继续犯错或迟迟无法改进。",
-        "unknowns": "介绍没说明检查由谁设置、如何判定改动可保留；这关系到建议能否可靠采用。"
+        "disclosed_facts": "介绍列出 Instagram、Facebook、TikTok 和 X 作为社交背景来源，并称支持 ChatGPT、Claude、CRM 工作流及 MCP（让 AI 助手连接外部工具的通用方式）。",
+        "possible_approach": "如果自己做，可以先按姓名等线索找候选社交账号，再核对身份，最后把可确认的内容整理成摘要和开场话题。最难的是认准账号；认错人会让用户发出不合适的信息。",
+        "tradeoffs": "资料匹配错人时，摘要和话题也会跟着错，用户可能发出冒犯或失真的消息。",
+        "unknowns": "介绍没有说明每条背景判断是否附原始来源，用户因此可能难以核实摘要。"
       },
       "transferable_insights": [
-        "做会调整自身行为的智能体时，可先让它提交规则改动建议，再由明确的检查决定是否采纳，避免未经验证的改动直接生效。"
+        "做销售线索或招聘工具时，可以把背景整理成共同点、可聊话题和应避话题，帮助用户起草更合适的开场。"
       ],
       "validation_questions": [
-        "用一段已知会失败的运行记录，检查它能否提出对应且不过度的规则修改。",
-        "提供一项违反检查标准的修改，确认它不会被保留。"
+        "用常见姓名查找时，结果能否稳定匹配到正确的人？",
+        "摘要中的判断能否追溯到对应的社交资料来源？"
       ],
       "category": "AI工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "它把错误复盘变成受检查约束的规则建议，可能减少人工整理；但检查标准如何设置、误判时如何处理仍不清楚。"
+      "overall_reason": "把社交资料整理成可用于开场的线索有实际用途；但资料是否能准确匹配到本人、且方便核实，仍影响使用判断。"
     },
     {
-      "id": "1343135",
-      "name": "Rex by Superlogical",
-      "name_zh": "Rex by Superlogical",
-      "tagline_zh": "一款神奇又现代的终端",
-      "description_zh": "Rex 是一种新式终端，目标是让世界各地的机器用起来像本机。它由 Ghostty 的制作者开发，macOS/iOS 版永久免费；Windows/Linux 客户端仍在测试，服务器支持 Linux、FreeBSD 和 Windows。",
-      "intro_zh": "面向需要操作远端服务器的开发者和运维人员，用终端管理不同系统的机器。",
-      "url": "https://www.producthunt.com/products/superlogical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/A4KJDWGOWJQ72G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/aba53923-b4cf-4cca-8fa2-b5e0fbc138be.png?auto=format",
-      "votes_count": 146,
+      "id": "1340596",
+      "name": "Gemini 4 Live & Live Translate",
+      "name_zh": "Gemini 4 Live & Live Translate",
+      "tagline_zh": "更快的实时语音 AI，支持 70 多种语言的语音翻译",
+      "description_zh": "Gemini 4 Live 是 Google 的实时语音模型，可用于对话和任务；Google 称其响应时间为 0.39 秒，在 Tau Voice v2 上得分 79.6%，高于此前的 65.1%。Gemini 4 Live Translate 据称能在两秒内开始翻译；两者支持 70 多种语言和 2,000 多种声音，可用于 Gemini 应用、Google 翻译和 Search Live，Gemini Live API 和 AI Studio 目前处于预览阶段。",
+      "intro_zh": "面向需要语音交流或跨语言沟通的人，可用它进行实时语音对话、处理口头任务和翻译讲话。",
+      "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ZDXAUDWZT7OAIJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/342437b0-89c8-48dc-9e31-1d28858f9026.png?auto=format",
+      "votes_count": 231,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "用途明确，但具体操作流程和实际收益没有说明。"
+          "reason": "用途和速度指标明确，但指标来自产品方，缺少测试条件与独立验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "远程终端的连接与断线处理值得关注，产品实现细节未公开。"
+          "reason": "实时响应和翻译时延值得关注，但实现细节没有披露。"
         },
         "transferability": {
           "score": 3,
-          "reason": "把远端操作做得接近本机终端是个具体方向，适用条件仍待验证。"
+          "reason": "实时翻译可借鉴，但资料不足以判断具体实现效果。"
         }
       },
       "product_analysis": {
-        "target_problem": "需要管理远端机器的人，想在终端操作不同系统的服务器。资料没有说明他们原先最麻烦的环节。",
-        "workflow": "用户通过客户端操作远端服务器。具体如何连接、登录和下命令没写明；Windows/Linux 客户端仍在测试。",
-        "ai_value": "介绍没提 AI；它主要靠终端覆盖多种远端系统，目标是让远端机器用起来像本机。",
-        "differentiation": "它想减少操作远端机器时的环境切换感。连接流程未说明，难判断它能否融入现有运维习惯。"
+        "target_problem": "需要语音处理问题，或与不同语言的人沟通的人会用到它。资料没有说明他们原本怎么做；它对应的是口头交流和翻译需要及时接上的场景。",
+        "workflow": "用户可用 Gemini 4 Live 进行语音对话和任务；需要翻译时使用 Live Translate。两者覆盖 Gemini 应用、Google 翻译和 Search Live；开发者也可在预览版 Gemini Live API（供软件接入的接口）和 AI Studio 使用。",
+        "ai_value": "它提供实时语音对话和语音翻译。Google 报告的响应和起译时间没有附测试条件。",
+        "differentiation": "它把实时对话和翻译放进多个 Google 产品入口，主打较短等待时间；最可能影响使用的是资料没有说明不同语言下的翻译准确度。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称 macOS/iOS 客户端可用，Windows/Linux 客户端仍在测试；服务器支持 Linux、FreeBSD 和 Windows。",
-        "possible_approach": "如果自己做，可以先确认用户有权登录并建立安全连接，再传输命令和终端输出；这是可行思路，资料没说 Rex 是否这样实现。",
-        "tradeoffs": "最难的是处理连接中断：如果断线后命令状态无法接续，用户可能要重新登录，还得确认任务是否执行完。",
-        "unknowns": "介绍没说连接和登录验证方式，无法判断接入难度与权限安全。"
+        "disclosed_facts": "介绍称它是实时语音模型，覆盖 70 多种语言和 2,000 多种声音；翻译可在两秒内开始，但没有说明模型结构或识别技术。",
+        "possible_approach": "如果自己做，可以先把讲话转成文字，再翻译成目标语言，最后生成语音。",
+        "tradeoffs": "最容易出错的是听错讲话，尤其遇到口音、噪声或专名时；错词会传到译文里，让用户误解意思。",
+        "unknowns": "真实对话和嘈杂环境下，各语言的准确率与延迟如何，介绍没有说明。"
       },
       "transferable_insights": [
-        "做远程开发或运维工具时，可以让远端操作尽量沿用用户熟悉的终端体验；前提是连接稳定、目标系统受支持。"
+        "做跨语言会议或客服产品时，可把实时翻译放在对话界面里，减少用户停下来手动查译的需要；适用于交流中断会影响体验的场景。"
       ],
       "validation_questions": [
-        "在受支持的服务器上连接并执行只读命令，检查目标平台组合是否可用。",
-        "网络中断后重新连接，检查正在运行的命令能否接续。"
+        "不同语言组合下，翻译开始时间是否稳定在两秒以内？",
+        "在有噪声或专名的对话中，译文是否保留原意？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "产品明确瞄准语音对话与翻译中的等待问题；但各语言的实际准确度和测试条件不明，难判断它能否用于重要沟通。"
+    },
+    {
+      "id": "1303551",
+      "name": "axel.md",
+      "name_zh": "axel.md",
+      "tagline_zh": "为 Rex 打造的终端代理编排工具",
+      "description_zh": "把会话线程和可命名的代理带回终端。Axel 在 Rex 上编排 Claude Code、Codex 和 OpenCode 代理，提供可持续保存的会话、终端可识别的状态，并支持通过 Tailscale 连接其他设备。",
+      "intro_zh": "面向在终端使用编码代理的人，集中管理 Claude Code、Codex 和 OpenCode 的会话与状态。",
+      "url": "https://www.producthunt.com/products/axel-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7QBNO4SPNFWPBT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6be2ec8e-e387-477d-905c-5827f7554f3f.png?auto=format",
+      "votes_count": 150,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "说明了多代理会话和状态管理用途，但实际节省多少操作尚不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "多种代理的状态与持久会话值得关注，具体实现资料不足。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "按代理命名并在终端显示状态的做法可借鉴，适用效果待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同时使用多个编码代理的开发者，可能需要查看不同代理的会话和运行状态。介绍没有说明他们原先具体怎么管理。",
+        "workflow": "在 Rex 上用 Axel 编排 Claude Code、Codex 和 OpenCode 代理；会话可持续保存，状态显示在终端，也可通过 Tailscale（让设备彼此组网的工具）连接其他机器。具体启动步骤未说明。",
+        "ai_value": "AI 代理由 Claude Code、Codex 和 OpenCode 提供；Axel 负责编排代理、管理会话并显示状态。介绍没说明 Axel 自己使用什么 AI。",
+        "differentiation": "多代理的会话和状态可以集中在终端里查看。是否能减少切换工具，取决于用户当前的工作方式以及 Rex 的使用要求。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍列出 Claude Code、Codex、OpenCode 和 Tailscale，并称支持持久会话、终端状态及多设备连接；未说明底层实现。",
+        "possible_approach": "如果自己做，可以先确认各代理怎样报告运行状态，再按名称保存会话，最后把状态汇总到终端，并支持远程设备连接。",
+        "tradeoffs": "最容易出错的可能是统一不同代理的状态；如果判断不准，用户可能以为任务还在运行，或误以为任务已经结束。",
+        "unknowns": "Rex 是必需的运行环境还是兼容目标？这会影响使用门槛和可接入范围。"
+      },
+      "transferable_insights": [
+        "做需要同时运行多个后台任务的开发工具时，可以给任务命名并在终端显示状态，帮助用户判断该查看哪个任务。"
+      ],
+      "validation_questions": [
+        "暂停并重新打开一个代理会话，检查上下文是否保留、显示状态是否准确。",
+        "从另一台经 Tailscale 连接的设备查看同一会话，检查状态是否能正确呈现。"
       ],
       "category": "开发工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "把不同系统的远端机器放进熟悉的终端体验是它明确主张的便利；连接和登录机制未说明，难判断实际接入是否顺手、安全。"
+      "overall_reason": "把多个代理的会话和状态放在终端查看，可能减少来回找任务的麻烦；但 Rex 的使用要求和会话恢复细节会影响它能否接入现有开发环境。"
     },
     {
-      "id": "1335268",
-      "name": "Where Did I Go? Travel Recap",
-      "name_zh": "Where Did I Go? Travel Recap（我去了哪里？旅行回顾）",
-      "tagline_zh": "从照片中找出你去过的国家。",
-      "description_zh": "它读取照片的拍摄地点，整理出到过的国家、地区和旅程；照片在 iPhone 上处理，不会上传。没有旅行照片时，可在首页查看示例旅程；Plus 提供年度回顾、旅程回放、无水印 1080p 视频和旅程照片书 PDF，可按月、按年或一次性购买。",
-      "intro_zh": "给想整理旅行足迹的人用：读取照片地点，归纳到过的国家、地区和旅程。",
-      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/K2NFTJIK2RZRDW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/c7dca1c2-6d96-42f4-a9be-a7b1a2265b5c/0659bf1df03acf36e1c5a3536a2de9c64beb59ff2e893c806587e1b29d58591c.png?auto=format",
-      "votes_count": 93,
+      "id": "1345959",
+      "name": "Morrow - Company Brain / Company OS",
+      "name_zh": "Morrow - Company Brain / Company OS（公司大脑 / 公司操作系统）",
+      "tagline_zh": "为公司员工和 AI 智能体提供一个共同的大脑",
+      "description_zh": "Morrow分为记忆层和行动层：前者连接公司的工具、人员和文件，后者让智能体在1000多种工具中执行任务，并称发送内容前都需审批。它还支持把员工和智能体放在同一张组织图上、按文件设置权限、追踪双方表现，并可自托管或完全本地运行；产品面向10至250人的团队，称目标是在不同比增加人数的情况下提高产出。",
+      "intro_zh": "面向10至250人团队，把公司工具、人员和文件连成共享记忆，并让智能体经审批后操作工具。",
+      "url": "https://www.producthunt.com/products/morrow-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/EVXZD3D5ON6IWU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6e2dbb4f-97a5-44bf-9fb8-473f5dc70cdc.png?auto=format",
+      "votes_count": 96,
       "scores": {
         "product_value": {
-          "score": 4,
-          "reason": "用途和免手动点选的好处清楚，识别效果尚未验证。"
+          "score": 3,
+          "reason": "目标团队和主要功能明确，但实际能省多少时间或提高多少产出没有验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "说明了本机处理，没讲旅程如何划分或地点如何识别。"
+          "reason": "文件权限和操作审批带来具体实现难点，但介绍没有说明实现方式。"
         },
         "transferability": {
           "score": 3,
-          "reason": "利用已有照片信息并提供示例的做法具体，适用效果待确认。"
+          "reason": "审批后再执行、按文件限制访问这两种做法可借鉴，适用效果仍待验证。"
         }
       },
       "product_analysis": {
-        "target_problem": "常旅行、想回顾足迹的人，可能不想逐个点选去过的国家，也不想手动整理每次旅程。",
-        "workflow": "它读取照片拍摄地点，整理出国家、地区和旅程。没有旅行照片时，可在首页查看示例旅程；付费版还提供回顾、视频和照片书。",
-        "ai_value": "介绍没提 AI；明确的做法是读取照片地点，再整理旅行足迹。",
-        "differentiation": "它省去逐国手动点选。若照片缺少地点记录，足迹可能不全，用户就难以依赖它回顾旅行。"
+        "target_problem": "10至250人团队想让员工与智能体一起处理工作时，需要共享文件和工具信息，同时管好权限与操作审批。介绍没有说明团队原先具体怎么做。",
+        "workflow": "按介绍，先连接工具、人员和文件形成公司记忆；再把员工和智能体放在同一张组织图中并设置文件权限；行动层让智能体在1000多种工具中执行任务，发送前需审批。",
+        "ai_value": "AI以智能体的形式在工具中执行任务；记忆层连接工具、人员和文件。介绍没有说明智能体怎样读取这份记忆。",
+        "differentiation": "它把公司资料记忆、工具操作和审批权限放在同一产品里，可能减少分别管理的麻烦；团队最可能顾虑文件权限能否准确限制智能体可见的内容。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称照片在 iPhone 上处理且不会上传，并读取照片拍摄地点。",
-        "possible_approach": "如果自己做，可以先读取照片的拍摄坐标，再映射到国家和地区；之后按时间、地点把照片归成旅程。",
-        "tradeoffs": "照片没有准确地点时，国家可能识别不全，旅程也可能被漏掉或分错。",
-        "unknowns": "介绍没说明按什么规则把照片划分成一次旅程。"
+        "disclosed_facts": "介绍称它连接工具、人员和文件，支持1000多种工具、文件级权限、发送前审批，以及自托管或完全本地运行。",
+        "possible_approach": "如果自己做，可以先接入少量工具和文件，再按每个人原本能看的范围设置访问权限；然后只开放指定操作，并在发送前请人审批。",
+        "tradeoffs": "最容易出错的是把文件权限对应到不同工具和智能体时漏掉限制；智能体可能看到不该看的内容，权限设得过严又会让任务无法完成。",
+        "unknowns": "文件权限变更后，智能体的可见范围是否会同步更新？"
       },
       "transferable_insights": [
-        "做个人回顾产品时，可先用用户已有的照片信息生成足迹，并提供示例数据，让暂时没有资料的人也能看懂结果。"
+        "做能修改或发送外部信息的助手时，可先限制它能执行的操作，并在发送前加审批，适合出错代价较高的流程。",
+        "做企业知识助手时，可把文件访问范围纳入回答权限，降低员工看到无权访问内容的风险。"
       ],
       "validation_questions": [
-        "用拍摄地点明确的一批照片，对照预先整理的国家和地区清单检查识别结果。",
-        "检查处理照片时是否有数据上传，核对本机处理的说法。"
+        "让智能体尝试发送一条外部消息，确认未经审批不会发出。",
+        "用只能查看部分文件的账号提问，确认智能体不会引用无权访问的文件。"
       ],
-      "category": "其他",
+      "category": "AI工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "自动整理能省去逐国记录；判断它能否替代手动足迹表，关键看照片地点是否足够完整、准确。"
+      "overall_reason": "把公司资料与智能体操作放在一处并提供审批控制，是它最明确的好处；文件权限能否在工具间准确同步，是判断能否放心使用的关键疑问。"
     }
   ]
 }
