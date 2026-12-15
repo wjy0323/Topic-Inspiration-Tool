@@ -1,492 +1,490 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-12-14T06:52:46+08:00",
+  "generated_at": "2026-12-15T12:08:13+08:00",
   "generation_error": false,
   "products": [
     {
-      "id": "1297079",
-      "name": "Tabifai",
-      "name_zh": "Tabifai",
-      "tagline_zh": "用 AI 构建并修复网页采集器",
-      "description_zh": "告诉 Tabifai 需要哪些网页数据，例如商品价格或商业线索。它的 AI 代理会生成采集器、收集数据并整理成表格，无需写代码；你可以检查并批准结果，网站变化时它会自动修复采集器并重新运行。",
-      "intro_zh": "面向需要收集网页数据的人，用自然语言描述目标，让它生成采集器并把结果整理成表格。",
-      "url": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/JZKXBLCI3YNSHS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/2cbe9456-05e3-488a-b2e2-33c9bf4dfbdc.gif?auto=format",
-      "votes_count": 170,
+      "id": "1343047",
+      "name": "own.page 2.0",
+      "name_zh": "own.page 2.0",
+      "tagline_zh": "粘贴一个链接，AI 生成卡片式的社交简介链接页。",
+      "description_zh": "产品称，粘贴社交账号、已有简介链接页或网站链接，AI 可在一分钟内生成页面，再添加获客、涨粉、销售或展示作品的小组件。页面可放进社交简介，支持查看流量、收集邮箱、绑定自己的网址和更换卡片样式，也可请 Claude 或 ChatGPT 编辑。",
+      "intro_zh": "给创作者和个体经营者用，把现有账号或网站内容做成个人主页，再放进社交简介。",
+      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/AO6UXDQ3KE3FL5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format",
+      "votes_count": 381,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "目标用户和省去的采集器编写工作说得清楚，但网站覆盖和结果准确度未知。"
+          "reason": "建页场景和使用步骤清楚，成稿是否省心仍待确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "自动修复采集器很有技术挑战，介绍未说明如何识别错误或验证修复结果。"
+          "reason": "能否读全来源内容，会直接影响生成页面的可用性。"
         },
         "transferability": {
           "score": 4,
-          "reason": "先展示采集结果，再让用户检查批准，适用于其他自动收集数据的产品。"
+          "reason": "导入已有内容再生成可编辑初稿，可借用于其他建页工具。"
         }
       },
       "product_analysis": {
-        "target_problem": "需要收集商品价格、商业线索等网页数据的人会用到它。麻烦在于把采集目标变成可运行的工具，并在网站变化后继续拿到数据。",
-        "workflow": "用户描述要找的数据，Tabifai 构建采集器并把结果放进表格；用户检查并批准。网站变化时，它会自动修复采集器并重新运行。",
-        "ai_value": "AI 代理负责构建和修复网页采集器，减少用户写代码和维护采集器的工作。",
-        "differentiation": "对原本自己写采集器或手动整理的人，以前要准备工具并处理结果，现在可以描述目标后直接查看表格。最可能影响换用的是常用网站是否受支持。"
+        "target_problem": "创作者想集中展示作品或商品，起步时需要整理内容、安排页面。它适合已有素材、还缺统一展示页的人。",
+        "workflow": "粘贴来源链接，生成后按目标加组件，再把页面链接放进社交简介。之后可以查看流量、收集邮箱或调整样式。",
+        "ai_value": "AI 负责生成页面初稿，让用户从修改现成页面开始，可能减少逐块填内容和排版的工作。",
+        "differentiation": "从已有链接起稿，可以复用现成素材；已有成熟主页的人可能不愿再迁移一次。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确说 AI 代理会构建、修复采集器并整理结果；介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先让用户说明要采集的字段，再试采网页并将结果放进表格供人确认；之后检测采集是否失效，修复后重新采集。",
-        "tradeoffs": "最容易出错的是网站改版后字段位置变了，修复后的采集器可能抓错价格等内容，用户需要重新核对。",
-        "unknowns": "介绍没有说明怎样确认修复后的结果仍然准确。"
+        "disclosed_facts": "介绍明确提到可请 Claude 或 ChatGPT 编辑页面，未说明具体连接方式。",
+        "possible_approach": "如果自己做，可以先读取链接里的公开内容，再让 AI 选出介绍和作品，填入可编辑的卡片模板。",
+        "tradeoffs": "最容易卡在来源内容读取。社交平台若限制访问，生成页可能缺少关键作品，用户还得手动补。",
+        "unknowns": "通过 Claude 或 ChatGPT 改页面，需要用户完成哪些操作？"
       },
       "transferable_insights": [
-        "做定期收集外部数据的产品时，可以先把采集结果展示给用户检查，再允许批准使用。"
+        "做作品集或店铺搭建工具时，可以先导入用户已有内容，生成可改的初稿，减少第一次填写。"
       ],
       "validation_questions": [
-        "在一个目标网站上试采，检查表格中的字段和值是否准确。",
-        "页面布局变化后，检查它能否修复采集器并重新抓到正确数据。"
-      ],
-      "category": "AI工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "它把网页采集和结果整理交给工具处理，用户仍能审核数据；判断效果的关键是网站变化后能否修复且不抓错字段。"
-    },
-    {
-      "id": "1350740",
-      "name": "Pocket Clear",
-      "name_zh": "Pocket Clear",
-      "tagline_zh": "5 秒记一笔开支",
-      "description_zh": "它支持两次点击记账，也可自动捕捉 Apple Pay、银行消息、UPI 支付和收据，还能用设备端 AI 查询支出。产品称无需连接银行、可离线使用，且没有广告或追踪。",
-      "intro_zh": "给想记录开支、又不想连接银行的人用，可快速记账或自动收集支付记录，再查询钱花在哪里。",
-      "url": "https://www.producthunt.com/products/pocket-clear-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/KSDKC7IBDHZR47?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/2e7b5a45-468a-4338-8058-fdf17b2bce33.png?auto=format",
-      "votes_count": 150,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "记账方式和目标用户清楚，但自动记录的覆盖范围与实际效果未验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "多种支付来源的自动捕捉和设备端 AI 带来具体技术问题，处理方式未说明。"
-        },
-        "transferability": {
-          "score": 3,
-          "reason": "两次点击加自动记录的入口设计可借鉴，但适用范围和效果仍待确认。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "想记开支又不愿连接银行的人会用它。若原来靠手动记，每笔都要录；现在可两次点击，或自动捕捉几类支付记录。",
-        "workflow": "用户可两次点击记账，也可自动捕捉 Apple Pay、银行消息、UPI 支付和收据；之后能用设备端 AI 查询支出。简介称无需连接银行，也能离线使用。",
-        "ai_value": "设备端 AI 用来回答关于支出的问题，帮助用户了解钱花在哪里。简介没说明它怎样分析记录，或能回答哪些问题。",
-        "differentiation": "它把快速手动录入和多来源自动记录放在一起。最可能的阻碍是自动捕捉不支持用户常用的支付来源，用户仍得补记。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "简介称支持两次点击记账、自动捕捉多种支付记录，并使用设备端 AI；应用可离线运行，不连接银行。",
-        "possible_approach": "如果自己做，可以先把用户允许读取的支付消息和收据整理成金额、日期等记录，再让 AI 回答消费问题；保留手动录入，方便补上没捕捉到的开支。",
-        "tradeoffs": "最难的是从不同格式的消息和收据中准确提取金额与商户。提错或漏掉会让账目不完整，用户还得检查和补录。",
-        "unknowns": "简介没说明支持哪些银行消息和收据格式，也没说自动捕捉需要什么权限；这会影响能否记录用户常用的支付。"
-      },
-      "transferable_insights": [
-        "做记账或报销产品时，可同时提供快速手动录入和自动收集，让不想连接账户的人也有记录入口。"
-      ],
-      "validation_questions": [
-        "用一笔常见支付测试自动捕捉，检查金额和商户是否记对。",
-        "断网后询问一笔已知开支，检查 AI 能否根据现有记录答对。"
-      ],
-      "category": "金融商业",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "快速录入与不连接银行的记录方式组合得清楚；自动捕捉能否覆盖用户常用来源，是判断省事程度的关键。"
-    },
-    {
-      "id": "1311793",
-      "name": "Tickabee",
-      "name_zh": "Tickabee",
-      "tagline_zh": "在 ChatGPT 和 Claude 中安排社交媒体发布",
-      "description_zh": "产品介绍称，它可让社交媒体管理少花 75% 的时间；每个品牌使用一个 Hive，AI 不另收费。你可以在 ChatGPT 或 Claude 中起草帖子和图片，发给客户无需登录的审核链接，团队最终确认后再发布到 10 个平台；随后比较账号、找出表现最好的帖子，并下载 CSV 或 PDF 报告，用于客户展示和研究。",
-      "intro_zh": "适合管理多个品牌社媒的团队：在 ChatGPT 或 Claude 里起草内容，交客户审核，确认后排期发布并查看报告。",
-      "url": "https://www.producthunt.com/products/tickabee?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/2ADUDG3LGAXF7K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/1544fa60-4855-4a74-90ab-71c456a55269.jpeg?auto=format",
-      "votes_count": 101,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "目标用户、审核发布和报告流程清楚，但节省 75% 的效果及平台覆盖仍未验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "多平台发布和审批后的状态处理是明确难点，但资料未披露具体接口或实现方式。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "无需登录的审核链接和团队最终确认适合客户参与的内容工作流，但适用范围仍需确认。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "需要同时管理多个品牌、让客户审稿并向客户汇报的社媒团队会需要它。麻烦在于内容起草、审核、跨平台发布和报告分散时，要反复传递内容和结果。",
-        "workflow": "用户按品牌组织内容，在 ChatGPT 或 Claude 中起草帖子和图片，发出无需登录的客户审核链接；团队最终确认后排期发布到 10 个平台，再比较账号和热门帖子，导出 CSV 或 PDF 报告。",
-        "ai_value": "按介绍，AI 用于在 ChatGPT 或 Claude 中起草帖子和图片；介绍没有说明具体模型、生成方式或 AI 如何参与审核、排期和分析。",
-        "differentiation": "按功能看，它可能减少在生成工具、审核消息、发布后台和报告工具之间搬运内容的工作。最可能的换用阻力是要连接多个平台账号，而介绍没有说明具体支持哪些平台。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍明确说可在 ChatGPT 和 Claude 中起草文字与图片，发布到 10 个平台，并导出 CSV 或 PDF；未说明具体接口、模型或架构。",
-        "possible_approach": "如果自己做，可以先让 ChatGPT 或 Claude 生成并保存草稿，再做无需登录的审核页和最终确认；随后处理各平台的发布格式与账号授权（允许工具代发内容），记录结果并生成报告。",
-        "tradeoffs": "最容易出错的是多平台发布：如果某个平台的账号授权或格式处理失败，内容可能漏发或发错账号，团队还要手动补发。",
-        "unknowns": "介绍没有说明 10 个平台具体是哪一些，因此无法判断是否覆盖目标账号。"
-      },
-      "transferable_insights": [
-        "为需要客户审稿的内容产品提供无需登录的审核链接，并把最终发布确认留给内部团队。"
-      ],
-      "validation_questions": [
-        "用自己常用的平台发一条带图片的排期内容，检查是否按时发布到正确账号。",
-        "用未登录的客户账号打开审核链接，检查能否反馈，且未获团队最终确认时不会发布。"
+        "导入一个有多件作品的链接，检查生成页是否漏掉指定的主打作品。",
+        "请 Claude 或 ChatGPT 改一张卡片的标题，确认改动能否保存到页面。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "最有用的是把起草、客户审核、团队确认、发布和报告放在一条工作线上；最影响判断的是 10 个平台的具体名单和发布可靠性未说明。"
+      "overall_reason": "我看重它能缩短第一次建页的准备工作，但会先确认生成后还需手工补改多少内容。"
     },
     {
-      "id": "1282318",
-      "name": "SidePulse",
-      "name_zh": "SidePulse",
-      "tagline_zh": "让 AI 代理的状态在 MacBook 的 SD 卡槽里发光",
-      "description_zh": "不用反复查看编码代理是否完成。SidePulse Pro 把 8 个 RGB 状态灯放进 MacBook Pro 的 SD 卡槽，显示 Claude Code、Codex 或 Cursor 正在工作、等待输入或已完成；还支持合盖运行、文本文件自定义灯效，售价 59 美元并包邮。",
-      "intro_zh": "给在 MacBook Pro 上运行编码代理的开发者，用 SD 卡槽里的灯查看任务状态。",
-      "url": "https://www.producthunt.com/products/sidepulse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/IYU3MTOMTL4C2F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/3dc4774a-b9b1-4da2-a64b-a7e044f221f4.png?auto=format",
-      "votes_count": 92,
+      "id": "1337636",
+      "name": "DFIRST",
+      "name_zh": "DFIRST",
+      "tagline_zh": "营销团队共用的 Claude Code AI 助手",
+      "description_zh": "DFIRST 将基于 Claude Code（AI 编程工具）的创意助手 Firsty 放进团队共享的可视化工作区，提供品牌网站和一句话要求，就能生成广告、社交帖子、横幅、落地页和短片。Firsty 会记住品牌信息，在自己的云端电脑上运行，使用 60 多种处理图像、视频、文字和音频的 AI 模型，团队可以在同一块实时看板上共同审阅、编辑并指导工作。",
+      "intro_zh": "给营销团队共用的 AI 助手，根据品牌网站和一句话要求制作素材，供同事在同一看板审改。",
+      "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/42CUSO72INVDAU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7a3d8909-f629-44b6-bff2-18cb82f033a2.jpeg?auto=format",
+      "votes_count": 255,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "使用场景和减少反复查看任务窗口的好处很清楚，但实际便利性尚未验证。"
+          "reason": "共同生成和审改的场景清楚，能省多少沟通仍需确认。"
         },
         "technical_insight": {
-          "score": 4,
-          "reason": "文件控制灯效的方式明确，代理状态如何被准确识别是具体技术难点。"
+          "score": 3,
+          "reason": "品牌记忆如何纠错是具体问题，但介绍没有说明处理办法。"
         },
         "transferability": {
-          "score": 3,
-          "reason": "可以借鉴状态到外部灯光的提示方式，但适用范围和可靠性还要试用确认。"
+          "score": 4,
+          "reason": "把生成作品放到共享看板审改，可借给其他团队创作工具。"
         }
       },
       "product_analysis": {
-        "target_problem": "在 MacBook Pro 上运行 Claude Code、Codex 或 Cursor 时，用户需要反复确认任务是否还在工作、是否等待输入或已经完成。合盖后，屏幕上的状态更难查看。",
-        "workflow": "把 SidePulse Pro 插入 MacBook Pro 的 SD 卡槽，打开应用让灯光显示编码代理状态。需要时开启合盖设置，并向 /Volumes/SidePulse/LEDS.LED 写入动画文本来定制灯效。",
-        "ai_value": "介绍没有说 SidePulse 本身使用 AI。它把编码代理的工作中、等待输入和完成状态转成灯光提示，但没有说明这些状态如何被识别。",
-        "differentiation": "相比手动查看终端或应用窗口，侧边灯让用户不打开窗口也能看到状态。最可能阻碍换用的原因是它要长期占用 SD 卡槽，而且只面向有该插槽的 MacBook Pro。"
+        "target_problem": "营销团队做内容时，既要符合品牌要求，也要让多人参与审改。",
+        "workflow": "提供网站和一句话要求，让 Firsty 生成素材，再由团队在共享看板上审阅、编辑和给出方向。",
+        "ai_value": "AI 生成素材并记住品牌信息，可能减少反复交代品牌要求。",
+        "differentiation": "生成与审改放在一起，可能减少来回传稿；但已有固定审批工具的团队，未必愿意搬过来。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确说它有 8 个 RGB 灯，插入 MacBook Pro 的 SD 卡槽后，通过向 /Volumes/SidePulse/LEDS.LED 写入动画模式控制灯光，并提供合盖运行设置。",
-        "possible_approach": "如果自己做，可以先读取各编码代理能提供的终端输出或本地状态，再把工作中、等待输入、已完成分别转换成灯光动画文本，写入设备文件，最后处理合盖继续运行和完成后休眠。",
-        "tradeoffs": "最容易出错的是状态判断：进程还在运行不等于代理仍在工作，可能其实在等输入或已经卡住；灯光显示错误时，用户会错过回应时机，或误以为任务完成。",
-        "unknowns": "介绍没有说明它如何识别“等待输入”等状态；这决定了灯光能否可靠反映任务，而不是只显示进程是否存在。"
+        "disclosed_facts": "Firsty 基于 Claude Code，在云端电脑上运行，使用 60 多种处理图像、视频、文字和音频的 AI 模型。",
+        "possible_approach": "如果自己做，可以先把网站内容整理成共用品牌资料，再调用生成工具，把作品和反馈放进同一看板。",
+        "tradeoffs": "难在准确提取品牌要求；若把临时活动风格记成固定规则，后续素材可能持续跑偏。",
+        "unknowns": "团队能否查看并纠正 Firsty 记住的品牌信息？"
       },
       "transferable_insights": [
-        "做下载、渲染或数据处理工具时，可以借用把后台任务状态转成机身外部灯光的做法，让用户少盯着窗口。",
-        "做带硬件配件的桌面工具时，可以用文本文件保存灯效配置，方便脚本调用和高级用户修改。"
+        "做团队创作工具时，可把生成结果直接放入共享看板，让审改围绕同一份作品进行。"
       ],
       "validation_questions": [
-        "分别在 Claude Code、Codex 和 Cursor 中运行任务，检查工作中、等待输入、完成三种状态是否都能及时且准确显示。",
-        "把设备插入目标 MacBook Pro 的 SD 卡槽后合盖运行任务，检查灯光是否持续更新，以及任务完成后是否真的进入睡眠。"
+        "告知它新的品牌主色，再生成一份素材，检查是否采用新色。",
+        "一人编辑稿件，另一人留在同一看板，检查修改是否同步出现。"
       ],
-      "category": "硬件设备",
+      "category": "AI工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "它能把长时间运行的编码任务变成侧边可见的提示；最影响判断的是它是否能准确识别等待输入状态。"
+      "overall_reason": "品牌记忆可能减少重复交代；但能否纠正误记，会影响团队是否敢继续用它出稿。"
     },
     {
-      "id": "1343842",
-      "name": "Wenya",
-      "name_zh": "Wenya",
-      "tagline_zh": "直接在聊天中找到所有人都合适的时间。",
-      "description_zh": "Wenya 会跨日历和时区寻找大家都合适的时间，同时不让他人看到你的日程。你可以在聊天里发送时间、分享预约链接，或询问 AI 助手 Wendy；对方无需安装应用也能接受。",
-      "intro_zh": "适合经常约多人会议的人：在聊天、预约链接或向 Wendy 提问时寻找共同空档，让对方不用安装应用也能接受。",
-      "url": "https://www.producthunt.com/products/wenya?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/M5SFVNFLVSR5E2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/07019885-ea34-4e09-a0d4-c09e25f2e46c.jpeg?auto=format",
-      "votes_count": 91,
+      "id": "1353210",
+      "name": "Monid: Free Social API",
+      "name_zh": "Monid: Free Social API",
+      "tagline_zh": "免费抓取 TikTok、YouTube 和 Reddit 的内容。",
+      "description_zh": "Monid 让 AI 智能体（能按任务调用工具的程序）接入 4,000 多个 API（让软件互相传数据的接口），无需订阅、费用不加价，并能在执行任务时发现、调用和支付工具费用。新推出的 Free Social API 支持搜索和读取 Reddit、TikTok、YouTube 的帖子、评论、创作者资料、频道视频和文字稿，介绍称每次调用为 0 美元，只需一把 Monid 密钥，无需各平台密钥；配置方式是告诉智能体“set up https://monid.ai/SKILL.md”。",
+      "intro_zh": "给开发社媒调研工具的人用，让智能体从一个入口搜索三家平台，再读取帖子、评论和视频文字稿。",
+      "url": "https://www.producthunt.com/products/monid?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/FSZICKWVRPDJJJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/fa15bd0e-f38a-40ef-a3ff-55e00d4fdafd.jpeg?auto=format",
+      "votes_count": 221,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "解决多人跨日历、跨时区约时间的问题，但具体支持范围和确认方式未说明。"
+          "reason": "用户和接入收益清楚，但免费调用的限制还不明。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "日历隐私与空档判断有明确技术难点，介绍没有说明具体实现。"
+          "reason": "跨平台取数有具体难点，但介绍没说明失败时如何处理。"
         },
         "transferability": {
           "score": 4,
-          "reason": "聊天、预约链接和免安装接受这几种入口做法清楚，适用于多人预约产品。"
+          "reason": "用一把密钥接入多个来源，是可以借用的具体做法。"
         }
       },
       "product_analysis": {
-        "target_problem": "需要约多人会议的人，尤其是跨时区或各自使用不同日历时，可能需要反复协调空档，也不一定愿意公开完整日程。",
-        "workflow": "介绍列出三种使用入口：在聊天里发送时间、分享预约链接，或询问 Wendy。Wenya 会跨日历和时区找合适时间；对方无需安装应用即可接受。具体如何连接日历、如何确认时段没有说明。",
-        "ai_value": "产品提到可以询问 AI 助手 Wendy，但没说明它如何理解请求、会执行哪些操作。",
-        "differentiation": "它把找时间放进聊天和预约链接里，并声称不会让他人看到你的日程。最可能的顾虑是授权日历后，实际共享哪些信息还不清楚。"
+        "target_problem": "智能体做话题调研时，需要跨平台找帖子、评论和视频文字稿，开发者得处理多个数据来源。",
+        "workflow": "告诉智能体“set up https://monid.ai/SKILL.md”，再让它搜索并读取所需内容。",
+        "ai_value": "它给智能体提供查资料的工具；介绍没说 Monid 自己会总结或判断内容。",
+        "differentiation": "若原来分别接入各平台，现在可以统一用 Monid 密钥；已有取数代码可能需要修改。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确提到跨日历和时区寻找共同时间、保护日程隐私，并提供 AI 助手 Wendy。",
-        "possible_approach": "如果自己做，可以先把日历内容转成每个人的空闲时段，再按时区换算并找重叠时间，最后把候选时间放到聊天或链接里供对方接受。",
-        "tradeoffs": "最难的是只透露可用时段、不暴露日程内容，同时保持空档判断准确；判断出错时，用户仍要重新协调时间。",
-        "unknowns": "它具体支持哪些日历？"
+        "disclosed_facts": "三家平台共用一把 Monid 密钥，无需各平台密钥。",
+        "possible_approach": "如果自己做，可以先给三家内容设计共同字段，再把各家的搜索、读取接到同一个入口，供智能体调用。",
+        "tradeoffs": "难在识别取数失败。若平台拦截被当成“没有内容”，智能体可能据此漏掉重要信息。",
+        "unknowns": "免费调用是否有额度限制，介绍没有说明。"
       },
       "transferable_insights": [
-        "做多人预约产品时，可以把候选时间直接放进用户正在使用的聊天场景，减少来回切换。",
-        "如果预约发起者和参与者的使用需求不同，可以让参与者不安装应用也能接受时段。"
+        "做多来源数据工具时，可以让用户只配置一把密钥，再由工具分别处理各来源的接入。"
       ],
       "validation_questions": [
-        "连接日历后，检查收件人是否只能看到候选时间，而看不到日程名称和详情。",
-        "让一个没安装应用的收件人接受时段，检查能否完成确认。"
+        "让智能体读取一个已删除的帖子，检查是否明确返回不可用，而非空内容。",
+        "核对免费调用是否有每日额度上限。"
       ],
-      "category": "效率工具",
+      "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "把找共同空档放进聊天，并允许对方免安装接受，能减少协调步骤；但支持哪些日历及授权后如何保护日程细节仍不清楚。"
+      "overall_reason": "省下的主要是接入工作，不能据此认定取数更全；免费额度能否支持持续使用，仍影响判断。"
     },
     {
-      "id": "1355076",
-      "name": "Weaver",
-      "name_zh": "Weaver",
-      "tagline_zh": "帮你主动处理邮件和消息的 AI 代理",
-      "description_zh": "Weaver 是一款把邮件和消息转成行动的 AI 代理，试图从杂乱收件箱和交织对话中找出关联。它会学习你的工作方式，判断何时自行处理、何时先询问你，让你把注意力放在重要事情上。",
-      "intro_zh": "面向邮件和消息繁多的人，串联不同对话里的线索，并把内容转成行动。",
-      "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/5BC4D4HWG2S6MS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/e6387a24-0d18-4e85-a3af-03d5677df330.png?auto=format",
-      "votes_count": 307,
+      "id": "1341573",
+      "name": "Jason AI 2.0",
+      "name_zh": "Jason AI 2.0",
+      "tagline_zh": "让你的 AI 助手拥有一支由九个专职角色组成的市场拓展团队",
+      "description_zh": "Jason Harness 把现有的 Claude Code、Codex 等 AI 助手变成市场拓展团队，九个角色按日常语言指令找客户、查公司，并为每位联系人制定邮件和 LinkedIn 联系计划。消息须经你批准，再通过 Reply 发送；销售活动记忆留在本机，可通过扩展功能连接客户管理系统等工具，产品免费且公开源代码。",
+      "intro_zh": "给销售拓展人员用，让已有的 AI 助手找潜在客户、查公司资料，再拟联系计划。",
+      "url": "https://www.producthunt.com/products/reply-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/6YJ3VKB45BHASB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/35271505-427d-41f9-8844-729c1075cb80.jpeg?auto=format",
+      "votes_count": 216,
       "scores": {
         "product_value": {
-          "score": 3,
-          "reason": "场景和目标清楚，但具体能执行哪些行动、能省多少事还不明确。"
+          "score": 4,
+          "reason": "目标用户和省事方式明确，接入 Reply 的代价待确认。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "自行处理还是先询问是关键难点，介绍没有说明如何判断。"
+          "score": 4,
+          "reason": "人工批准与自动发送之间，有具体的消息版本核对问题。"
         },
         "transferability": {
-          "score": 3,
-          "reason": "“串联对话再推动下一步”的做法可借鉴，但适用边界尚不清楚。"
+          "score": 4,
+          "reason": "把起草与发送拆开，可借给其他对外沟通产品。"
         }
       },
       "product_analysis": {
-        "target_problem": "邮件和消息很多、线索分散时，用户需要判断哪些对话相关、下一步是什么。简介没有说用户原先具体怎样处理。",
-        "workflow": "它处理邮件和消息，串联不同对话中的线索，再把内容转成行动；需要用户把关时会询问。简介没说明具体入口和行动种类。",
-        "ai_value": "AI 负责串联对话信息、推动行动，并学习用户的工作方式来判断何时自行处理、何时询问。具体怎样学习没有说明。",
-        "differentiation": "它想代替用户从多段对话中找关联、判断下一步。最可能让人犹豫的是：它会不会在该确认时擅自行动。"
+        "target_problem": "销售拓展人员要逐个了解客户，再决定怎么联系；客户多时，准备工作可能拖慢进度。",
+        "workflow": "用日常语言交代任务，让它找客户、查公司、拟计划；批准消息后，由 Reply 发邮件或 LinkedIn 消息。",
+        "ai_value": "AI 按不同联系人准备沟通方案；九个角色的数量本身不能证明方案质量。",
+        "differentiation": "可以沿用现有 AI 助手；但已有发送工具的团队，可能不愿为了它接入 Reply。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称它是处理邮件和消息的 AI 代理，会学习用户的工作方式并判断何时行动或询问；未说明具体技术。",
-        "possible_approach": "如果自己做，可以先按对话整理邮件和消息，再提取关联事项与可能的下一步，最后设定哪些情况可自动处理、哪些必须先确认。",
-        "tradeoffs": "最容易出错的是判断错行动边界；如果把需要确认的事项当成可自动处理，用户可能得撤回或补充解释。",
-        "unknowns": "它具体能执行哪些行动？这决定用户需要给它多大权限。"
+        "disclosed_facts": "源代码公开，销售活动记忆保存在本机，可扩展连接客户管理系统。",
+        "possible_approach": "如果自己做，可以先把找客户、查资料、拟稿拆成任务，再记录每版消息的批准状态，只允许已批准版本发送。",
+        "tradeoffs": "最易出错的是改稿后沿用旧的批准状态，导致未经确认的内容发给客户。",
+        "unknowns": "除本机保存的记忆外，客户资料还会传给哪些服务？"
       },
       "transferable_insights": [
-        "做需要处理大量沟通内容的产品时，可以先串联不同对话中的相关信息，再给出下一步；对可能影响他人的操作，先让用户确认。"
+        "做 AI 客服或外发通知时，可借用逐条批准的做法，把起草与发送拆开。"
       ],
       "validation_questions": [
-        "给它一组包含多条关联消息的样例，看能否正确串起事项并指出下一步。",
-        "检查它遇到可能影响他人的行动时，是否会先征求确认。"
+        "批准后修改一条消息，检查发送前是否必须重新审核。",
+        "运行一次客户研究任务，检查客户资料会被传到哪些外部服务。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最有用的是保留发送前的人工决定权；本机记忆之外的数据去向仍不清楚。"
+    },
+    {
+      "id": "1357802",
+      "name": "Filament",
+      "name_zh": "Filament",
+      "tagline_zh": "朋友与各自 AI 助手的免费群聊工具",
+      "description_zh": "Filament 把朋友和各自的 AI 助手（如 Claude、Grok Bot 和 Muse）放进同一群聊，方便交流、分享技能和协作，减少在助手之间复制粘贴内容。介绍称它提供安全、快速的聊天体验，并可在 iPhone、Android、Mac、Windows 和网页上免费使用。",
+      "intro_zh": "以前要在 AI 助手间复制内容的朋友，现在可以把人和助手放进同一群聊里交流、协作。",
+      "url": "https://www.producthunt.com/products/filament-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VZOHO573BUU6HI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/613c8cfb-cf6c-4fda-bb7a-a940ab728c97/c4576154ce968ff70224d0fac2666bd5cc93768f2bc1e2b4ff842d3a6df50b04.png?auto=format",
+      "votes_count": 151,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "减少手动转发的用途清楚，助手接入条件仍不明确。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "消息可见范围是具体难题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "让助手直接参与共同讨论的做法，可借用于多人协作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "朋友各用不同 AI 助手讨论同一件事时，在多个对话间来回复制回答，会增加沟通步骤。",
+        "workflow": "在手机、电脑或网页中进入群聊，让朋友和各自的助手一起讨论。介绍没有展开添加助手的操作。",
+        "ai_value": "AI 助手作为群聊参与者加入交流；介绍没说它们能在群里完成哪些具体任务。",
+        "differentiation": "省掉在助手之间手动转发内容。若常用助手接不进来，用户可能仍得切回原来的工具。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先建一个人和助手共用的群聊，再把获准共享的消息发给指定助手，将回复显示在群里。",
+        "tradeoffs": "难点是控制每个助手能读哪些消息。范围设错，私密内容可能被发给不该收到的助手。",
+        "unknowns": "新加入的助手默认能看到多少历史消息？"
+      },
+      "transferable_insights": [
+        "做多人协作工具时，可以让助手直接加入讨论，减少用户把私聊里的助手回答转贴到群里的步骤。"
+      ],
+      "validation_questions": [
+        "自己的常用助手能否接入群聊并正常回复？",
+        "新加一个助手，检查它能否看到加入前的测试消息。"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重少一次人工转贴，让大家围绕同一段内容讨论；但介绍所说的“安全”，是否包含清楚的消息可见范围控制，还不明确。"
+    },
+    {
+      "id": "1350376",
+      "name": "CodeRabbit v2 Review Harness",
+      "name_zh": "CodeRabbit v2 Review Harness",
+      "tagline_zh": "按次付费的 AI 代码检查，更深入地追踪代码库",
+      "description_zh": "CodeRabbit v2 加入了更深入的审查框架，会在审查中补查缺失信息，并结合整个 PR（待合并的一组代码改动）判断问题；厂商称，跨文件缺陷检出量增加 70%，重大问题召回率（实际问题中被检出的比例）相对提高 16%。审查、Secure Deep Scans（安全深度扫描）、Verify 测试和 Agent（执行任务的软件助手）任务，在 PR、命令行（通过文字命令操作软件）和开发环境（编写、调试代码的软件）中共用 Carrot 余额（1 Carrot = 1 美元）；Essentials 审查每次 1 美元起，Advanced 每次 3 美元起，试用期 Verify 免费。",
+      "intro_zh": "给审查代码的开发者和团队用，检查待合并的一组改动，寻找涉及多个文件的缺陷。",
+      "url": "https://www.producthunt.com/products/coderabbit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/2WRT7KPKRBRVZ6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/55030721-6d04-4b82-9b61-84ec51cfee78.png?auto=format",
+      "votes_count": 126,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "跨文件排查的需求清楚，但实际检出效果和总花费待确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "补查时能否找到关键依赖，直接影响跨文件缺陷的判断。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "遇到信息不足再查证的做法，可以借给其他审查工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发团队审查多文件改动时，需要判断这些改动放在一起是否会出错，人工追查相关代码可能很费时。",
+        "workflow": "在 PR、命令行或开发环境中使用审查，查看发现的问题；不同入口共用 Carrot 余额。",
+        "ai_value": "AI 用来检查代码缺陷，重点包括需要结合多个文件才能判断的问题。",
+        "differentiation": "这可能减少人工追查相关代码的工作；频繁审查时，按次计费可能让团队担心总开销。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到，审查中会补查信息缺口，并综合整个 PR 的发现作判断。",
+        "possible_approach": "如果自己做，可以先检查整组改动，列出缺少的代码信息，再查相关文件，让 AI 根据补齐的内容重新判断。",
+        "tradeoffs": "最难的是找到真正相关的文件；漏掉关键依赖，就可能把有缺陷的改动判断为没问题。",
+        "unknowns": "两项检出提升是与哪种审查方式比较得出的？"
+      },
+      "transferable_insights": [
+        "做文档审查工具时，可以在缺少依据时查找相关章节，再重新判断，避免只凭当前段落下结论。"
+      ],
+      "validation_questions": [
+        "用一个包含已知跨文件缺陷的测试项目，检查它能否找出该缺陷。",
+        "对固定一批改动反复审查，核对实际扣除多少 Carrot。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重的是遇到信息缺口后继续查证；但提升比例缺少对照基线，还不能据此估计实际能少漏多少问题。"
+    },
+    {
+      "id": "1350818",
+      "name": "Arcjet",
+      "name_zh": "Arcjet",
+      "tagline_zh": "用一套规则管理公司运行的所有 AI 代理",
+      "description_zh": "公司既有员工在电脑上使用的 AI 代理（能代人执行任务的软件），也有嵌入产品的代理，Arcjet 用同一套管理规则和活动记录来发现、管理并保护它们。此次新增未纳管 AI 的发现与管理、代理身份核验、内容审核、指令及工具调用（AI 请求外部工具执行操作）中的机密与受保护健康信息检测，以及编程代理调用的 MCP 服务器清单（MCP 是让 AI 连接外部工具的通信约定）。",
+      "intro_zh": "给企业安全团队用，找出员工和产品里的 AI 代理，用同一套规则管理并记录活动。",
+      "url": "https://www.producthunt.com/products/arcjet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/L5LP6B7MWBIHPX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/b5041851-080b-4ffb-be41-a6b827e8c159.jpeg?auto=format",
+      "votes_count": 122,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "管理对象与省事方向清楚，但实际覆盖范围尚不明。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "两类 AI 的调用如何收齐，是具体且影响检查结果的技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把实际调用的服务列成清单，可借用于带外部工具的 AI 产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "安全团队要管员工电脑上的 AI 助手，也要管产品内的代理，防止敏感信息被不当使用。",
+        "workflow": "发现两类 AI 的使用，按同一套规则管理，并查看活动记录和编程代理调用的 MCP 服务清单。",
+        "ai_value": "AI 是被管理的对象；检测本身是否用了 AI，介绍没说。",
+        "differentiation": "可减少分开维护规则的需要；若原有规则无法沿用，迁移会添工作。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "检查范围包括给 AI 的指令和工具调用，可检测机密信息与受保护健康信息。",
+        "possible_approach": "如果自己做，可以先收集两类 AI 的调用，整理成相同格式，再按规则检查并记录结果。",
+        "tradeoffs": "最要防的是漏收调用：某个工具没被覆盖，敏感内容就可能绕过检查，活动记录也会缺一块。",
+        "unknowns": "未说明能发现哪些尚未纳管的 AI 工具。"
+      },
+      "transferable_insights": [
+        "做带外部工具的 AI 产品时，可把调用过的服务列成清单，方便管理员核对。"
+      ],
+      "validation_questions": [
+        "使用一个未登记的 AI 工具，检查能否被发现。",
+        "在测试指令中放入虚构患者信息，检查能否检出。"
+      ],
+      "category": "安全隐私",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重把两类 AI 的活动放在一处追查；但发现范围不明，记录仍可能漏掉关键活动。"
+    },
+    {
+      "id": "1356085",
+      "name": "Instinct app",
+      "name_zh": "Instinct app",
+      "tagline_zh": "以消息交互为主的个人 AI 助手，现推出独立应用",
+      "description_zh": "给 Instinct 发消息，可让它预订旅行、订购食品杂货、管理日历或处理日常事务。现在已有独立手机应用，记忆、已连接的账号和进行中的任务可跨消息平台延续。",
+      "intro_zh": "给想用聊天安排生活的人。发消息交代需求，让助手帮忙预订旅行、购物和管理日程。",
+      "url": "https://www.producthunt.com/products/instinct-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/HRYOOOBTCGYENG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/43ba3e5f-ac69-4626-9c0c-3418ed5159d6.png?auto=format",
+      "votes_count": 118,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "发消息代办事务的用途清楚，实际能办到哪一步待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "跨入口接续任务有具体问题可讨论，但没有实现细节。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "新增应用时沿用旧任务，适合已有聊天入口的产品借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同一件事在多个消息入口推进时，用户需要保留之前的安排，避免换个入口就得重讲。",
+        "workflow": "向 Instinct 发消息说明要办的事，也可使用独立手机应用，沿用已有记忆、账号连接和进行中的任务。",
+        "ai_value": "AI 负责根据消息处理事务。介绍未说明它能自主完成哪些步骤。",
+        "differentiation": "沿用记忆和任务可少做重复交代。若原来的消息入口已够用，多装一个应用可能没有吸引力。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术，只说明记忆、账号连接和任务可跨消息平台延续。",
+        "possible_approach": "如果自己做，可以先让 AI 把消息整理成任务，再连接相应服务执行，并让各入口共用任务进度。",
+        "tradeoffs": "最难的是让各入口认准同一任务的进度。若一边已办完、另一边仍当作待办，就可能重复预订。",
+        "unknowns": "实际能连接哪些外部服务，介绍没有列明。"
+      },
+      "transferable_insights": [
+        "给已有聊天助手增加应用时，可先展示未完成任务，让用户直接接着办。"
+      ],
+      "validation_questions": [
+        "同一任务从消息平台切到应用后，是否保留最新进度？",
+        "发起一次日程修改，能否正确写入已连接的日历？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重换入口后还能接着办事；最影响判断的是有多少步骤仍需用户亲自完成。"
+    },
+    {
+      "id": "1359227",
+      "name": "PixVerse V7",
+      "name_zh": "PixVerse V7",
+      "tagline_zh": "面向快速、精准制作的旗舰 AI 视频模型",
+      "description_zh": "PixVerse V7 是一款旗舰 AI 视频模型，用电影感画面、原生音频和精细创作控制来呈现想法。产品方称，它能让高质量视频制作更快、费用更低。",
+      "intro_zh": "给需要制作视频的创作者用，把想法生成带声音的视频，并提供创作控制。",
+      "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/PIYGXUFUUS6X2U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/2174d2f9-f185-4fca-8396-df2db4390c0d.jpeg?auto=format",
+      "votes_count": 326,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "创作者和音画生成用途清楚，但节省多少时间与费用尚无依据。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "如何让生成结果符合控制要求是具体问题，但控制方式未披露。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "让用户控制生成结果的方向可借鉴，具体交互仍不清楚。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "有明确画面要求的视频创作者，可能需要反复修改生成结果，才能贴近原先的想法。",
+        "workflow": "用它生成带音频的视频；如何提交想法、调整画面，介绍没有展开。",
+        "ai_value": "AI 负责生成视频。原生音频指生成的视频自带声音，具体声音类型未说明。",
+        "differentiation": "画面和声音一起提供，可能减少另配声音的工作；用户可能顾虑生成结果不便继续剪辑。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是 AI 视频模型，介绍明确提到原生音频和创作控制。",
+        "possible_approach": "如果自己做，可以先把创作要求拆成可调项，再让 AI 按设置生成画面和声音，并保留设置供用户重试。",
+        "tradeoffs": "难点是让控制要求稳定生效。若关键要求反复被忽略，用户就得不断重新生成。",
+        "unknowns": "“精细创作控制”具体能调哪些内容？"
+      },
+      "transferable_insights": [
+        "做图片或视频生成工具时，可以把常改的要求做成可调项，减少用户反复重写描述。"
+      ],
+      "validation_questions": [
+        "只改一个实际提供的控制项，检查结果是否按要求变化。",
+        "做出一条可用视频，核算包含失败重试在内的总费用。"
       ],
       "category": "AI工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "把分散对话整理成行动，能对准信息过载场景；但它能执行哪些事、何时会先征求确认，仍是判断能否放心使用的关键。"
+      "overall_reason": "我看重同时提供画面和声音的便利；但缺少控制实例，不能据此认定它已经能让制作更快、更便宜。"
     },
     {
-      "id": "1356662",
-      "name": "GPT-6.3 Astra",
-      "name_zh": "GPT-6.3 Astra",
-      "tagline_zh": "OpenAI 的新旗舰模型，可处理视听内容并长时间执行任务",
-      "description_zh": "GPT-6.3 Astra 是 OpenAI 面向编程、视觉设计和专业工作的旗舰模型，产品称它能直接感知动态与声音，理解视频和音频，而不只处理转写文字和静态画面。它支持对单个请求持续工作数小时甚至一天以上；API 名为 gpt-6.3-astra，厂商称其速度为当前最快前沿模型、价格与 GPT-6.2 Astra 相同，并正向付费版 ChatGPT 和 Codex 用户逐步开放。",
-      "intro_zh": "给用 ChatGPT、Codex 或 API 做编程、视觉设计和专业工作的用户；可处理音视频任务，也可持续执行较长请求。",
-      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/MLOBW7SNBOL6PX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/48f0e432-c1ce-4b21-aaa1-f1036b54ac57/270aa60761f2d04ed64d19bfa798b58140473daf4b9ecf51eb337d48829db014.jpeg?auto=format",
-      "votes_count": 272,
+      "id": "1355061",
+      "name": "Lumier",
+      "name_zh": "Lumier",
+      "tagline_zh": "可规划、生成并剪辑工作室级视频的智能视频工作室",
+      "description_zh": "Lumier 是一款自主代理式视频工作室：用户描述想法后，它会规划视频，生成镜头、音乐、旁白和特效，并把素材剪辑在一起。用户可用文字或语音提出修改；产品称面向创作者、品牌和代理机构，制作工作室级视频。",
+      "intro_zh": "面向创作者、品牌和代理机构，把视频想法变成包含镜头、配乐、旁白和特效的剪辑成片。",
+      "url": "https://www.producthunt.com/products/lumier?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/DUOYG4Q4RYGHXA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/cfbceece-a021-4adf-b843-d16d0179a4d7/dc32332da28fcf08427a86e1467c93df02f2852ec59838feb154dd795d623d1b.jpeg?auto=format",
+      "votes_count": 118,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "目标用户和主要能力清楚，但实际效果与适用条件还待验证。"
+          "reason": "目标用户和从想法到剪辑的流程清楚，但效果与控制程度尚未验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "直接理解动态视听和持续处理长任务值得关注，具体实现没有说明。"
+          "reason": "多类素材如何配合、修改后如何保持成片一致，是具体难点；实现细节未披露。"
         },
         "transferability": {
           "score": 3,
-          "reason": "视听内容按时间结合的做法可借鉴，但产品没有提供实现细节。"
+          "reason": "先生成初稿、再用文字或语音修改的做法具体，但适用边界不明。"
         }
       },
       "product_analysis": {
-        "target_problem": "编程、视觉设计和专业工作用户可能需要模型分析视频或录音。若工具只能处理转写稿或静帧，就难结合声音和画面变化理解内容。",
-        "workflow": "在付费版 ChatGPT 或 Codex 中使用，或通过 API 调用 gpt-6.3-astra；交给它编程、设计或专业任务，也可让它处理音视频内容和较长请求。",
-        "ai_value": "AI 模型据称能直接理解视频中的动态和音频，不只分析静帧或转写文字；还可持续处理单个请求数小时甚至一天以上。",
-        "differentiation": "它可把声音和动态画面一起交给模型处理。最可能的顾虑是长任务结果是否可靠，简介没有提供验证数据。"
+        "target_problem": "创作者、品牌和代理机构要把想法做成视频时可用；介绍未说明他们原先怎么制作。",
+        "workflow": "描述想法后，它规划视频、生成镜头及配套音频特效并剪辑；用户再用文字或语音要求修改。",
+        "ai_value": "AI承担规划、素材生成和剪辑；介绍未说修改指令如何落实到具体片段。",
+        "differentiation": "它把规划、素材生成和剪辑放在一处。最大疑问是能否精确修改单个镜头而不影响其余内容。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍称模型可直接感知动态与声音、持续处理单个请求数小时以上；API 名为 gpt-6.3-astra。",
-        "possible_approach": "如果自己做，可以先把视频画面和声音按时间对应，再交给模型一起分析；长任务则保存当前进度，方便中断后继续。",
-        "tradeoffs": "最容易出错的是长任务的进度保存与恢复；状态不全时，模型可能漏掉前面的要求或重复工作，用户得重新说明。",
-        "unknowns": "介绍没有说明长任务中断后如何恢复，以及用户能否检查中间结果。"
+        "disclosed_facts": "介绍称它会规划、生成镜头及配套音视频素材并剪辑，也支持文字或语音修改；未说明具体技术。",
+        "possible_approach": "如果自己做，可以先把想法拆成镜头清单，再生成画面和音频，最后按顺序剪辑。要让修改只影响相关片段，避免整支视频前后不一致。",
+        "tradeoffs": "容易出错的是生成素材与剪辑意图不符，镜头、旁白或音乐对不上，用户就得返工。",
+        "unknowns": "能否单独重做一个镜头并保留其他内容，介绍没说。"
       },
       "transferable_insights": [
-        "做客服质检产品时，可把通话录音与屏幕录像按时间对应，让模型结合两者回答某句话发生时页面在做什么；适合需要对齐视听证据的复盘。"
+        "做需要反复修改的创作工具时，可先交付一份完整初稿，再让用户用文字或语音提出修改；适合视频、演示稿等创作场景。"
       ],
       "validation_questions": [
-        "用一段同时包含说话和画面变化的视频，检查模型能否准确对应声音与事件。",
-        "让模型执行较长任务后中断，再检查恢复时是否保留进度且没有重复工作。"
+        "用一个具体想法生成视频，镜头和旁白是否都贴合要求？",
+        "要求修改一个镜头时，其他片段是否保持不变？"
       ],
       "category": "AI工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "同时理解声音与动态画面，可能省去把素材拆成转写稿和静帧的准备；但长时间任务能否稳定完成，现有材料无法判断。"
-    },
-    {
-      "id": "1340651",
-      "name": "Amazon Trainium3SR",
-      "name_zh": "Amazon Trainium3SR",
-      "tagline_zh": "用于加快文本输出的 AWS 双芯片推理系统",
-      "description_zh": "Trainium3SR 用 Amazon Trainium3 芯片处理输入，并配备一款负责逐个生成 token（文本片段）的新 SRAM 芯片。两者通过共享网络和 SDK 作为一套系统运行；Amazon 称其 Ergo coding model 最高每秒输出 2,200 个 token，接近标准速度的 5 倍，目前处于有限预览阶段，计划未来几个月增加容量，暂未列出价格。",
-      "intro_zh": "面向运行生成式模型的团队，把输入处理和逐 token 生成分给两类芯片，以缩短等待输出的时间。",
-      "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/WTD2G7EET6UUHM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/ca3d9188-638c-4f31-b203-cd5ad7bfbaf4.jpeg?auto=format",
-      "votes_count": 129,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "目标是加快模型输出，但速度数据来自厂商，实际收益和价格仍待确认。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "明确拆分输入处理与逐 token 生成，值得关注两阶段交接是否抵消提速。"
-        },
-        "transferability": {
-          "score": 3,
-          "reason": "按阶段分配硬件的思路可借鉴，但资料没有证明它适用于其他负载。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "面向运行生成式模型的团队。逐 token 输出慢时，用户会等更久；资料没有说明团队现有的处理方式。",
-        "workflow": "Trainium3 处理输入，SRAM 芯片负责逐个生成 token；两者通过共享网络和 SDK 作为一套系统运行。具体接入步骤没有说明。",
-        "ai_value": "它用于运行模型推理，介绍没有说它提供新的 AI 功能。Amazon 称 Ergo coding model 最高每秒输出 2,200 个 token，接近标准速度的 5 倍；资料没有给出测速条件。",
-        "differentiation": "它把输入处理和逐 token 生成交给不同芯片，目标是加快输出。最现实的换用障碍是目前仅限预览且没有价格，团队难判断能否申请到容量、成本是否合算。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "Trainium3 负责 prefill（处理输入），新 SRAM 芯片负责 decode（逐个生成 token）；两者共享网络和 SDK。",
-        "possible_approach": "如果自己做，可以先分别测输入处理和逐 token 生成的耗时，再让不同芯片负责两段，并通过网络传递中间结果。关键是确认分工后总耗时确实下降。",
-        "tradeoffs": "最容易出错的是两颗芯片间的交接：传递或同步一慢，输出仍会卡顿，单看芯片峰值速度可能高估实际体验。",
-        "unknowns": "没有说明 2,200 tokens/s 的测速条件，难判断结果能否复现。"
-      },
-      "transferable_insights": [
-        "做生成式 AI 服务时，可以先分开测输入处理和逐步生成的耗时，再判断是否该为不同阶段配置不同硬件；适合输出速度确实是瓶颈的场景。"
-      ],
-      "validation_questions": [
-        "在相同模型、输入和并发下，持续输出速度能否接近标称值？",
-        "实际价格如何计算？"
-      ],
-      "category": "硬件设备",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "按阶段分配芯片直接针对输出速度；但测速条件和价格未公开，难判断实际负载下是否划算。"
-    },
-    {
-      "id": "1331860",
-      "name": "Sonura 1.0",
-      "name_zh": "Sonura 1.0",
-      "tagline_zh": "带浏览器版数字音频工作站的音频与视觉创作工作室",
-      "description_zh": "在一个地方创作音乐和视觉作品。你可以在浏览器版工作室里构思并制作完整曲目，再用图像和视频工具制作视觉内容。",
-      "intro_zh": "给同时制作音乐和视觉内容的创作者，在浏览器里编曲，并用图像和视频工具制作配套视觉作品。",
-      "url": "https://www.producthunt.com/products/sonura?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/NLXAZ47UYST2V5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/bfb3513c-170a-45ad-9d06-98a04bb4a624.jpeg?auto=format",
-      "votes_count": 99,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "音乐与视觉创作放在一处，可能减少切换工具的麻烦，但实际衔接方式不明。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "浏览器音频编辑的播放响应值得检查，资料没有说明具体实现。"
-        },
-        "transferability": {
-          "score": 3,
-          "reason": "把配套视觉制作放进音乐创作流程是具体做法，适用效果仍需验证。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "同时制作音乐和视觉内容的人，可能需要在不同工具间切换。资料没有说明他们原先具体怎么制作。",
-        "workflow": "先在浏览器版 Studio 里构思并制作曲目，再用图像和视频制作工具做视觉内容。",
-        "ai_value": "介绍没提 AI，主要靠浏览器版数字音频工作站（编曲和制作音乐的软件）与图像、视频工具，把两类创作放在同一产品中。",
-        "differentiation": "它把音乐和视觉创作放在一处。最可能的顾虑是用户已有习惯的音频或视觉工具，是否愿意换用还要看实际编辑体验。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍明确说 Studio 是浏览器版数字音频工作站，并提供图像和视频制作工具；没有说明具体技术。",
-        "possible_approach": "如果自己做，可以先让用户在浏览器里构思和编排曲目，再把图像、视频制作放进同一工作区；先确认音频编辑和播放是否跟手。",
-        "tradeoffs": "最容易出问题的是浏览器里的音频播放；如果卡顿或有延迟，用户会难以准确试听和编排。",
-        "unknowns": "图像和视频工具能否使用创作好的曲目，或让画面与音乐同步？"
-      },
-      "transferable_insights": [
-        "做面向音乐创作者的产品时，可以把封面或视频制作放进同一工作区；适合也要为作品制作视觉内容的人，前提是两类工具衔接顺畅。"
-      ],
-      "validation_questions": [
-        "在浏览器里制作一段曲目，检查编辑时播放是否流畅、响应及时。",
-        "制作视觉内容时，检查能否使用刚做好的曲目或让画面与音乐同步。"
-      ],
-      "category": "设计创意",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "把曲目和视觉创作放进同一产品，可能少一次工具切换；但视觉工具能否围绕同一首曲目工作，资料没有交代。"
-    },
-    {
-      "id": "1345447",
-      "name": "horin",
-      "name_zh": "horin",
-      "tagline_zh": "一款极简、快速、原生的 macOS 日历",
-      "description_zh": "Horin 是一款面向 macOS 的极简日历，主打快速和原生体验。它使用 Rust 和 Tauri 构建。",
-      "intro_zh": "面向想在 macOS 上使用简洁日历的人，Horin 提供一个桌面日历应用。",
-      "url": "https://www.producthunt.com/products/horin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/MVW37WOUEUEA4K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/34ec82ef-371d-4c39-97ab-0bd02b831855.jpeg?auto=format",
-      "votes_count": 135,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "用户和产品定位清楚，但没说明具体功能或相对现有日历省了什么。"
-        },
-        "technical_insight": {
-          "score": null,
-          "reason": "只提到 Rust 和 Tauri，缺少实现细节，无法判断技术难点如何解决。"
-        },
-        "transferability": {
-          "score": null,
-          "reason": "没有说明选用这套技术的原因或可复用的具体做法。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "适合想在 Mac 上使用简洁日历的人。资料没有描述他们原来遇到的具体麻烦。",
-        "workflow": "资料只说明它是 macOS 日历，没有介绍如何查看、编辑或同步日程，无法判断完整使用流程。",
-        "ai_value": "介绍没提 AI；它主打简洁、快速和 macOS 原生体验，但没说明具体靠什么交互或功能实现。",
-        "differentiation": "产品强调简洁、快速和 macOS 原生体验，但资料不足以判断比用户现有日历省了什么。最关键的疑问是能否接入并同步已有日程。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍称它用 Rust（编程语言）和 Tauri（桌面应用开发框架）构建。",
-        "possible_approach": "如果自己做，可以先确认日程来自哪里、用户需要查看还是编辑，再确定数据接入和同步方式，最后用桌面应用框架呈现 macOS 界面。简介没有说明 Horin 怎样连接日历数据。",
-        "tradeoffs": "最容易出错的是日历接入和同步；如果更新没跟上，用户可能看到过期或不完整的安排。",
-        "unknowns": "它能否连接用户已有的日历，并在日程变更后同步？"
-      },
-      "transferable_insights": [
-        "做 macOS 桌面工具时，如果团队熟悉 Rust，可以评估用 Tauri 构建；资料没有说明这套选型带来的收益。"
-      ],
-      "validation_questions": [
-        "用现有日历中的一条日程，检查 Horin 是否显示正确的标题和时间。",
-        "修改这条日程后，检查 Horin 是否及时更新。"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "信息不足",
-      "overall_reason": "它把桌面日历定位在简洁和 macOS 原生体验上；但能否接入现有日历尚不清楚，实际省事程度因此难判断。"
+      "overall_reason": "把镜头、音频和剪辑放在一次描述后生成，可能减少来回操作；但局部修改能否准确且不扰动其他片段，资料没有交代。"
     }
   ]
 }
