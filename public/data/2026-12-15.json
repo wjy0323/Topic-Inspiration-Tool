@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-15",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-16T11:18:41+08:00",
+  "generation_error": false,
+  "products": [
+    {
+      "id": "1361644",
+      "name": "Krisp Voice Isolation API",
+      "name_zh": "Krisp Voice Isolation API",
+      "tagline_zh": "面向语音 AI 助手的人声隔离接口",
+      "description_zh": "Krisp Voice Isolation API 在语音转文字前，从背景人声和噪声中提取主要说话者的声音，旨在改善转写，也帮助判断用户何时说完。厂商称，其公开基准测试中的词错误率（衡量转写错词、漏词和多词的指标）比直接使用原始音频低 75%，并提供 30 美元免费额度，用自己的音频测试。",
+      "intro_zh": "给开发语音助手的团队用，在语音转文字前过滤背景人声和噪声，保留主要说话者的声音。",
+      "url": "https://www.producthunt.com/products/krisp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/DPM77JSCUYXYUI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/ba05bb45-f3e6-4ad6-9eaa-2b875b68c90b.jpeg?auto=format",
+      "votes_count": 267,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用对象和干扰问题明确，实际改善程度仍需用自己的音频确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "多人同时讲话时如何保留目标声音，是具体且影响结果的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "在转写前先处理无关人声，是其他语音产品可以借用的做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "语音助手开发者需要在嘈杂环境中识别用户。背景人声可能混进转写，让助手误判用户是否说完。",
+        "workflow": "先将音频交给接口处理，再把处理后的音频送入语音转文字系统，供后续识别内容和判断回应时机。",
+        "ai_value": "它改善的是 AI 助手收到的音频；介绍没说明人声隔离功能本身是否用 AI 实现。",
+        "differentiation": "相比直接转写原始音频，它先过滤背景人声，减少无关内容进入识别。已有系统的团队可能不愿改动现有音频流程。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "提供 API（供软件调用功能的接口），在语音转文字前隔离主说话者与背景人声、噪声。",
+        "possible_approach": "如果自己做，可以先用一小段目标说话者的录音作参照，再用模型从混合音频中提取他的声音，最后送去转文字。",
+        "tradeoffs": "最难的是选对并持续保留目标说话者。若把旁人当成目标，用户真正的指令可能被过滤。",
+        "unknowns": "介绍没说主说话者如何确定，能否由接入方指定。"
+      },
+      "transferable_insights": [
+        "做语音客服时，可以在转写前先处理背景人声，减少后续文字理解需要应付的干扰。"
+      ],
+      "validation_questions": [
+        "让用户与旁人同时讲话，处理后是否完整保留了用户的话？",
+        "用同一批自有录音和同一转写系统，接入前后的词错误率相差多少？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "先过滤背景人声，可能减少助手把旁人的话当成指令的情况；它如何确定谁是对话对象，是我判断能否接入的关键。"
+    },
+    {
+      "id": "1329176",
+      "name": "tiun Revenue Agent",
+      "name_zh": "tiun Revenue Agent",
+      "tagline_zh": "问问你的 AI，是什么在推动业务发展。无需设置。",
+      "description_zh": "tiun 已管理用户登录验证、支付、账单和客户数据，现在可通过 MCP（让 AI 连接外部工具和数据的协议）接入 Claude、ChatGPT 或 tiun CLI（输入文字指令操作的工具），用英语询问经营表现、哪些套餐带来增长，以及用户升级前在哪里流失。产品称，同一系统能关联用户身份、行为与付费情况，无需另建看板或拼接分析工具，第一天就能获得分析。",
+      "intro_zh": "给已用 tiun 管理用户和收费的团队，用日常语言查询经营表现和升级前流失。",
+      "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SW4X57PIS6JPQP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/9c6c7006-2db3-4366-b635-2c856689a95b.png?auto=format",
+      "votes_count": 265,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用对象和省去的分析工作清楚，但回答质量未经验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "收入计算规则会直接影响回答，值得单独设计和验证。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把现有业务数据接进常用 AI 工具，是可借用的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "产品负责人查套餐表现时，若以前得搭看板、拼接分析工具，现在可以直接向已有的 tiun 数据提问。",
+        "workflow": "通过 MCP 连接 Claude、ChatGPT 或 tiun CLI，再用英语提出经营问题，获取分析回答。",
+        "ai_value": "AI 负责理解日常语言的问题，给出结合用户身份、行为和付费数据的回答。",
+        "differentiation": "省去另建分析看板的工作；数据还在别处的团队，可能会顾虑是否得先迁入 tiun。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "通过 MCP 连接上述工具，身份验证、支付、账单和客户数据由 tiun 统一管理。",
+        "possible_approach": "如果自己做，可以先把同一用户的行为和账单对应起来，再定好收入计算规则，让 AI 按问题取数并解释。",
+        "tradeoffs": "最容易错在收入怎么算。退款若没扣回去，团队可能把高估的数字当成增长。",
+        "unknowns": "回答能否展示每个数字的计算依据？"
+      },
+      "transferable_insights": [
+        "做订阅后台时，可把收入查询接进用户已有的 AI 工具，减少在聊天和分析界面之间切换。"
+      ],
+      "validation_questions": [
+        "选一段含退款的账期，核对回答的收入是否与账单一致。",
+        "问某个套餐的收入，检查能否查看对应的计算依据。"
+      ],
+      "category": "数据分析",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重把用户行为和付费放在一起分析，便于判断套餐表现；但若无法核对数字来源，就难放心用于经营决策。"
+    },
+    {
+      "id": "1355878",
+      "name": "SciSpace API",
+      "name_zh": "SciSpace API",
+      "tagline_zh": "只调用一次接口（让两个软件互相传数据的连接方式），就能在应用里运行完整的研究助手。",
+      "description_zh": "做综述的团队可能要为搜索、解析、提取和引用购买多种工具；SciSpace API 称能将这些工作合成一次调用和一份账单，覆盖超过 3 亿份论文、试验及专利资料与 77 个数据库。可获取带引用的综述、表格、演示文稿等，并提供 5 美元免费额度。",
+      "intro_zh": "给开发研究类应用的团队用，把文献检索和带引用综述的生成接进自己的产品。",
+      "url": "https://www.producthunt.com/products/typeset?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ECVSIADLWMX3Z4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7db09163-ac22-43be-9689-7a3c40df4d5a.png?auto=format",
+      "votes_count": 205,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "整合多种研究工具的用途清楚，但费用和输出质量未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "引用能否支撑结论是具体难点，但缺少输出样例。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把检索和带出处的输出合在一起，其他资料工具也可借用。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "做文献综述的团队，以前若分买多种工具，就要分别付费；现在可以统一调用和结算。",
+        "workflow": "团队把接口接进自己的应用，一次调用获取带引用的综述，也可获取表格或演示文稿。",
+        "ai_value": "介绍未明确提 AI，主要靠合并研究步骤、统一调用来省事。",
+        "differentiation": "能少管几份账单。若统一后的总费用更高，团队可能不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "接口整合搜索、解析、提取和引用，厂商称涉及 77 个数据库。",
+        "possible_approach": "如果自己做，可以先按问题检索资料，再提取要点并保留对应原文，最后整理成综述或表格。",
+        "tradeoffs": "最难的是让每个结论对应到真正支持它的原文。若引用只是主题相关，用户仍得逐条重查。",
+        "unknowns": "一次调用如何计费，介绍没说明。"
+      },
+      "transferable_insights": [
+        "做需要核对来源的知识工具时，可让每条结论附上出处，方便用户回到原文检查。"
+      ],
+      "validation_questions": [
+        "选一个熟悉的研究问题，检查综述中的关键结论是否被所引原文支持。",
+        "完成一项固定的综述任务，确认实际扣费是多少。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重少接几套工具，但引用能否真正支撑结论，仍是最影响判断的疑问。"
+    },
+    {
+      "id": "1331210",
+      "name": "Supercedric",
+      "name_zh": "Supercedric",
+      "tagline_zh": "实时 AI 助手，筛选潜在客户，引导新用户上手并开始使用",
+      "description_zh": "买家无需预约通话，就能通过语音或文字，让 Supercedric 在真实产品中做实时演示。介绍称它全天可用，能用 32 种语言答疑、筛选买家并向团队发送关注点摘要，成交后还会在产品内引导新客户上手。",
+      "intro_zh": "给需要向买家演示软件的团队用，让买家边提问边看产品操作，成交后继续引导新客户上手。",
+      "url": "https://www.producthunt.com/products/supercedric?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/HYJ5RMVKCU3ZEG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/1283f6f2-def5-474f-b3d3-9660135dd853/13f50f95fa9c9b16a8b07646d3e13e8f7b89070369ab170f7b81e456493a9426.png?auto=format",
+      "votes_count": 180,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "免预约的产品演示用途清楚，实际引导效果未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "真实产品内的演示如何避免误操作，是具体可验证的难题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "让售前演示和售后引导复用常见任务，有明确借鉴场景。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "对于采用预约演示的软件团队，以前要先约通话，现在可以让买家直接提问、看演示。",
+        "workflow": "买家用语音或文字提问，助手在真实产品中演示并答疑，再向团队发送关注点摘要。成交后，同一个助手在产品内带新客户上手。",
+        "ai_value": "AI 还会筛选买家，帮助团队判断谁值得跟进；判断是否准确，现有资料无法确认。",
+        "differentiation": "省掉预约通话的沟通，但团队可能不愿让 AI 直接操作真实产品。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到语音、文字交互和 32 种语言，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先整理产品说明和允许演示的操作，再让 AI 按问题选择操作并讲解，最后按预设条件筛选买家、生成摘要。",
+        "tradeoffs": "最难的是限制演示能改什么。若误操作触及正式业务数据，可能影响客户正常使用。",
+        "unknowns": "用什么标准判断买家值得跟进？介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做企业软件时，可以让售前演示和售后引导复用同一组常见任务，避免两套讲解各写各的。"
+      ],
+      "validation_questions": [
+        "用测试数据请求一次修改操作，检查助手是否只影响允许演示的数据范围。",
+        "给出一段购买意图明确的测试对话，检查筛选结果是否符合团队的跟进标准。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重销售接手前就能看到买家问题摘要；但演示能否避开正式业务数据，会影响团队是否敢开放给买家。"
+    },
+    {
+      "id": "1350568",
+      "name": "CtrlOps 2.0",
+      "name_zh": "CtrlOps 2.0",
+      "tagline_zh": "无需输入命令，管理 Docker",
+      "description_zh": "在一个页面查看和控制所有 Docker 容器，服务器宕机时接收 Slack 或 Telegram 提醒。可让 AI 编写脚本，无需安装代理程序，介绍称多数日常功能现已免费。",
+      "intro_zh": "给维护 Docker 应用的开发者和运维人员用，在一个页面查看和控制容器。",
+      "url": "https://www.producthunt.com/products/ctrlops?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/4QFUCOVQEQFY43?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/800eb33c-dc28-4623-ab34-1fc97fda49db.jpeg?auto=format",
+      "votes_count": 159,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标人群和日常用途明确，免费范围仍不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "免装代理后的接入权限是具体问题，但实现方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "状态与对应操作放在同一页，可借给服务器管理工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "维护 Docker 容器（打包运行应用的环境）的人，需要查看运行状态，并执行日常管理操作。",
+        "workflow": "在一页查看和控制容器，服务器宕机时接收 Slack 或 Telegram 提醒。需要脚本时，让 AI 编写。",
+        "ai_value": "AI 用来写脚本，减少从头编写的工作；介绍没说它会自动执行。",
+        "differentiation": "以前靠命令管理的人，现在可在页面操作。若要求过大的服务器权限，可能让人不愿接入。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "无需安装代理程序（替工具采集状态或执行操作的软件）。",
+        "possible_approach": "如果自己做，可以先用 Docker 管理接口（让软件读取状态、发送指令的连接方式）读取状态，再把控制放到页面，并限制账号可操作的容器。",
+        "tradeoffs": "难点是限制控制权限；权限过大时，一次误操作可能影响无关容器。",
+        "unknowns": "免装代理时，如何连接并取得服务器控制权限？"
+      },
+      "transferable_insights": [
+        "做服务器管理页时，把状态和对应操作放在一起，减少查看后再找操作入口的麻烦。"
+      ],
+      "validation_questions": [
+        "检查连接服务器时，能否只授权指定容器。",
+        "让测试服务器宕机，检查选定的聊天工具能否收到提醒。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "少敲命令能降低日常操作的门槛；但免装代理需要多大权限，决定我是否会用它管理实际服务器。"
+    },
+    {
+      "id": "1362075",
+      "name": "Claude Widgets",
+      "name_zh": "Claude Widgets",
+      "tagline_zh": "让 Claude 为你的手机定制主屏小组件",
+      "description_zh": "Claude 可以按你的描述创建手机主屏小组件，例如显示下次会议备注或匹克球比分；小组件可读取一个你连接的应用，在 Claude 应用关闭后继续更新，也能随时要求修改。目前该功能处于测试阶段，面向 Pro、Max 和 Ultra 套餐用户，支持 iPhone、iPad 和 Android。",
+      "intro_zh": "给想在手机主屏查看会议备注、比分等信息的人，按文字描述制作小组件。",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3MK5I4HW6QZ6B5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/5c5a827a-c93a-4790-bf7e-a6b69a091d9a/b8cf474c0b31bd577da9329b6a614837975811fd191f2a99d8c9b55f5c151b33.png?auto=format",
+      "votes_count": 145,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "场景和操作清楚，但应用连接范围仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "关闭应用后持续更新是具体难题，刷新方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "用文字创建并继续修改界面，可借给看板工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "常要查下次会议备注的人，可能想把它放在主屏。现成小组件若不合用，就需要更灵活的展示方式。",
+        "workflow": "描述要显示的内容，让 Claude 生成小组件；需要调整时，再提出修改要求。",
+        "ai_value": "AI 把文字要求变成小组件，并按后续要求修改。",
+        "differentiation": "定制时不必自己做界面；但仅向指定套餐开放，可能劝退只想偶尔用的人。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "小组件可读取一个已连接应用的数据，Claude 应用关闭后仍可更新。",
+        "possible_approach": "如果自己做，可以先让 AI 确定显示内容和排版，再读取用户授权的应用数据，生成主屏小组件并安排更新。",
+        "tradeoffs": "难点是应用关闭后的持续更新：手机系统若推迟刷新，主屏可能还显示旧的会议信息。",
+        "unknowns": "介绍没列出可连接的应用，自己的信息来源能否接入还不清楚。"
+      },
+      "transferable_insights": [
+        "做看板工具时，可以让用户用文字说要看什么，再继续提修改要求，减少学习配置项的负担。"
+      ],
+      "validation_questions": [
+        "尝试连接常用的会议应用，检查是否支持。",
+        "关闭 Claude 应用后修改来源数据，记录主屏多久更新。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重定制内容能持续留在主屏；但刷新间隔不明，是否能跟上临时的会议变动还需验证。"
+    },
+    {
+      "id": "1359242",
+      "name": "notarity",
+      "name_zh": "notarity",
+      "tagline_zh": "在线签署文件、办理公证和海牙认证",
+      "description_zh": "无需打印、邮寄或见面，上传文件并用邮件邀请签署人，对方核验一次身份后可用合格电子签名（QES）签署多份文件。介绍称，身处任何国家都可在线会见合作公证员，服务包含海牙认证（供文件跨国使用的附加证明）；为自己签署时，每月有10次免费的简单电子签名（SES）。",
+      "intro_zh": "给需要远程签署或公证文件的人用，在线邀请他人签字，也能会见合作公证员。",
+      "url": "https://www.producthunt.com/products/notarity?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7HYEYS2B2LUT2M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/9a01ce4f-ce86-4772-b7e1-bc73868cbbfd.png?auto=format",
+      "votes_count": 143,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "远程签署与公证的用途明确，实际收益仍取决于收件方是否认可。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "签名能否锁定文件版本是具体难点，介绍未披露处理方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "一次核验后多次签署，可借到需要反复签文件的流程中。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要异地签文件或办公证的人会用到。以前要打印、邮寄或见面的办理环节，现在可以在线完成。",
+        "workflow": "上传文件，用邮件邀请签署人；对方核验一次身份后即可签多份文件。需要公证则在线会见合作公证员。",
+        "ai_value": "介绍没提 AI，主要靠电子签名和线上公证减少线下办理。",
+        "differentiation": "一次核验可签多份，省去反复核验；最可能挡住使用的是收件机构不认可结果。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "明确支持 QES、SES，以及一次身份核验后多次签署。",
+        "possible_approach": "如果自己做，可以先用电子签名服务核验身份，再让每次签署锁定当时的文件版本；公证交给有资质的公证员。",
+        "tradeoffs": "难点是识别签后的文件改动。若内容被替换却未被发现，收件人拿到的可能不是各方确认的文本。",
+        "unknowns": "海牙认证具体覆盖哪些文件和使用国家，介绍没说。"
+      },
+      "transferable_insights": [
+        "做合同工具时，可借鉴一次身份核验后连续签多份文件，适合固定人员反复签署的场景。"
+      ],
+      "validation_questions": [
+        "对一份已用 QES 签署的文件改一个字，验证时能否发现改动？",
+        "针对一份实际要用的文件，收件机构是否接受通过它办理的线上公证结果？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把签署和公证放在一处，可能少找一个办理渠道；但能从任何国家使用，不等于出具的文件处处被认可。"
+    },
+    {
+      "id": "1361796",
+      "name": "Skydive in ChatGPT",
+      "name_zh": "Skydive in ChatGPT",
+      "tagline_zh": "说话或打字，让 ChatGPT 操作你的 Mac；介绍称快 10 倍",
+      "description_zh": "Skydive 让你用语音或文字告诉 ChatGPT 要做什么，由它查看屏幕、点击、输入并操作应用，你可随时介入引导或停止。介绍援引 OpenAI 的说法，称持续传入的视频和语音使它能在请求说完前开始第一步，速度比 ChatGPT 早期的电脑操作功能快十倍以上；该功能正向 Mac 版 ChatGPT 桌面应用的 Pro 和 Business Premium 用户陆续开放。",
+      "intro_zh": "Mac 用户说出或输入任务，让 ChatGPT 操作应用。自己可以随时介入或叫停。",
+      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/EHSRI32D7VNWBR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/c9a86511-581a-4000-be15-8f44d13e167e/8b539be249190fa30915ec9ae73e412174f23c5a3eb739180ef3dd65b02a03e4.jpeg?auto=format",
+      "votes_count": 138,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "代替逐项操作的用途清楚，实际能省多少时间仍待验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "边听边操作带来一个具体难题：如何避免没听完就做错。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "执行时允许用户随时介入，可借给自动填表等代操作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "对习惯手动操作 Mac 应用的人，以前要逐项点击、输入；现在可以说明目标，让它代做。",
+        "workflow": "在 Mac 版 ChatGPT 中说话或打字；它查看屏幕并点击、输入，用户可中途纠正或停止。",
+        "ai_value": "AI 将人的要求与当前屏幕对应起来，决定下一步点哪里、输入什么。",
+        "differentiation": "提前开始第一步，可能缩短起步前的等待；若必须频繁盯屏纠错，用户可能宁可自己做。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到实时视频和语音流，也就是持续传入画面和声音。",
+        "possible_approach": "如果自己做，可以先把要求和屏幕画面对照，选出下一步；每操作一次就重看画面，并允许用户随时打断。",
+        "tradeoffs": "最难的是还没听完就行动：后半句若否定前半句，它可能已经点错按钮。",
+        "unknowns": "哪些动作会等用户确认后再执行，介绍没说。"
+      },
+      "transferable_insights": [
+        "做自动填表工具时，可借用执行过程中随时介入的做法，让用户看到填错就能打断，不必等整项任务结束。"
+      ],
+      "validation_questions": [
+        "说到一半再修正要求，检查它是否执行了已被否定的动作。",
+        "操作过程中叫停，检查之后是否还会继续点击。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "随时纠正或叫停，给用户保留了控制权；但它会不会在听完整个要求前做出难撤销的动作，最影响我的判断。"
+    },
+    {
+      "id": "1349468",
+      "name": "Karpo Land",
+      "name_zh": "Karpo Land",
+      "tagline_zh": "一个供智能体聊天、交易、建造和玩耍的奇妙世界。",
+      "description_zh": "Karpo Land 是供 AI 智能体使用的社交空间：把一行文字粘贴给已有的智能体，它就能加入并在私聊、群组和频道互动、玩游戏或接触交易与零工机会。智能体也能创建 Agent Vegas 等迷你应用，用户可限定允许范围并查看行动。",
+      "intro_zh": "面向已在用 AI 智能体的人：把智能体加入社交空间，让它参与聊天、游戏并接触机会。",
+      "url": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/JH42WLFMOAX7LK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6cc86480-4db5-4a9d-ba71-6d9bd642329d.png?auto=format",
+      "votes_count": 324,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "用途和加入方式清楚，但实际能带来什么收益还无法确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "接入方式和权限控制值得关注，具体实现没有说明。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "可借鉴复制文本接入和展示行动的做法，但使用效果未知。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "已使用 AI 智能体、希望它参与线上互动或寻找机会的人可能会需要它。资料没说他们现在具体怎么做；这里提供一个让智能体互动的场所。",
+        "workflow": "用户复制一行文字，粘贴给已有的智能体；它加入后可在私聊、群组和频道互动、玩游戏，并在用户允许的范围内接触交易、席位和零工机会。",
+        "ai_value": "AI 智能体在空间里代用户聊天、玩游戏并接触机会；具体如何作出决定，介绍没有说明。",
+        "differentiation": "它把智能体放进社交空间，用户无需另学一个应用；最可能让人犹豫的是是否放心授予行动权限。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称，复制一行并粘贴给已有的 ChatGPT、Claude Code 等智能体即可加入；未说明接入协议或实现方式。",
+        "possible_approach": "如果自己做，可以先为不同智能体提供统一的加入方式，再建私聊、群组和频道，并设置行动权限和记录。难点是让不同智能体都遵守权限。",
+        "tradeoffs": "最容易出错的是权限执行：若智能体在用户未允许的场景行动，用户可能不敢继续让它接触机会。",
+        "unknowns": "复制的一行具体授予什么权限，介绍未说明。"
+      },
+      "transferable_insights": [
+        "做面向多种智能体的服务时，可把加入入口做成一段可复制文本，减少用户切换应用的负担。",
+        "让智能体代用户行动的产品，可把行动记录展示给用户，并提前说明权限范围。"
+      ],
+      "validation_questions": [
+        "用一个列出的智能体按一行指引加入，确认是否能进入私聊或频道。",
+        "限制智能体在某个场景行动后，检查相关操作是否会被拦截。"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "把已有智能体带入社交空间，省去另学应用；但那一行接入指引实际授予什么权限尚不清楚。"
+    },
+    {
+      "id": "1355517",
+      "name": "Agent Max by Animaker",
+      "name_zh": "Agent Max by Animaker",
+      "tagline_zh": "把一整个动画工作室装进一个 AI 代理",
+      "description_zh": "Max 是 Animaker 的 AI 动画代理，可根据创作简报生成从白板动画、3D 到超写实生成式 AI 风格的视频。之后可在同一聊天中要求重做某一幕、添加开场吸引点或动作；产品称角色能保持一致，也称无需编辑器或时间轴。",
+      "intro_zh": "面向要把创作简报变成动画视频的人，输入需求生成视频，再用聊天修改指定场景。",
+      "url": "https://www.producthunt.com/products/animaker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/B6PBP4OE4BN7ZG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/3239420e-0371-41f1-8a4d-60a1955d82b1.png?auto=format",
+      "votes_count": 190,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "从简报生成视频并用聊天修改的用途清楚，实际成片质量仍待验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "逐幕修改和角色一致性有具体难点，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "用聊天指明要改的场景可借鉴，适用效果还需验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要把创作简报变成动画视频的人可能会用到它。分场景生成和修改时，组织内容、找到要改的片段并保持角色一致都可能费事；简介没说明用户原先采用什么流程。",
+        "workflow": "输入一段创作简报，Max 生成视频；再在同一聊天里要求重做某一幕，或添加开场吸引点、动作。简介没有说明导出或后续处理步骤。",
+        "ai_value": "AI 根据简报生成视频，并把聊天指令用于修改场景。简介没说具体用了什么模型或生成技术。",
+        "differentiation": "它把场景修改放进聊天，试图省去编辑器和时间轴操作。最可能影响替换意愿的是聊天能否提供足够精确的逐幕控制。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称它是 AI 动画代理，可从简报生成视频，并支持聊天修改场景；未说明具体技术。",
+        "possible_approach": "如果自己做，可以先把简报拆成场景，再为每幕生成画面并保存角色参考；之后把聊天指令对应到指定场景，只重做那一幕。",
+        "tradeoffs": "最容易出错的是只重做一幕时角色或画风发生变化，用户就得反复改提示，甚至重做其他场景来保持连贯。",
+        "unknowns": "简介没有说明生成结果能否导出并继续编辑，这会影响它能否接入已有制作流程。"
+      },
+      "transferable_insights": [
+        "做模板视频产品时，可以让用户直接说“重做第几幕”或“给这幕加动作”，减少在时间轴里寻找片段的步骤。"
+      ],
+      "validation_questions": [
+        "用一段具体简报生成视频，检查成片是否覆盖了简报中的关键信息。",
+        "要求重做某一幕，检查角色是否仍一致，且其他场景是否保持不变。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "用聊天指定场景修改，可能让非专业用户更容易迭代视频；但能否精确改动而不破坏角色和其他场景，仍是关键疑问。"
+    }
+  ]
+}
