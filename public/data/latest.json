@@ -1,490 +1,490 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-12-17T22:15:38+08:00",
+  "generated_at": "2026-12-18T21:57:27+08:00",
   "generation_error": false,
   "products": [
     {
-      "id": "1322958",
-      "name": "G-MOS",
-      "name_zh": "G-MOS",
-      "tagline_zh": "用商品数据源制作可自动更新的广告素材",
-      "description_zh": "G-MOS Creative Editor 可引用商品数据源（供系统读取的商品资料）中的信息，自动计算折扣、按规则显示徽章，为不同商品组批量制作品牌广告素材。素材随商品数据变化而更新，并可导出扩充后的商品数据，用于 Meta、Pinterest、TikTok、Snapchat、Reddit 及邮件营销等渠道。",
-      "intro_zh": "给管理大量商品广告的电商团队，用商品数据批量制作素材，并随价格等信息变化更新。",
-      "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/MXFWOO4UVRHBAY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/c0136a95-bfca-4e5b-ae7c-d0145759c19b/05242eac8b28272e02725f826f7c1f3a3457a8a32db0d4b17b00dc83d439a894.png?auto=format",
-      "votes_count": 368,
+      "id": "1348048",
+      "name": "LayerPx",
+      "name_zh": "LayerPx",
+      "tagline_zh": "把零散想法变成计划树，供个人或团队使用",
+      "description_zh": "LayerPx 是面向想法繁杂者的可视化规划工具，可把笔记、ChatGPT 回答或口述内容整理成包含目标、分支和下一步的树，也能用列表或看板处理计划。它支持保留私人分支、通过链接分享其他分支并显示协作者的实时光标，还能通过 MCP（让 AI 工具连接外部应用的一套规则）在 ChatGPT 中直接规划，用 PIN 码（数字密码）锁定敏感卡片，并提供永久免费方案。",
+      "intro_zh": "给需要理清复杂计划的个人和团队，把笔记或口述内容整理成目标、分支和下一步。",
+      "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/61f85307-1003-4b63-8860-9b4b408d80bf.png?auto=format",
+      "votes_count": 563,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "商品多、信息常变的场景明确，自动更新可减少重复改图。"
+          "reason": "整理目标和任务的用途清楚，实际能省多少修改工作尚不明确。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "更新时效影响广告价格准确性，但介绍没交代具体做法。"
+          "reason": "分支分享涉及具体的权限问题，但介绍未说明处理办法。"
         },
         "transferability": {
           "score": 4,
-          "reason": "按条件显示元素的做法，可借给其他批量出图工具。"
+          "reason": "按分支分享的做法具体，可借给个人与团队混用的工作区。"
         }
       },
       "product_analysis": {
-        "target_problem": "商品多、促销频繁时，电商投放人员需要让广告里的价格和折扣持续跟上商品信息。",
-        "workflow": "在设计中引用商品信息，设徽章显示规则，再给商品组分配设计。数据变化后素材自动更新，可导出扩充后的商品数据用于投放。",
-        "ai_value": "介绍没提 AI，主要靠商品数据引用、折扣计算和条件规则来改善制作体验。",
-        "differentiation": "自动更新能减少重复改图；若旧模板不能复用，团队可能要重新配置设计。"
+        "target_problem": "想法很多的人要安排多层任务，麻烦在于看清每一步属于哪个目标。",
+        "workflow": "粘贴笔记、ChatGPT 回答或直接口述，生成树后可切换列表或看板。把需要协作的分支通过链接分享。",
+        "ai_value": "ChatGPT 的回答可作为输入，也能直接在其中规划；自动拆树是否依靠 AI，介绍没说。",
+        "differentiation": "对使用平铺清单的人，以前要逐项看任务，现在能用树看全局；已有团队看板的人可能不愿再维护一份计划。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确支持商品信息引用、折扣计算和条件显示，没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先让模板读取商品价格等信息，再按规则计算折扣、显示徽章；数据变动后重新出图。",
-        "tradeoffs": "难点是让素材及时跟上数据变化；更新滞后时，广告可能继续展示旧价格。",
-        "unknowns": "商品数据变化后，素材多久会更新？"
+        "disclosed_facts": "支持通过 MCP 连接 ChatGPT，并显示协作者的实时光标。",
+        "possible_approach": "如果自己做，可以先把口述转成文字，再让 AI 整理目标与子任务并画树；读取分支前，检查访问者能否查看。",
+        "tradeoffs": "最难的是分享时不泄露私人分支。若只是界面上隐藏，接收者仍可能读到未分享内容。",
+        "unknowns": "PIN 锁能否阻止分享链接的接收者读取敏感卡片？"
       },
       "transferable_insights": [
-        "做批量海报工具时，可把徽章设成条件元素，让同一模板覆盖促销和非促销商品。"
+        "做个人与团队混用的工作区时，可以按分支分享，让用户不用为协作再复制一份计划。"
       ],
       "validation_questions": [
-        "改动一件商品的价格，检查素材多久跟着更新。",
-        "给促销和非促销商品套同一规则，检查徽章是否只在符合条件时出现。"
+        "输入一段目标和子任务归属明确的笔记，生成的树是否保留正确归属？",
+        "分享一个分支后，接收者能否读取同一棵树中未分享的私人分支？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重从一段文字直接得到任务层次；若生成后经常要重排，节省的整理工作就可能被抵消。"
+    },
+    {
+      "id": "1363308",
+      "name": "Ateve",
+      "name_zh": "Ateve",
+      "tagline_zh": "为 AI 智能体提供搜索，称费用仅为 Exa 的一小部分",
+      "description_zh": "Ateve 正在开发面向 AI 智能体（能按任务调用工具的 AI 程序）的搜索，称它比面向人的搜索更准确、信息更及时、更可靠，费用也更低。它向智能体和大语言模型提供搜索接口（让软件互相传数据的连接方式），供开发者查找近期信息、获取原始来源，并用网页内容支撑回答。",
+      "intro_zh": "给 AI 助手开发者用，查找近期网页和原始来源，把找到的资料用于助手回答。",
+      "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/FB3QWCCWGF7LAO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/123800ee-b4a5-453c-9bd6-27e66106235a/b9446619cd90047f5f21a6bbd944becd2bbf24f17abb7392df43d369494f1b9e.jpeg?auto=format",
+      "votes_count": 432,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用对象和用途清楚，但价格优势未量化。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "网页相关不等于足以支持答案，介绍未说明如何处理。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "先查资料再生成回答，适合需要近期信息的助手。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者做需要回答近期问题的 AI 助手时，要给它补充网页资料，还得知道信息来自哪里。",
+        "workflow": "开发者接入搜索接口，查找近期信息并获取原始来源，再把网页资料用于生成回答。",
+        "ai_value": "这里明确的作用是给 AI 找资料。介绍没说搜索内部是否使用了 AI。",
+        "differentiation": "厂商主打比 Exa 便宜，但没给具体价格。已有同类服务的团队，可能不愿为未确认的节省重新接入。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍只说明提供网页搜索接口，没说具体检索技术。",
+        "possible_approach": "如果自己做，可以先按问题搜索网页，再读取原文，把相关段落和出处交给模型作答。",
+        "tradeoffs": "难在判断原文能否支持结论。若只找到相关网页就拿来作答，用户可能收到带出处的错误答案。",
+        "unknowns": "获取原始来源时，返回的是网页全文，还是仅有摘要和链接？"
+      },
+      "transferable_insights": [
+        "做需要最新信息的问答助手时，把查资料放在生成回答之前，并保留原始来源供用户核对。"
+      ],
+      "validation_questions": [
+        "用一个近期事实问题测试，找到的原始来源是否确实支持最终答案？",
+        "按相同调用量核算，Ateve 的费用是否确实低于 Exa？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重能找到原始来源，方便核对回答；价格能否省到足以抵消重新接入的工作，目前还无法判断。"
+    },
+    {
+      "id": "1364391",
+      "name": "Vocci",
+      "name_zh": "Vocci",
+      "tagline_zh": "把对话变成发给 Claude 或 Codex 的任务",
+      "description_zh": "Vocci 把线下谈话和线上会议集中到一处：Vocci Ring 采集口述想法和面对面谈话，手机应用将其同步到资料库，Vocci Desktop 则无需机器人入会即可收录线上会议。打开待办可以查看当时说过什么，再把任务连同背景发送给 Claude 或 Codex；不买 Ring 也能在 Mac 或 Windows 上免费开始使用。",
+      "intro_zh": "给想把讨论交给 AI 继续处理的人，集中保存线下谈话和线上会议，再连同原话发送待办。",
+      "url": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/RQE36G2E46GO6Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/6a21afcd-a25a-4ce9-b4ab-eb35f3a108d9.png?auto=format",
+      "votes_count": 331,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "任务带背景交给 AI 的用途清楚，但自动化程度未说明。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "待办与原话如何对应是具体难点，实现方式尚不清楚。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "让待办附带原话的做法，可借用于会议和客服工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "讨论里的任务要交给 AI 处理时，只给一个待办标题，可能讲不全要求。用户还需要补上谈话中的条件和限制。",
+        "workflow": "线下用 Ring 采集，经手机同步；线上由桌面端收录。打开待办看原话，再把任务和背景发给 Claude 或 Codex。",
+        "ai_value": "Claude、Codex 是后续处理任务的 AI 助手。介绍没说 Vocci 是否用 AI 自动提取待办。",
+        "differentiation": "省的是单独给 AI 拼谈话背景的动作。换用它的顾虑可能是公司不允许把工作谈话放进另一套资料库。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "桌面端支持 Mac 和 Windows，收录线上会议不需要机器人入会。",
+        "possible_approach": "如果自己做，可以先把录音转成文字，再让用户选待办并关联相关原话，最后把两者一起发送给 AI。",
+        "tradeoffs": "最容易错的是待办与原话配对。若漏掉“先别做”这样的限制，AI 可能按相反意思处理。",
+        "unknowns": "发给 AI 的背景是相关片段，还是整场谈话？"
+      },
+      "transferable_insights": [
+        "做会议或客服工具时，可以让每条待办附上可回看的原话，再交给下一个处理工具。"
+      ],
+      "validation_questions": [
+        "用一场有明确待办的会议，检查待办能否自动出现。",
+        "发送一条带否定条件的任务，检查 Claude 或 Codex 收到的背景是否保留该条件。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "不用先买 Ring，就能从桌面开始检验核心流程。关键是发给 AI 后，是否还得自己重新解释背景。"
+    },
+    {
+      "id": "1364719",
+      "name": "Aina Ring",
+      "name_zh": "Aina Ring（AI 戒指）",
+      "tagline_zh": "懂你需求的 AI 戒指，可控制应用、AI 代理（代你执行任务的程序）和 Mac。",
+      "description_zh": "Aina 是一款带屏幕的 AI 戒指，主打语音交互，并称能提前判断需求、呈现相关操作。轻弹可加入会议、批准 AI 代理请求、叫 Uber 或控制 Mac，长按可与代理交谈、记笔记或打电话。",
+      "intro_zh": "给常开会、用 AI 代理办事的人，把加入会议和批准请求等短操作放到戒指上。",
+      "url": "https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/UVXJM4EJRDLTRY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/12e180ae-6c4a-4d07-b522-6b84343c9790.jpeg?auto=format",
+      "votes_count": 292,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "短操作场景清楚，但兼容范围和实际便利程度未说明。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "把批准动作缩到一个手势，带来了具体的误批风险。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "用独立入口处理短请求，可借给需要人工确认的工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "经常开会或让 AI 代理办事的人，可能会被加入会议、批准请求这类短操作打断。",
+        "workflow": "需要加入会议或批准代理请求时，用轻弹手势操作；长按可与代理交谈、记笔记或打电话。",
+        "ai_value": "AI 用于对话，也被描述为能预判下一步需求；预判是否准确，现有资料无法证明。",
+        "differentiation": "把短操作放到手指上，可能减少切换应用；若常用服务不支持，仍要回原应用完成。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "戒指带屏幕，支持语音交互、轻弹和长按操作。",
+        "possible_approach": "如果自己做，可以先让手机把戒指传来的语音变成指令，再把待执行动作显示回戒指，确认后操作对应应用。先支持用户主动发起，再尝试预测需求。",
+        "tradeoffs": "难点是让轻弹确认的仍是用户刚看到的请求；若屏幕内容已切换，可能批准错事。",
+        "unknowns": "它能连接哪些会议软件和 AI 代理？"
+      },
+      "transferable_insights": [
+        "做需要人工批准的 AI 工具时，可以把请求单独显示成短卡片，写清操作对象，再提供确认入口。"
+      ],
+      "validation_questions": [
+        "同时有两个待确认请求时，轻弹是否始终批准屏幕上显示的那一个？",
+        "我常用的会议软件，是否支持用戒指加入会议？"
+      ],
+      "category": "硬件设备",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把短确认放到手边有明确用途；能否避免批准错请求，是我最在意的未知。"
+    },
+    {
+      "id": "1365450",
+      "name": "Clueso AI",
+      "name_zh": "Clueso AI",
+      "tagline_zh": "通过聊天编辑视频",
+      "description_zh": "Clueso AI 将用于脚本、配音、图像和动态效果的 AI 模型放进同一编辑器，希望让更多企业成员能够制作视频。用户可以通过聊天修改视频、处理团队评论，并保持品牌风格。",
+      "intro_zh": "给企业里需要做视频的人用，通过聊天修改内容，并在同一个编辑器里处理团队评论。",
+      "url": "https://www.producthunt.com/products/clueso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7A6NUATTUSDD2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/a42f2c06-5bfc-43f1-855a-a2ff0b2d1f3d.jpeg?auto=format",
+      "votes_count": 287,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "修改视频和处理团队反馈的用途清楚，但省事程度还缺少实例。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "如何准确执行局部修改是具体问题，但介绍未披露实现细节。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "围绕团队评论发起修改的做法，可以借给其他内容协作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "企业团队做视频时，要把同事意见落实成修改，还得保持品牌风格。它面向的是这类制作和返工场景。",
+        "workflow": "用户在编辑器里用聊天提出修改要求，由 AI 编辑视频，也能通过聊天处理团队评论。",
+        "ai_value": "AI 负责执行视频修改。它能代替多少手动操作，目前还不能从介绍判断。",
+        "differentiation": "多类编辑集中在一起，可能少切换工具；但若要反复解释细节，聊天未必比手动修改省事。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "同一编辑器整合了用于脚本、配音、图像和动态效果的 AI 模型，未说明具体模型。",
+        "possible_approach": "如果自己做，可以先按片段关联脚本、声音和画面，再让 AI 把聊天要求变成具体改动，最后展示修改预览。",
+        "tradeoffs": "最难的是找准用户要改的片段和范围。定位错了，可能把不该动的画面或配音一起改掉。",
+        "unknowns": "品牌风格由哪些可设置的规则来约束，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做文档或设计协作工具时，可以围绕某条评论提供修改入口，让用户少转述一次反馈。"
+      ],
+      "validation_questions": [
+        "只要求修改某一片段的配音，其他片段会不会被误改？",
+        "品牌规则能否预先保存，避免每次重新描述？"
       ],
       "category": "设计创意",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我看重一套规则覆盖整批商品；但要赶短时促销，得先确认素材更新要等多久。"
+      "overall_reason": "我更看重围绕团队评论继续修改的便利；但改一处能否不影响其他部分，是最影响判断的问题。"
     },
     {
-      "id": "1362430",
-      "name": "Kea by Heard Labs",
-      "name_zh": "Kea by Heard Labs",
-      "tagline_zh": "加入通话，在你交谈时执行任务的助手",
-      "description_zh": "创建能说、看、听并与你协作的助手，为每个助手指定任务、声音和团队工具，再带进下一场会议。它可以查找数字、撰写简报，并跟进后续事项。",
-      "intro_zh": "给需要边开会边处理事务的团队用，让助手加入会议，查数字、写简报并跟进事项。",
-      "url": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/OKYT3OMD5JP5ZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/d536fed5-2b7e-40bd-9f2d-50a28957d78e/4eec73d1e502f496dd165a6d7d2d88cbf9e87d08a096fee245d582951787d869.png?auto=format",
-      "votes_count": 349,
+      "id": "1366436",
+      "name": "Hermes Mobile",
+      "name_zh": "Hermes Mobile",
+      "tagline_zh": "Hermes Agent 的官方 iOS 和 Android 应用",
+      "description_zh": "Hermes Mobile 是 Nous Research 为 Hermes Agent（可执行任务的 AI 助手）推出的官方 iOS 和 Android 应用。用户可在 Hermes Cloud 启动助手，或通过 Tailscale（连接设备的私有网络工具）或 SSH（加密远程连接方式）连接自有服务器，并按对话切换模型、管理 MCP（让助手连接外部工具的协议）和技能，以及从通知中批准任务。",
+      "intro_zh": "给 Hermes Agent 用户，用手机连接和管理助手，并从通知中批准任务。",
+      "url": "https://www.producthunt.com/products/hermes-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/HYPUG4GYSTRO7U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/a54388f1-d3dc-4612-855a-019f1a955dc5.png?auto=format",
+      "votes_count": 148,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "场景和代办事项明确，实际能省多少人工未说明。"
+          "reason": "移动管理和批准任务的用途清楚，实际便利程度未验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "如何区分讨论和执行指令是具体难题，但实现未披露。"
+          "reason": "通知批准涉及误授权风险，但具体防护方式未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "按职责配置助手和工具，再带入会议，做法具体。"
+          "reason": "把待批事项放进手机通知，可借给需要人工放行的工具。"
         }
       },
       "product_analysis": {
-        "target_problem": "适合开会时还要查数字、写简报的团队。讨论在继续，这些工作也需要有人处理。",
-        "workflow": "给助手设定职责、声音和可用的团队工具，再带进会议，让它查数、写简报或跟进事项。",
-        "ai_value": "介绍没明确提 AI，主要靠能听、看、说的助手接入会议和团队工具来代办工作；具体实现未披露。",
-        "differentiation": "把任务处理放到讨论当下，可能少些会后补做；若接不上现有工具，团队就未必愿意用。"
+        "target_problem": "已经使用 Hermes Agent 的人，外出时也可能有任务等批准，需要一个手机上的处理入口。",
+        "workflow": "先在 Hermes Cloud 启动助手，或连接自有服务器；再按对话切换模型、管理工具和技能，并从通知批准任务。",
+        "ai_value": "AI 助手负责执行任务，手机端提供管理入口；资料不足以判断任务完成质量。",
+        "differentiation": "通知批准可能减少主动查看任务的麻烦；但自有服务器的远程连接设置可能劝退用户。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先把发言转成文字，再从中识别明确任务，连接团队软件查数或写稿；跟进前让人确认。",
-        "tradeoffs": "最难的是分清讨论和指令。若把随口提议当成任务，助手可能做出团队尚未同意的跟进。",
-        "unknowns": "支持哪些团队工具？这决定现有资料能否直接用。"
+        "disclosed_facts": "支持通过 Tailscale 或 SSH 连接自有服务器，并可管理 MCP 和技能。",
+        "possible_approach": "如果自己做，可以先让手机连接助手服务，再把待批任务发成通知；批准前重新检查任务是否仍有效。",
+        "tradeoffs": "最容易出错的是把旧通知当成当前任务。若任务状态已变化却仍能批准，用户可能误放行操作。",
+        "unknowns": "批准之前，用户能否看清将执行的具体操作？"
       },
       "transferable_insights": [
-        "做需要开会分工的协作产品时，可以把职责和可用工具一起配置给助手，减少每次重新交代。"
+        "做需要人工放行的自动化工具时，可把待批事项推到手机；同时应展示具体操作，避免用户盲批。"
       ],
       "validation_questions": [
-        "在会上提出一个尚未确定的跟进想法，检查助手会不会直接执行。",
-        "让它从团队现有工具查一项已知数字，核对结果是否一致。"
+        "收到批准通知后，能否在确认前看清将执行的操作？",
+        "任务已经处理后再点旧通知，会不会重复批准？"
       ],
-      "category": "效率工具",
+      "category": "AI工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "把职责和工具一起分给助手，便于明确分工；但执行前能否让人确认，会影响我愿意交给它哪些任务。"
+      "overall_reason": "我看重的是人在外面也能处理待批任务；但批准前能看到多少操作细节，决定用户敢不敢点。"
     },
     {
-      "id": "1364381",
-      "name": "Willow Notetaker",
-      "name_zh": "Willow Notetaker",
-      "tagline_zh": "不用邀请机器人入会，也能记会议笔记",
-      "description_zh": "Willow 无需让机器人加入会议，就能记录会议并提供逐字稿、摘要和待办；你可以询问漏掉的内容，在团队文件夹共享笔记，或通过 MCP（让 AI 工具连接外部资料的通用规范）在 Claude、ChatGPT 和 Codex 中使用笔记。需要跟进时，Scribe 会根据会议笔记，按你的风格起草邮件。",
-      "intro_zh": "给要会后跟进的团队用，无需让机器人入会，就能整理会议记录并起草跟进邮件。",
-      "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/PNRZF6LUTP6YIS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/c0b36992-d4b7-47fb-b18b-a9b894dbea61/ccde159ab9696ea5ea671dc88b5a0b2c61fe1d6b5a4182730d9ae4d73fee7c6f.png?auto=format",
-      "votes_count": 245,
+      "id": "1360323",
+      "name": "Infino for OpenSearch",
+      "name_zh": "Infino for OpenSearch",
+      "tagline_zh": "宣称 OpenSearch 成本降至十分之一，调用方式不变，不用 Lucene",
+      "description_zh": "Infino for OpenSearch 是采用 Apache-2.0 许可的开源插件，可直接安装到 OpenSearch 3.9.0、3.10.1：它把索引（用于查找数据的结构）从 Lucene（搜索程序库）改存为对象存储（按名称保存和取回数据文件的服务）中的 Infino 表，同表支持全文、向量（按相似度查找）、混合及 SQL（数据库查询语句）查询，计算节点不保存持久状态，原有调用方式、仪表盘、安全插件和客户端保持不变。厂商称，1 PB 数据的成本约为 39.8 万美元，对照为 383 万美元；千万条文档的求和及平均值查询耗时为 1.6 毫秒，对照为 Lucene 的 89 毫秒。",
+      "intro_zh": "给用 OpenSearch 做搜索的团队，把数据改存到对象存储，并沿用原有调用方式。",
+      "url": "https://www.producthunt.com/products/infino-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VZFDHZMVPSCQTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/9c5bb3b6-5585-4005-ae2a-b1f9a24b6d91/eba040b8a8b4735d653071ece5d99c2d9a2ecac009c18913519ccb8592e2e9aa.png?auto=format",
+      "votes_count": 146,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "会后整理和跟进的用途清楚，但适用的会议环境未说明。"
+          "reason": "使用对象和节省改造的方式清楚，成本收益仍缺可比测试条件。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "区分讨论与承诺是具体难题，但采集方法未披露。"
+          "score": 4,
+          "reason": "更换存储后保持查询结果一致，是具体的实现难题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "用已有沟通记录起草后续邮件，是可直接借用的做法。"
+          "reason": "保留原有调用方式来替换内部实现，可供同类工具借鉴。"
         }
       },
       "product_analysis": {
-        "target_problem": "开完会还要发邮件、分任务的人，需要从一长段讨论里找出结论和承诺。",
-        "workflow": "会后查看逐字稿、摘要和待办，追问漏掉的内容，再共享笔记或让 Scribe 起草邮件。",
-        "ai_value": "根据会议笔记回答问题，并按个人风格起草邮件。邮件是否贴合本人措辞，需要看实际样稿。",
-        "differentiation": "若以前要邀请机器人记录会议，现在可以免掉邀请。团队若限制录制，仍可能无法采用。"
+        "target_problem": "数据量大的 OpenSearch 团队需要控制存储开销。以前用 Lucene 存索引，现在可以改存为 Infino 表。",
+        "workflow": "在支持的 OpenSearch 版本装入插件，再用原客户端发起检索或统计查询。",
+        "ai_value": "介绍没提 AI，主要靠更换索引存储、保留现有工具来改善体验。",
+        "differentiation": "保留客户端和仪表盘，可以减少业务改动。但只明确列出两个支持版本，其他版本的团队需先确认能否安装。"
       },
       "technical_analysis": {
-        "disclosed_facts": "支持通过 MCP 向 Claude、ChatGPT 和 Codex 提供会议笔记。",
-        "possible_approach": "如果自己做，可以先经授权采集会议声音并转成文字，再用 AI 提取结论和待办，最后据此起草邮件。",
-        "tradeoffs": "分清讨论和承诺最容易出错，随口建议可能被写成某个人必须完成的任务。",
-        "unknowns": "无需机器人入会时，会议内容从哪里采集？"
+        "disclosed_facts": "索引存为对象存储中的 Infino 表，计算节点不保存持久状态。",
+        "possible_approach": "如果自己做，可以先把索引保存成对象存储中的表，再把原有查询转换为读取这些表的请求。",
+        "tradeoffs": "最难的可能是保持复杂查询的含义一致。否则调用虽然成功，统计结果却可能出错。",
+        "unknowns": "厂商的成本对比是否使用了相同的数据和查询负载？"
       },
       "transferable_insights": [
-        "做客服或项目跟进工具时，可让同一份沟通记录直接生成后续邮件，减少重复整理。"
+        "做数据库替换工具时，可以先兼容原有调用方式，减少业务方必须修改的代码。"
       ],
       "validation_questions": [
-        "在团队常用的会议软件里，不让机器人入会能否完整记录？",
-        "用只有建议、没有承诺的讨论测试，会不会误生成待办？"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "笔记能直接用于跟进邮件，省去重新拼材料；但采集方式不清楚，能否覆盖日常会议仍待确认。"
-    },
-    {
-      "id": "1343388",
-      "name": "SparrowCRM",
-      "name_zh": "SparrowCRM",
-      "tagline_zh": "汇集客户信息，用 AI 辅助客户调研、触达和维护的客户关系管理工具",
-      "description_zh": "客户信息分散在收件箱、笔记、会议和通话中。SparrowCRM 将这些信息汇到一处，让 AI 助手执行从调研到成交的销售任务，销售人员仍负责引导每笔交易。",
-      "intro_zh": "给销售人员用，把分散的客户信息汇到一起，让 AI 助手参与从客户调研到成交的推进。",
-      "url": "https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/SZVY43BH35NF2W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/3dd7cec5-7dbc-49db-8d3a-ad120b7ef48f.jpeg?auto=format",
-      "votes_count": 226,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "信息分散的问题明确，集中查看能省去跨来源查找的麻烦。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "跨来源记录能否归对客户很关键，但实现方式未披露。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "先按客户汇集记录、再让助手使用的做法可以借用。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "销售跟进客户时，以前要从不同来源找背景信息，现在可以集中查看。",
-        "workflow": "把邮件、笔记、会议和通话里的客户信息汇到一处，再围绕这些信息推进交易。介绍没说明具体接入步骤。",
-        "ai_value": "AI 助手执行从客户调研到成交过程中的任务，销售人员仍负责引导交易。",
-        "differentiation": "减少手动拼凑客户背景的工作。已有客户管理系统的团队，可能不愿再搬一次历史记录。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍提到用 AI 智能体（能执行任务的 AI 助手）推进销售，未披露具体实现。",
-        "possible_approach": "如果自己做，可以先收集各处记录并按客户归档，再让 AI 据此整理客户背景、提出下一步动作，对外执行前交给销售确认。",
-        "tradeoffs": "最容易出错的是把记录归给错误客户。同名联系人一旦被合并，AI 可能拿错背景来跟进。",
-        "unknowns": "AI 能直接执行哪些销售动作，哪些必须先由销售确认？"
-      },
-      "transferable_insights": [
-        "做招聘工具时，可以把候选人的邮件和面试笔记汇到同一页，再让 AI 基于这些记录建议下一步。"
-      ],
-      "validation_questions": [
-        "用两位同名客户的记录，检查是否被误归到同一人。",
-        "检查 AI 若要执行对外动作，是否先要求销售确认。"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重不用到处拼客户背景；能否放心用于真实交易，还取决于 AI 会不会未经销售确认就采取行动。"
-    },
-    {
-      "id": "1351100",
-      "name": "Paradev Cloud",
-      "name_zh": "Paradev Cloud",
-      "tagline_zh": "在云端工作区运行你的编码代理",
-      "description_zh": "Paradev Cloud 为每个编程工作区提供一台独立的云端机器，支持并行运行编码代理，合上笔记本后也能继续工作，并可从电脑或手机查看。设置一次代码仓库、环境变量和运行地区后，就能沿用这套环境创建新工作区。",
-      "intro_zh": "给开发者用：在云端运行编码代理（代做编程任务的程序），并从电脑或手机查看任务。",
-      "url": "https://www.producthunt.com/products/superset-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/E7JQDHGL5TAWIW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/fd497c13-b1e9-4232-9c0b-d785fc53f5ac.jpeg?auto=format",
-      "votes_count": 199,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "持续运行和复用配置的用途明确，但费用未说明。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "配置复用涉及具体技术问题，但实现细节未披露。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "保存一次配置供后续任务复用，可借给其他任务工具。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "想并行跑多个编程任务、又不想让笔记本一直开着的开发者会需要它。",
-        "workflow": "先设置代码仓库、环境变量（程序读取的配置值）和运行地区，再沿用这套配置创建工作区、运行代理。之后可从电脑或手机查看。",
-        "ai_value": "介绍没提平台自身的 AI 功能，主要靠把编码代理放到云端运行来改善体验。",
-        "differentiation": "一套配置可重复用来开新工作区，省去重复设置；若团队禁止代码上云，就可能无法使用。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "每个工作区（放代码、跑程序的空间）有自己的云端机器，支持并行运行编码代理。",
-        "possible_approach": "如果自己做，可以先保存代码位置和运行配置，再按配置为新任务开云端机器、运行代理，最后提供查看进度的页面。",
-        "tradeoffs": "难点是把配置正确带入新工作区。漏掉环境变量，代理可能启动失败，用户还得排错。",
-        "unknowns": "云端机器如何计费，介绍没有说明。"
-      },
-      "transferable_insights": [
-        "做批量测试或其他长时间运行的任务工具时，可把常用配置保存下来，让每次新任务直接复用。"
-      ],
-      "validation_questions": [
-        "用同一配置新建两个工作区，检查环境变量是否都正确生效？",
-        "任务运行时合上笔记本，过一段时间从手机查看，它是否仍在继续？"
+        "抽取现有聚合查询，对照替换前后的结果，数值是否一致？",
+        "用同一数据和查询负载运行两套方案，总成本差多少？"
       ],
       "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重任务不依赖笔记本持续开机；但运行费用不明，还无法判断长期使用是否划算。"
+      "overall_reason": "保留原有调用方式最实用；但十分之一成本能否在自己的查询负载下成立，仍需核对。"
     },
     {
-      "id": "1351854",
-      "name": "Gleap 2",
-      "name_zh": "Gleap 2",
-      "tagline_zh": "把用户支持工单变成已合并代码的 AI 助手",
-      "description_zh": "Gleap 2 为软件团队提供客服服务，AI 助手 Kai 可在聊天、邮件、WhatsApp 和电话中答疑。它结合运行记录、操作回放和团队代码排查疑难工单，再把已确认的缺陷转成代码修改提案，交工程师审查。",
-      "intro_zh": "给软件团队用的客服助手，处理多渠道咨询、排查疑难问题，把确认的缺陷转成待审代码改动。",
-      "url": "https://www.producthunt.com/products/gleap?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/535X7VJ3EF67GX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/a61c378e-4812-420a-9dab-65881b070cd3.png?auto=format",
-      "votes_count": 170,
+      "id": "1362899",
+      "name": "Bug Scouts",
+      "name_zh": "Bug Scouts",
+      "tagline_zh": "智能代理绘制每条用户路径，寻找隐藏缺陷",
+      "description_zh": "QA.tech 用一组自动执行任务的智能代理探索网页应用，把页面、流程和操作整理成持续更新的关联地图，并在真实浏览器里优先测试容易出问题的地方。另一组代理负责逐个复现缺陷，编程代理可通过 MCP（让 AI 工具连接外部工具和数据的规范）读取地图和已复现的问题，再修复代码。",
+      "intro_zh": "给网页应用开发和测试团队用，探索页面与操作流程，把复现过的缺陷交给编程代理处理。",
+      "url": "https://www.producthunt.com/products/qa-tech?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SYBVHI2HUVTEVR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/147e01b2-c46d-45f7-b9ff-c759a420b969/75798dc3830035421b04f5546b446570f5bb562eac429f4d68daee1fae2b66b3.png?auto=format",
+      "votes_count": 122,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "服务对象和交付结果清楚，修复准确性仍待验证。"
+          "reason": "从探索网页到交接缺陷的用途清楚，实际覆盖率仍待确认。"
         },
         "technical_insight": {
           "score": 4,
-          "reason": "能否从故障证据找对根因，直接决定代码改动是否有用。"
+          "reason": "如何发现藏在复杂操作流程里的缺陷，是具体的技术问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "从问题调查生成待审改动、保留人工审查的做法可以借用。"
+          "reason": "把发现问题和独立复现分开，可借用于测试和故障排查。"
         }
       },
       "product_analysis": {
-        "target_problem": "软件团队处理疑难工单时，需要把用户描述和实际故障对上，再准备修复方案。",
-        "workflow": "Kai 接收并回答咨询，结合运行记录、回放和代码排查难题；已确认的缺陷会生成修改提案，交工程师审查。",
-        "ai_value": "AI 参与客服答疑、故障调查和代码起草；人工仍负责审查改动。",
-        "differentiation": "可能省去客服向研发转述故障的部分整理工作；团队也可能不愿让客服工具读取代码。"
+        "target_problem": "开发和测试团队要找出漏测路径，还要把缺陷复现清楚，方便交给修复方。",
+        "workflow": "代理探索网页生成地图，系统据此跑浏览器测试。另一组代理复现问题，再供编程代理读取、修复。",
+        "ai_value": "AI 负责探索、选择测试位置和复现问题；修代码交给接入的编程代理。",
+        "differentiation": "地图和缺陷一起交接，可能少些来回解释；已有测试工具的团队未必愿意再接一套。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确提到用运行记录、回放和代码调查问题，并生成代码修改提案。",
-        "possible_approach": "如果自己做，可以先把工单与相关运行记录、回放对应起来，再让 AI 对照代码生成改动，经测试后交人审查。",
-        "tradeoffs": "难点是找准根因。若把报错现象当成原因，改动可能修不到问题，工程师还得重新排查。",
-        "unknowns": "缺陷由谁确认，介绍没有说明。"
+        "disclosed_facts": "用了知识图谱（记录页面和操作关系的地图）、真实浏览器测试、独立复现代理和 MCP。",
+        "possible_approach": "如果自己做，可以先记录每次点击前后的页面状态，连成地图；再挑路径测试，把失败步骤交给另一代理重跑。",
+        "tradeoffs": "探索时可能漏掉特定账号才能进入的页面，后续测试也就碰不到那里的缺陷。",
+        "unknowns": "介绍没说怎样判断哪里更容易出错。"
       },
       "transferable_insights": [
-        "做研发反馈工具时，可让问题调查直接产出待审改动，同时保留人工审查这一步。"
+        "做测试或故障排查工具时，可以把发现问题和独立复现分开，先重跑确认，再交给修复方。"
       ],
       "validation_questions": [
-        "用一个根因已知的故障，检查它能否找到真正原因。",
-        "把它生成的改动放进测试环境，检查原故障是否消失。"
+        "给它一条登录后才能走完的流程，检查地图是否覆盖。",
+        "保持账号和操作条件相同，重跑一个已确认的问题，能否再次复现？"
       ],
       "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "工程师有机会少从零编写修复代码；但标语中的“已合并”，在简介里只落实到提交改动供人审查。"
+      "overall_reason": "最看重地图和复现结果能一起交给修复方；关键疑问是复杂流程会不会在探索时就被漏掉。"
     },
     {
-      "id": "1363371",
-      "name": "Cra",
-      "name_zh": "Cra",
-      "tagline_zh": "具备与 Arc 相同功能的开源（公开源代码）浏览器",
-      "description_zh": "介绍称 Arc 将于 12 月 22 日停止工作，Cra 保留空间、固定标签页、收藏夹、命令栏、Peek、分屏、Little Windows 和 Boosts 等功能。它支持一次导入 Arc 侧边栏，免费、开源，并称适用于所有 Mac。",
-      "intro_zh": "给想从 Arc 换浏览器的 Mac 用户，导入原有侧边栏，延续整理和浏览网页的方式。",
-      "url": "https://www.producthunt.com/products/cra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/UXM4UWDTS467IO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/a143ec11-fb54-444e-8f45-dcb224e15477.png?auto=format",
-      "votes_count": 153,
+      "id": "1364911",
+      "name": "Tonen",
+      "name_zh": "Tonen",
+      "tagline_zh": "直接在网站和原型上添加评论",
+      "description_zh": "Tonen 可在运行中的网站或原型上添加评论，把反馈钉在页面元素上并就地讨论。将 Tonen MCP（让 AI 工具连接外部服务的一种方式）接入 Claude Code 或 Codex 后，编程助手可读取、回复评论并结合页面信息处理修改，用户回网站检查、满意后再解决评论；测试期间免费。",
+      "intro_zh": "给审阅网站和原型的团队，把反馈钉在页面元素上，讨论问题并检查修改。",
+      "url": "https://www.producthunt.com/products/tonen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/Y25K2G6BHBX7VL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/133179d2-0378-4315-ab1a-3ffadaa15206/21861e0d085521d9ce29fc54e3a4d1cbd2918fdee9876d62f14a0ceb5dd01324.png?auto=format",
+      "votes_count": 115,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "用户和迁移需求清楚，但导入效果尚未验证。"
+          "reason": "从提出反馈到检查修改的用途清楚，实际省事程度待确认。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "保留侧边栏的原有归类是具体问题，但实现细节未披露。"
+          "score": 4,
+          "reason": "页面变化后如何让评论仍指向正确元素，是具体难点。"
         },
         "transferability": {
           "score": 4,
-          "reason": "连同用户整理过的结构一起迁移，可借到其他替换型工具。"
+          "reason": "意见绑定具体内容、改后人工确认，可借到其他评审工具。"
         }
       },
       "product_analysis": {
-        "target_problem": "已经在 Arc 里分好空间、固定常用网页的人，换浏览器时可能担心丢掉这些整理结果。",
-        "workflow": "把 Arc 侧边栏一次导入 Cra，再使用空间、固定标签页或分屏等功能。介绍没有给出具体导入步骤。",
-        "ai_value": "介绍没提 AI，主要靠沿用 Arc 的浏览器功能来改善体验。",
-        "differentiation": "一次导入可能省去重建侧边栏的工夫；但同名功能是否用得顺手，会影响老用户是否愿意换。"
+        "target_problem": "产品、设计和开发一起审网页时，需要说清反馈指哪处，也要确认改动是否合意。",
+        "workflow": "在元素上留评论并就地讨论；接入助手处理修改后，回网站检查，满意再将评论标记为已解决。",
+        "ai_value": "编程助手可读取评论、回复，并结合页面信息处理修改。它拿到的不只有一句修改要求，还有相关页面背景。",
+        "differentiation": "可少解释“改哪里”；已有评审工具的团队，可能不愿再维护一处讨论。"
       },
       "technical_analysis": {
-        "disclosed_facts": "Cra 开源、面向 Mac，支持一次导入 Arc 侧边栏。",
-        "possible_approach": "如果自己做，可以先获得用户授权，读取 Arc 侧边栏数据，再把空间、名称和网址对应到新浏览器。",
-        "tradeoffs": "难点可能在于保留原来的归类。若固定网页被放错空间，用户仍得手动整理。",
-        "unknowns": "“适用于所有 Mac”具体覆盖哪些系统版本，介绍没有说明。"
+        "disclosed_facts": "提供 Tonen MCP，可接入 Claude Code 或 Codex。",
+        "possible_approach": "如果自己做，可以先记录评论对应的页面元素，再把评论和元素信息交给助手，最后由人检查改动。",
+        "tradeoffs": "难点是页面变动后仍找对元素；评论若错位，助手可能改错地方。",
+        "unknowns": "助手能读到哪些页面信息，介绍没说明。"
       },
       "transferable_insights": [
-        "做笔记或书签工具时，可以把旧工具的分组一并导入，别只迁移文字和网址，保留用户已经做过的整理。"
+        "做文档或设计稿评审时，可将意见绑到具体内容上，修改后由提意见的人确认解决。"
       ],
       "validation_questions": [
-        "导入后，固定网页是否仍在原来的空间里？",
-        "在自己使用的 macOS 版本上，Cra 能否正常启动？"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重它能搬走用户已经整理过的内容；导入能否保留原有归类，决定这个好处是否成立。"
-    },
-    {
-      "id": "1361565",
-      "name": "Tempo",
-      "name_zh": "Tempo",
-      "tagline_zh": "直接使用实际项目代码的设计画布",
-      "description_zh": "Tempo 是直接使用实际项目代码的设计画布，支持 React、Vue、Svelte 和 Astro 这些网页开发框架，不局限于 HTML/CSS（网页结构和样式代码）。你可以从画布发起 PR（提交代码改动供审查、合并的请求），每次 PR 都有视觉回归测试（对比修改前后的页面外观）；产品称 MCP（让 AI 助手连接外部工具的约定）工具调用不限次数且免费，并提供免费试用。",
-      "intro_zh": "给设计师和前端开发用，在现有项目代码上调整界面，再从画布提交改动供团队审查。",
-      "url": "https://www.producthunt.com/products/tempo-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/ZJEGXP2JRIBQSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/mcp-draft-media/098afafb-8ac0-47f5-a9f8-6b439d9ad42d.jpeg?auto=format",
-      "votes_count": 144,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "在现有代码上设计并提交审查，使用场景和省事点明确。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "有写回代码的具体难点，但没有说明怎样控制改动范围。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "把外观检查放进每次代码提交，可借用于网页编辑工具。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "设计师和前端一起调整现有网页时，需要把界面方案变成可审查的代码，还要检查其他页面有没有受影响。",
-        "workflow": "在画布中使用现有项目代码设计界面，再发起 PR；每个 PR 都有视觉回归测试。",
-        "ai_value": "介绍没提 AI 具体负责什么，主要靠直接使用项目代码和检查页面外观来省事。",
-        "differentiation": "提交代码不用离开画布。团队可能担心画布上的修改会改到哪些代码，不够容易控制。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "支持 React、Vue、Svelte 和 Astro，不只处理 HTML/CSS。",
-        "possible_approach": "如果自己做，可以先用项目代码显示页面，再把画布改动写回对应文件，最后提交 PR 并对比修改前后的截图。",
-        "tradeoffs": "难在把画布改动写回正确的代码位置。若改到多页共用的部分，其他页面也可能意外变样。",
-        "unknowns": "视觉回归测试会覆盖哪些页面，介绍没交代。"
-      },
-      "transferable_insights": [
-        "做网页编辑器时，可让每次代码提交都进行外观检查，避免用户改完后还要记得单独检查。"
-      ],
-      "validation_questions": [
-        "只调整某一页的按钮，检查其他共用代码的页面是否被意外修改。",
-        "故意改动一个非首页的布局，检查这次 PR 的视觉测试是否覆盖它。"
+        "调整页面布局后，评论是否仍指向原来的元素？",
+        "给出一条明确的按钮样式反馈，助手的修改是否符合要求？"
       ],
       "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重每次 PR 都检查外观；若只覆盖少数页面，遗漏的变化仍要人工找。"
+      "overall_reason": "我看重反馈能直接交给编程助手处理；但页面信息包含什么，还不足以判断它能否改准。"
     },
     {
-      "id": "1363736",
-      "name": "Google Lyria 4",
-      "name_zh": "Google Lyria 4",
-      "tagline_zh": "用分轨（单独的人声或乐器音轨）和歌曲方案创作、编辑、重混歌曲",
-      "description_zh": "Lyria 4 是 Google DeepMind 用于共同创作歌曲的音乐模型，先写出段落、每分钟节拍数、乐器和歌词方案，再生成 45 秒至 5 分钟、每秒采样 4.8 万次的音频。用户可从分轨、哼唱旋律或风格片段起步，编辑段落或乐器、替换分轨，并在六种语言间翻译歌词；目前可在 Flow Music、Gemini API（让其他软件调用模型的接口）和 AI Studio 使用，曲目带有 SynthID（标记生成内容的水印）。",
-      "intro_zh": "给歌曲创作者用，从哼唱或已有音轨开始做歌，再按段落或乐器修改生成结果。",
-      "url": "https://www.producthunt.com/products/google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/CF6E2QUA2LQPYW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/24945b50-2973-4295-8851-5cc62612a7b5.png?auto=format",
-      "votes_count": 143,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "从素材起步和局部修改的用途清楚，实际可控程度待验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "局部重做如何保持整首歌连贯，是具体的技术难题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "先列结构方案再生成内容，可以借给长内容创作工具。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "适合手里已有旋律素材、想补成歌曲的人。麻烦在于既要组织整首歌，又要能继续调整其中一小段。",
-        "workflow": "提供哼唱、分轨或风格片段，模型先写歌曲方案再生成音频，之后可编辑某段或替换分轨。",
-        "ai_value": "AI 生成实际音乐，也处理局部修改和六种语言间的歌词翻译。",
-        "differentiation": "修改目标可以缩小到某段或某件乐器；若调整仍不够精细，创作者可能继续依赖原有制作软件。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍给出的音频规格为 45 秒至 5 分钟、48kHz，曲目带有 SynthID 标记。",
-        "possible_approach": "如果自己做，可以先列出段落、速度和乐器方案，再分段生成音频；修改时带上前后片段作参照，最后替换目标段落。",
-        "tradeoffs": "最难的是让新段落接上原曲。节奏或音色接不上，用户就得反复重做，甚至手工修补接缝。",
-        "unknowns": "歌曲方案能否由用户直接修改，介绍没有说明。"
-      },
-      "transferable_insights": [
-        "做长文生成工具时，可以借用先列方案的顺序，再加入让用户修改段落结构的步骤，确认后才生成全文。"
-      ],
-      "validation_questions": [
-        "只改中间一段，前后衔接是否仍然自然？",
-        "生成前，用户能否直接修改歌曲方案中的段落安排？"
-      ],
-      "category": "设计创意",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "先列方案便于讨论创作方向；最影响判断的是，局部修改能否保住已经满意的其他部分。"
-    },
-    {
-      "id": "1351244",
-      "name": "Sunflower",
-      "name_zh": "Sunflower",
-      "tagline_zh": "一个安静、为你服务的收件箱",
-      "description_zh": "Sunflower 是一款主打安静、智能和隐私的收件箱，希望减少邮件分拣和清空收件箱的负担，让用户保留控制权。经过两年测试，它现已在 App Store 上线。",
-      "intro_zh": "给想少被邮件打扰的人使用的收件箱，用来查看邮件，目标是减少分拣负担。",
-      "url": "https://www.producthunt.com/products/sunflower-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/K2DHW5OAQKPS5G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/883e09c5-aae1-4e4b-9450-6c50d948a871.png?auto=format",
-      "votes_count": 179,
+      "id": "1365295",
+      "name": "Gemini Decision 2",
+      "name_zh": "Gemini Decision 2",
+      "tagline_zh": "主打更快的多格式判断，称在 AA 决策指数中并列第一",
+      "description_zh": "Gemini Decision 2 是 Google 最新的判断模型，可根据文字、图片、音频、视频和 PDF，一次回答是非题、选择题或按评分标准判断的问题，标称延迟为 120—170 毫秒。Google 称其增强了 256K 上下文（模型一次能参考的内容容量）及多种格式判断能力，在 Artificial Analysis 决策指数中并列第一、较 Decision 1 高 13 分，目前可在 Google AI Studio 使用。",
+      "intro_zh": "给需要筛选或审核材料的团队，读取不同格式的内容，再按指定问题或评分标准作出判断。",
+      "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/5YJODH3SWE723P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/aa198ee7-21fa-462c-8d5e-5a7977b05075/2b5b1a95dad225fc2b7ca5d984bcdb0acb74ade64589aa1c6613f1f7c9864cb0.png?auto=format",
+      "votes_count": 141,
       "scores": {
         "product_value": {
           "score": 3,
-          "reason": "少分拣、少打扰的诉求明确，具体省事方式尚不清楚。"
+          "reason": "判断任务清楚，但实际省时和准确率仍缺证据。"
         },
         "technical_insight": {
-          "score": null,
-          "reason": "没有披露具体功能或技术方案，无法判断技术特点。"
+          "score": 3,
+          "reason": "多种格式中的细节漏判是具体问题，介绍未给出应对方法。"
         },
         "transferability": {
-          "score": 3,
-          "reason": "不把清零当目标的思路可借用，具体效果还需验证。"
+          "score": 4,
+          "reason": "固定选项和评分标准可以借到审核、分流场景。"
         }
       },
       "product_analysis": {
-        "target_problem": "邮件多、又想自己决定先看什么的人，可能需要它。它瞄准的是反复分拣、追求收件箱清零带来的负担。",
-        "workflow": "用户可从 App Store 获取应用。如何接入邮箱，以及之后怎样查看和处理邮件，介绍没有给出步骤。",
-        "ai_value": "介绍没提 AI；减少打扰靠哪些具体功能，资料也没展开，不能把“智能”直接理解为自动处理邮件。",
-        "differentiation": "它想省掉的是分拣精力，具体省了哪一步还不清楚。若重要邮件不易找到，用户可能不愿换用。"
+        "target_problem": "有资料筛选需求的团队，可能要把同一套规则反复用于文件、图片和录音。逐项读懂材料、再对照标准，是其中费精力的部分。",
+        "workflow": "可在 Google AI Studio 使用。围绕材料提出是非题、选择题或评分问题，取得模型回答。",
+        "ai_value": "AI 负责理解材料并按规则作判断；使用者负责提供问题、选项或评分标准。",
+        "differentiation": "对目前按格式分开处理材料的团队，同一模型可能减少工具切换；是否换用，主要还看漏判能否接受。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先让用户选出需要及时查看的发件人，再把其他邮件集中放到稍后查看区，并保留查看全部邮件的入口。",
-        "tradeoffs": "上述做法难在判断紧急程度：普通发件人也可能发来急件，分错组就可能耽误回复。",
-        "unknowns": "“私密”是否意味着邮件内容不上传到 Sunflower 的服务器？介绍没说明。"
+        "disclosed_facts": "介绍明确提到多种格式输入、256K 上下文，以及一次作答。",
+        "possible_approach": "如果自己做，可以先准备规则和带正确答案的样例，再把材料与规则交给支持相应格式的模型，用样例核对漏判。",
+        "tradeoffs": "关键细节可能藏在一小段音视频中。模型若漏看或漏听，就可能把本该拦下的内容判成通过。",
+        "unknowns": "标称 120—170 毫秒是否包含材料上传和处理时间？"
       },
       "transferable_insights": [
-        "做通知中心时，可以借用它减少清零负担的思路：先突出要处理的事项，别只用未读数催用户逐条清空。"
+        "做内容审核时，把“这段内容怎么样”改成固定选项，再写清每项判定标准，方便结果接入已有处理步骤。"
       ],
       "validation_questions": [
-        "用一封需要及时回复的测试邮件，检查能否及时注意到它。",
-        "查看隐私政策，确认邮件内容是否会上传到 Sunflower 的服务器。"
+        "用人工判过的音视频样例测试，漏判比例有多高？",
+        "用实际大小的文件计时，从提交到收到答案总共多久？"
       ],
-      "category": "效率工具",
-      "overall_suggestion": "信息不足",
-      "overall_reason": "少分拣只有在不漏急件时才有价值；现有介绍不足以判断它能否同时做到这两点。"
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "固定选项可能让后续分流更简单；但延迟的测量条件不明，不能据此估算用户实际等待时间。"
     }
   ]
 }
