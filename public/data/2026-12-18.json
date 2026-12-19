@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-18",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-19T21:14:06+08:00",
+  "generation_error": false,
+  "products": [
+    {
+      "id": "1355591",
+      "name": "Agentcall",
+      "name_zh": "Agentcall",
+      "tagline_zh": "让你的 AI 智能体加入会议，用 90 多种语言交流",
+      "description_zh": "介绍称，Agentcall 能让 AI 智能体（能按指令执行任务的 AI 程序）作为参会者加入 Google Meet、Zoom 和 Teams，利用已有背景信息，以 90 多种语言实时听取并回应，也能共享屏幕、演示和聊天。它可作为扩展功能安装到 Claude Code、Codex、Cursor 或 Gemini CLI，也可接入自己的产品，用于销售通话、产品演示、客户支持和面试。",
+      "intro_zh": "给开发销售或客服 AI 的团队用，让已有助手进入线上会议，参与对话和演示。",
+      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/17a22c67-c949-4a78-b565-2306a6ef576b.jpeg?auto=format",
+      "votes_count": 394,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用团队和参会场景清楚，现场效果尚未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "实时交流中的接话与停话，是具体且重要的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "让已有助手进入用户常用软件，是可借用的做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "做销售或客服 AI 的团队，想让已有助手直接参与客户会议，麻烦在于还要把助手接进会议软件。",
+        "workflow": "把它安装到支持的 AI 工具，或接入自己的产品，再让助手以参会者身份入会。",
+        "ai_value": "AI 用已有背景参与现场问答，还能做演示和文字聊天。",
+        "differentiation": "沿用已有助手，可能减少重复交代背景；但团队可能担心它在客户面前抢话。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称支持 90 多种语言的实时听取和回应，没说具体用什么语音技术。",
+        "possible_approach": "如果自己做，可以先让程序入会收音，把语音转成文字，再把问题和已有背景交给 AI，最后把回答转成声音送回会议。",
+        "tradeoffs": "最难是判断何时该说、何时该停；用户插话后若仍继续播音，双方就会互相盖住。",
+        "unknowns": "原助手的哪些背景信息能带进会议，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做已有 AI 助手的扩展时，可以让它进入用户常用的协作软件，并继续使用原有背景，减少切换工具后的重复说明。"
+      ],
+      "validation_questions": [
+        "在 AI 发言时打断它，检查它是否及时停止说话。",
+        "给原助手一条测试背景，检查入会后能否正确引用。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最有用的是不用为会议重新准备一套助手背景；能否应对多人插话，最影响它在客户会议中的可用性。"
+    },
+    {
+      "id": "1368533",
+      "name": "Revolte 2.0",
+      "name_zh": "Revolte 2.0",
+      "tagline_zh": "持续运转的软件工厂，由你批准发布。",
+      "description_zh": "Revolte 2.0 接手反复推迟的框架升级、安全修复、偶发失败的测试，以及等待提交代码审查的需求，AI 执行程序基于你的代码和规范工作，并在指定节点停下来等待审批。你可以使用现成流程、不写代码修改流程，并为每步选择 AI 模型；有免费方案，无需信用卡，首次输入任务也不必连接项目代码库。",
+      "intro_zh": "面向维护任务积压的开发团队，用 AI 处理升级和修复，并在指定节点停下来等待人工审批。",
+      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/JRWSE26L5I6KEJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/14342b73-b968-45ba-a250-d760038e3f9c.png?auto=format",
+      "votes_count": 387,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "任务和使用者明确，实际能省多少人工仍待验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "提出了按规范执行和中途审批的问题，但实现细节很少。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把人工确认做成可配置的暂停步骤，可用于其他自动执行工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发团队有些升级、修复和测试维护工作，总被推到下一轮计划。需求写好了，也可能迟迟等不到可审查的代码。",
+        "workflow": "选现成流程，不写代码调整步骤，再为每步选模型。提交任务后，在自己指定的节点审批。",
+        "ai_value": "AI 基于项目代码和团队规范执行开发任务，目标是减少人工逐项修改代码的时间。",
+        "differentiation": "现成流程减少从零设计步骤的工作；但若审查生成代码仍很费时，团队可能不愿换用。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "由 AI 执行程序处理任务，支持逐步选模型、免写代码改流程和指定审批节点。",
+        "possible_approach": "如果自己做，可以先拆出修改、检查等步骤，再提供代码和规范让模型执行；遇到审批点就保存进度，等待确认。",
+        "tradeoffs": "最难的是让改动真正遵守项目规范。漏掉约束时，代码即使能运行，也可能要人工重写。",
+        "unknowns": "首次不接项目代码库能得到什么结果，介绍没说。"
+      },
+      "transferable_insights": [
+        "做会自动修改文件的工具时，让用户把高风险步骤设为人工批准后才能继续，不必一次放开所有操作。"
+      ],
+      "validation_questions": [
+        "交一个有明确规范的小修复任务，检查生成的改动是否遵守规范。",
+        "设一个审批点，检查未批准时任务是否确实停住。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重执行过程中仍能保留人工放行权；但审核与返工会不会吃掉省下的时间，现有介绍无法回答。"
+    },
+    {
+      "id": "1367462",
+      "name": "Inflow AI",
+      "name_zh": "Inflow AI",
+      "tagline_zh": "把 AI 带到每个文本框，生成结合工作背景的内容",
+      "description_zh": "Inflow AI 根据电脑上的工作背景辅助沟通，声称在任意应用的文本框按一个键，就能生成包含合适人名、日期和细节的回复，省去翻查聊天、文档和旧会议记录。它还提供 notch chat 工作问答、会前简报和会议笔记，支持 Mac 和 Windows，并允许 Claude 和 ChatGPT 通过 MCP（让 AI 工具连接外部信息的规范）使用这些背景信息。",
+      "intro_zh": "给经常跨应用处理工作消息的人，在文本框调用工作背景，辅助写回复和准备会议。",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/4321d540-8f2a-476a-b458-2ca8fbf3cdd9.jpeg?auto=format",
+      "votes_count": 337,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "回复前查资料的麻烦很明确，实际准确性仍需验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "工作资料更新后如何避免引用旧信息，是具体的技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把资料调用放到输入位置，可借给其他沟通工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "跨应用回工作消息的人，以前可能要翻聊天、文档和会议记录；现在可以在输入处调用工作背景。",
+        "workflow": "在应用文本框按一个键生成回复；也可在 notch chat 问工作问题，或让它做会前简报和会议笔记。",
+        "ai_value": "AI 根据工作背景组织回复，产品声称能带入正确的人名、日期和细节。",
+        "differentiation": "把背景信息送到光标位置，减少查资料时的来回切换；读取范围不清可能让用户不愿接入。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持 Mac 和 Windows，可经 MCP 向 Claude、ChatGPT 提供工作背景。",
+        "possible_approach": "如果自己做，可以先整理用户授权的资料，再按当前输入查找相关片段，让 AI 写好回复后送回文本框。",
+        "tradeoffs": "难点是识别资料是否过期。若会议改期后还引用旧日期，用户可能发出错误回复。",
+        "unknowns": "它具体能读取哪些工作资料，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做内部沟通工具时，可在回复框旁提供“调用项目资料”，让用户边写边查背景。"
+      ],
+      "validation_questions": [
+        "会议日期更新后再请求回复，它会使用新日期还是旧日期？",
+        "能否把资料读取范围限制在指定项目？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重它能把背景交给已有的 Claude 或 ChatGPT；能否限定资料范围，会影响我是否愿意接入。"
+    },
+    {
+      "id": "1362167",
+      "name": "Wandeo",
+      "name_zh": "Wandeo",
+      "tagline_zh": "负责产品视频全程制作的 AI 导演",
+      "description_zh": "Wandeo 可读取网站、GitHub 上的项目代码或文档，规划叙事并录制真实产品操作，也能剪辑你提供的录像。成片带旁白和音乐，支持对口型配音和翻译字幕；可免费开始，产品方称基于 GPT-6.3 Astra 构建。",
+      "intro_zh": "给需要制作产品演示的团队用，读取产品资料或接收现有录像，制作带旁白和音乐的视频。",
+      "url": "https://www.producthunt.com/products/wandeo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SYGNFWAGWY7OV5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/96c155b0-9f65-40d5-8e5c-51dbcff4add0.jpeg?auto=format",
+      "votes_count": 295,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "受众和输入输出清楚，自动录制能否稳定省工仍待确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "把资料中的功能变成正确的实际操作，是影响成片可用性的具体难题。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "先从资料规划演示的顺序可以借鉴，但返工收益尚未验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "产品团队做功能演示时，除了讲清功能，还要准备操作画面、旁白和字幕。",
+        "workflow": "提供网站、GitHub 上的项目代码或文档，由它规划内容并录制操作；也可提交已有录像，剪辑后拿到成片。",
+        "ai_value": "AI 会从产品资料规划视频叙事，承担一部分脚本准备工作，而不只处理已有录像。",
+        "differentiation": "资料整理、录制和剪辑可以交给同一工具。已有制作流程的团队，可能担心成片细节不好改。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "产品方称基于 GPT-6.3 Astra，支持对口型配音和翻译字幕。",
+        "possible_approach": "如果自己做，可以先让 AI 从资料列出演示步骤，再让程序按步骤操作界面并录屏，最后合成旁白、音乐和字幕。",
+        "tradeoffs": "最难的是把资料里的功能对应到当前界面；点错入口，就可能录错内容，让用户返工。",
+        "unknowns": "录错某一步后，能否只修改并重做那一段？"
+      },
+      "transferable_insights": [
+        "做教程工具时，可以先从用户文档整理演示步骤，让用户确认后再录制，减少录完才发现讲错的返工。"
+      ],
+      "validation_questions": [
+        "提供一份当前版本的产品文档，检查它能否录到指定功能的完整操作。",
+        "提供带产品术语的录像，检查翻译字幕是否准确表达术语含义。"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最看重它能从产品资料接着做实际操作演示；但出错后能否局部修正，会直接影响最终省下多少工。"
+    },
+    {
+      "id": "1366854",
+      "name": "OpenQodex",
+      "name_zh": "OpenQodex",
+      "tagline_zh": "用已有的 AI 订阅做代码审查，源码公开",
+      "description_zh": "OpenQodex 是源码公开的 AI 代码审查工具，允许自选、切换模型，并使用现有 ChatGPT 或 Claude 订阅，或自带模型密钥（调用模型服务的凭证）。介绍举例称，可以在 Claude Code 写完代码后，经 Codex 接入 GPT-6.3 Astra，在上传前检查改动及受其影响的其他代码并建议修复；它可免费在本地运行，也提供 GitHub 和 GitLab.com 在线审查。",
+      "intro_zh": "给想在上传代码前再查一遍的开发者，用自选 AI 模型检查代码，找出潜在问题。",
+      "url": "https://www.producthunt.com/products/openqodex?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/ETGILR22XWA5GE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/be567044-27cd-42ff-b7c4-9dfc4db01878/9e7ff9741bd4a40b3f29aa5f736ee93b55680a1790bfad03d8f5a63b05edf8c1.png?auto=format",
+      "votes_count": 278,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用场景明确，但能否发现有用的问题仍需验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "跨文件检查有具体难点，但实现方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把编写与复查的模型选择分开，是可借用的设计。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者上传代码前，需要判断这次改动会不会影响其他调用它的代码。只看修改过的文件，可能发现不了这些问题。",
+        "workflow": "写完代码后，选择模型做审查，查看风险和修复建议；也可在 GitHub、GitLab.com 使用在线审查。",
+        "ai_value": "AI 判断改动可能引发哪些故障，也检查依赖这些改动的其他代码，并建议修复。",
+        "differentiation": "切换审查模型不必改变工作方式；但多一次审查若等待太久，可能打断提交节奏。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "源码公开，支持自选模型、本地运行及 GitHub、GitLab.com 在线审查。",
+        "possible_approach": "如果自己做，可以先收集改动及调用它的代码，再交给所选模型检查，按文件位置展示问题和修改建议。",
+        "tradeoffs": "难在找全受影响的代码。漏掉调用方，就可能放过会引发故障的改动。",
+        "unknowns": "“本地免费”是否包含模型使用费用，介绍没说。"
+      },
+      "transferable_insights": [
+        "做 AI 编程工具时，可让用户单独更换复查模型，不必连编写工具一起换。"
+      ],
+      "validation_questions": [
+        "准备一处会让其他文件中的调用代码出错的改动，它能否指出问题？",
+        "用现有订阅完成一次本地审查，是否产生额外模型费用？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "复用现有订阅是明确的便利；能否发现修改文件之外的真实故障，是最影响我判断的疑问。"
+    },
+    {
+      "id": "1368016",
+      "name": "Snap by Brila",
+      "name_zh": "Snap by Brila",
+      "tagline_zh": "用一段介绍生意的视频生成网站",
+      "description_zh": "用手机拍摄店铺、工作室或咖啡馆，口述业务、营业时间和联系方式，介绍称 OpenAI 的“GPT-6.3 Astra”会理解画面与声音，用你的表述生成单页网站。它支持口述修改，并可免费发布到 brila.ai；介绍还称，抖动视频的截图也能经放大、修饰、去模糊、降噪和线条校正后使用，生成的静态页面加载快，可供 Google、ChatGPT 和其他 AI 搜索抓取与收录。",
+      "intro_zh": "给店铺、工作室和咖啡馆经营者用，拍视频并口述店铺信息，生成可发布的单页网站。",
+      "url": "https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/Y745ODASLN2FEI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/4f1808a8-382f-48d1-832e-27646fcf9ab4/7cd23cd409a0a55d55d1b5b48be1c12c2b7c35ca02792b248fa02a57e5965433.png?auto=format",
+      "votes_count": 256,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "用户、输入和发布结果清楚，生成质量仍需确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "口述转网页的信息准确性是具体问题，但处理细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "用现场拍摄收集建站素材，适合缺少现成资料的小商家。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "小店想让顾客在线查看业务、营业时间和联系方式，又不想分别准备文案和照片。",
+        "workflow": "用手机拍店并介绍业务，生成单页网站后可口述修改，再免费发布到 brila.ai。",
+        "ai_value": "AI 理解画面与口述，按商家的表述生成页面。视频截图还会被加工成配图。",
+        "differentiation": "一次拍摄同时提供文字和图片素材。已有官网的店主可能不愿换到 brila.ai 地址。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称使用 OpenAI 的“GPT-6.3 Astra”，并输出静态网页（内容预先生成的页面）；该型号未经核验。",
+        "possible_approach": "如果自己做，可以先把口述转成文字、挑出视频截图，再填进网页模板。发布前让店主核对电话和营业时间。",
+        "tradeoffs": "最怕把口述中的数字听错。电话号码或营业时间一错，顾客就可能联系不上或白跑。",
+        "unknowns": "免费发布是否有长期使用限制？"
+      },
+      "transferable_insights": [
+        "给餐饮商家收集上架资料时，可让店主拍店并口述，再把营业时间和联系方式整理出来供确认。"
+      ],
+      "validation_questions": [
+        "拍一段包含电话和营业时间的视频，检查生成页面的数字是否准确。",
+        "口述修改一句介绍，检查页面是否只改指定内容。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重一次拍摄就能提供建站素材；但可被搜索抓取不等于保证收录，搜索曝光还不能算已兑现的收益。"
+    },
+    {
+      "id": "1341255",
+      "name": "Hintora",
+      "name_zh": "Hintora",
+      "tagline_zh": "与能看见你屏幕的 AI 视频通话",
+      "description_zh": "Hintora 通过屏幕上的实时视频通话，逐步讲解应用操作，提供长篇文字和视频教程之外的学习方式。它用可视化步骤板和可交互的立体模型呈现答案，用于入门引导、培训、讲解和学习，可在 Mac 和 Windows 上免费试用。",
+      "intro_zh": "给正在学用软件的人，让能看见屏幕的 AI 在视频通话中讲解操作，并展示步骤。",
+      "url": "https://www.producthunt.com/products/hintora?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CKNAO6Q5M7GE26?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/fe4cbc35-6b30-4402-9d93-2f2a274e4de1.gif?auto=format",
+      "votes_count": 226,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "学习场景和要省的麻烦清楚，但指引的实际准确性待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "看屏幕并逐步指引有具体难题，但介绍未解释如何处理界面变化。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把操作讲解拆成步骤板，可借用于软件的新手教学。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "学用陌生软件时，以前可能要对照文字或长教程找步骤，现在可以让 AI 看着屏幕讲解。",
+        "workflow": "在 Mac 或 Windows 上与 Hintora 实时视频通话，跟着讲解操作，查看步骤板或可交互的立体模型。",
+        "ai_value": "AI 负责结合屏幕内容讲解当前操作；介绍没说它会替用户点击。",
+        "differentiation": "想省的是对照教程找位置的工夫；工作屏幕含敏感信息时，用户可能不愿让 AI 查看。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍提到屏幕查看、实时视频通话、可视化步骤板和可交互的立体模型。",
+        "possible_approach": "如果自己做，可以先经用户授权获取屏幕画面，让 AI 判断当前页面和下一步，再用语音与步骤板讲解。",
+        "tradeoffs": "难点是让指引跟上当前界面；页面换了还按旧画面讲，用户就可能点错位置。",
+        "unknowns": "屏幕内容是否会被保存，介绍没说。"
+      },
+      "transferable_insights": [
+        "做软件新手引导时，可把讲解拆成步骤卡，让用户一次只处理一个动作。"
+      ],
+      "validation_questions": [
+        "切换到软件的另一页面后，指引是否随之更新？",
+        "查看隐私说明，能否确认屏幕内容是否会被保存？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重的是对着当前界面解释下一步；但指引能否跟上页面变化，会决定它能否替代一部分教程。"
+    },
+    {
+      "id": "1319351",
+      "name": "Copostr",
+      "name_zh": "Copostr",
+      "tagline_zh": "一次 AI 访谈，为一批内容排期",
+      "description_zh": "Copostr 面向做内容费时、觉得 AI 生成视频不够真实的创始人，通过访谈录下回答，并称可在交谈时同步剪辑。它称使用 GPT-6.3 Astra 和 GPT Live，结合热门模板，把对话做成可发布的社交视频，无需写脚本或自行剪辑。",
+      "intro_zh": "给想持续发社交视频的创始人用，通过访谈录下本人回答，再整理成可发布的内容。",
+      "url": "https://www.producthunt.com/products/copostr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/LPDUAT3FI4CX47?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/4abfc260-d043-47a2-ac48-bb78bb06c7b5.jpeg?auto=format",
+      "votes_count": 208,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "创始人制作内容的困难明确，但成片质量尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "边录边剪有具体难题，实际处理方法尚未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "先提问再加工回答，可以借到其他口述内容工具中。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "想持续发社交视频的创始人，既要腾出制作时间，也可能不满意 AI 生成视频的真实感。",
+        "workflow": "回答访谈问题，工具录下回答。它称会边聊边剪，并用热门模板产出待发布的视频。",
+        "ai_value": "AI 用来组织访谈和处理视频，内容素材仍由用户亲口提供。",
+        "differentiation": "用回答问题代替从零起稿；但模板若不合品牌语气，可能仍得重做。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍声称使用 GPT-6.3 Astra 和 GPT Live，并支持在录制时剪辑视频。",
+        "possible_approach": "如果自己做，可以先录下问答，把语音转成文字，再按完整观点挑片段、套模板；想边聊边剪，就按录制进度分段处理。",
+        "tradeoffs": "最难的是在话没说完时判断哪里能剪。若截掉限定条件，意思可能变样，用户仍得逐条复核。",
+        "unknowns": "标语提到排期，但未说明是否能直接定时发布到社交平台。"
+      },
+      "transferable_insights": [
+        "做专家访谈或客户案例工具时，可以先用问题收集真实回答，再生成草稿，减少用户面对空白页的负担。"
+      ],
+      "validation_questions": [
+        "录一段带“只有……才……”的回答，检查成片是否保留限制条件。",
+        "尝试安排一次定时发布，检查视频是否在目标平台真正发出。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "用口述起稿有机会省掉准备脚本的时间；但“排期”是否包括自动发布，资料没讲清。"
+    },
+    {
+      "id": "1344974",
+      "name": "Swytchcode Agent Policies",
+      "name_zh": "Swytchcode Agent Policies",
+      "tagline_zh": "控制 AI 程序如何访问和调用 API（软件调用外部服务的接口）",
+      "description_zh": "让 AI 程序访问 API，同时约束其操作范围。可以设置支出上限、调用频率和每次调用的规则，高风险调用先经 Slack 或 Telegram 批准；策略用普通英语写在技能文件里，可从 Claude Code 或 Cursor 开始使用。",
+      "intro_zh": "供用 AI 调用外部服务的开发者使用，设置调用限制，并在高风险操作前请人批准。",
+      "url": "https://www.producthunt.com/products/swytchcode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7TXXEIYKGP62KO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/cc849c37-628d-4982-8422-88f8d8639305.png?auto=format",
+      "votes_count": 203,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "限额与审批对应明确风险，但实际拦截效果尚未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "文字规则如何变成执行前的强制检查，是具体技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按风险触发人工确认，可用于其他自动执行工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "让 AI 调用外部服务的开发者，需要防止它花费超额，或短时间发出太多请求。",
+        "workflow": "在技能文件里用普通英语写规则，从 Claude Code 或 Cursor 开始使用。高风险调用先经 Slack 或 Telegram 批准。",
+        "ai_value": "AI 是调用服务的执行者；这款工具管它能做什么，介绍没说用 AI 审核请求。",
+        "differentiation": "相比直接开放调用，可以先划定操作边界；但等待人工审批，可能打断自动执行的任务。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "策略保存在普通英语编写的技能文件中。",
+        "possible_approach": "如果自己做，可以先把文字规则整理成可检查的条件，再在发出请求前检查限额；需审批的请求先暂停，获批后放行。",
+        "tradeoffs": "最难的是让所有调用都经过检查。若只靠 AI 自觉遵守文件，限额可能挡不住实际支出。",
+        "unknowns": "介绍没说具体支持哪些外部服务。"
+      },
+      "transferable_insights": [
+        "做自动执行任务的工具时，可以只把需要人判断的操作暂停送审，减少逐步确认。"
+      ],
+      "validation_questions": [
+        "设一个很低的支出上限，检查超过上限的请求是否被拦住。",
+        "发起一项需审批的测试操作，不批准，检查外部服务是否仍会执行。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "可取的是把人工确认放到操作发生前；我最关心限制是否由程序强制执行，而非仅供 AI 阅读。"
+    },
+    {
+      "id": "1342425",
+      "name": "Dex Orchestration",
+      "name_zh": "Dex Orchestration",
+      "tagline_zh": "以智能体的速度，将数据分析部署到生产环境",
+      "description_zh": "Dex 让你和智能体编排数据分析流程。它支持自行部署，可管理所选数据平台上的资产，并完全开源。",
+      "intro_zh": "给数据团队用，让人和智能体（代人执行任务的软件）安排分析任务，管理数据平台上的资源。",
+      "url": "https://www.producthunt.com/products/dex-by-exmergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/PALLKZRNTPJNV4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/61817d02-eef0-4abe-bd47-7b08097e1d8e.png?auto=format",
+      "votes_count": 217,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "用途明确，但能省多少配置和维护工作尚不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "任务失败后如何处理后续依赖值得关注，实际机制未披露。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "自行部署的做法可借鉴，但需要团队有维护能力。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "数据团队把分析任务用于正式业务时，需要安排任务的先后关系，也要管理平台里的资源。任务多了，这两件事可能变得繁琐。",
+        "workflow": "用户自行部署 Dex，再编排分析流程、管理所选平台上的资产。介绍没给出具体配置和运行步骤。",
+        "ai_value": "智能体被列为流程编排的使用方。介绍没说明产品自身是否内置 AI，也没说明哪些步骤能自动完成。",
+        "differentiation": "它把流程编排和平台资源管理放在一起，可能减少来回操作。但自行部署也意味着维护工作，缺少运维人手的团队可能不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持自行部署、完全开源，并管理所选数据平台上的资产。",
+        "possible_approach": "如果自己做，可以先记录各个分析任务的先后关系，再连接数据平台按顺序执行，并保存每一步的结果。",
+        "tradeoffs": "最容易出错的是前置任务失败后，后续任务仍继续执行。这样可能产出不完整的分析结果，却被用户当成正常结果。",
+        "unknowns": "介绍没有列出具体支持哪些数据平台。"
+      },
+      "transferable_insights": [
+        "做面向企业数据的工具时，可以提供自行部署选项，让运行环境留在客户侧；前提是客户有人负责维护。"
+      ],
+      "validation_questions": [
+        "接入团队现用的数据平台，检查能否管理需要的资源。",
+        "让一个前置任务失败，检查依赖它的任务是否停止执行。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "我更看重它能在所选数据平台上直接管理资源；但支持范围未列出，未必适配团队现有环境。"
+    }
+  ]
+}
