@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-23",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-24T23:28:25+08:00",
+  "generation_error": true,
+  "products": [
+    {
+      "id": "1376114",
+      "name": "Playyy",
+      "name_zh": "Playyy",
+      "tagline_zh": "在一个 AI 画布上创建可编辑的设计、演示文稿和网站",
+      "description_zh": "Playyy 面向营销人员，定位为无需设计师也能制作设计的创意 AI 工具；它可生成帖子、产品图片、幻灯片、文档和网站，并让它们保持成套风格。每个设计以可编辑图层打开，可修改文字、照片和形状，粘贴网站可套用品牌元素，导入 PDF、Word、PowerPoint 或 Excel 后也能编辑和导出。",
+      "intro_zh": "给营销人员用：输入一次需求，生成统一风格的帖子、产品图、演示文稿、文档和网站，并继续编辑图层。",
+      "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format",
+      "votes_count": 284,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标用户、输出物和可编辑特性都说得清楚，但实际节省多少工作仍未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "可编辑图层和多格式导入带来明确难点，但具体实现和稳定性没有说明。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "统一生成一组素材并保留逐层编辑入口的做法清楚，适用边界仍要看导入质量。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "营销人员要为同一活动制作帖子、产品图、幻灯片、文档和网站，还要保持品牌样式一致。没有设计师时，逐项制作和修改更费事。",
+        "workflow": "输入一次需求生成一组素材；粘贴网站应用 logo、颜色和字体；也可上传 PDF、Word、PowerPoint 或 Excel。打开结果后改文字、图片、形状，或圈选局部下指令，再导出。",
+        "ai_value": "介绍称它是创意 AI：按一次请求生成多种设计，并按指令修改圈选区域。没有说明使用哪种模型或具体实现。",
+        "differentiation": "它把多种素材放在一套风格里，并保留可编辑图层，少了成图后重做的麻烦。阻力可能是团队已有工具和模板，迁移后仍要重新检查排版。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术，只明确支持多种设计输出、可编辑图层、品牌元素套用和办公文件导入。",
+        "possible_approach": "如果自己做，可以先把文件拆成文字、图片和表格，再生成带位置关系的可编辑图层；同时读取网站品牌元素作为统一样式，最后接上局部修改和导出。",
+        "tradeoffs": "最容易出错的是把复杂文件还原成可编辑图层。文字、表格或位置一旦识别错，用户就要手动重排。",
+        "unknowns": "介绍没说明复杂文件导入后能否保留原排版。"
+      },
+      "transferable_insights": [
+        "做营销内容产品时，可让一次需求产出一组统一风格的素材，并保留逐层修改入口。",
+        "做文件转换工具时，可优先保留文字、图片和形状的独立编辑能力，方便反复改稿。"
+      ],
+      "validation_questions": [
+        "用同一品牌的一句需求生成帖子、幻灯片和网站，检查 logo、颜色、字体是否一致。",
+        "上传含表格和复杂排版的 PDF 或 PPT，改动文字后导出，检查图层是否可编辑、排版是否走样。"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最大好处是一次生成并继续修改一组营销素材；关键疑问是复杂文件能否稳定转成可编辑图层。"
+    },
+    {
+      "id": "1355655",
+      "name": "RunEvr Collaborative Boards",
+      "name_zh": "RunEvr Collaborative Boards",
+      "tagline_zh": "用于通话、审阅和协作的交互式看板",
+      "description_zh": "看板用于共同审阅图片、视频、文字、三维模型等内容，支持板内通话和同步观看视频；产品称，分享后无需额外设置即可开始协作。通过 MCP（让 AI 工具连接外部应用的协议），可以把 Claude、ChatGPT 或其他 AI 中的想法和视觉内容带到看板。",
+      "intro_zh": "给需要共同审阅素材的团队用，在同一看板里查看图片、视频或三维模型，边通话边讨论。",
+      "url": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/RPX4GNXN566CZQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/bae935dd-618b-4027-a0a3-45ab8b278550/3e1e73dfef1a19d5f857f52d80539be3e42bd21b1b45542a2fb6b43ce022ce29.png?auto=format",
+      "votes_count": 188,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "评审场景和减少工具切换的好处清楚，实际参与门槛待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "视频同步有具体技术难点，但介绍没有说明处理方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把通话入口放在讨论对象旁，可借用于教学和审稿工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "远程审片、设计评审的团队，需要对着同一份素材讨论。各自播放视频时，讨论可能跟不上彼此的进度。",
+        "workflow": "分享看板后，参与者在板内查看素材并进入通话；评审视频时，可以同步观看。",
+        "ai_value": "AI 提供的想法和视觉内容可以进入团队讨论。介绍没有提到看板会自动分析素材或总结评审。",
+        "differentiation": "把通话和素材放在一处，省去切换工具；但团队若已习惯现有会议工具，可能不愿另换讨论入口。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到通过 MCP 连接 Claude、ChatGPT 等 AI 工具。",
+        "possible_approach": "如果自己做，可以先做共享素材看板并接入通话，再把播放、暂停和跳转操作传给其他参与者。",
+        "tradeoffs": "难点是网络有延迟时仍能对齐视频进度。否则一人已经看到下一镜头，双方可能把意见对应到不同画面。",
+        "unknowns": "“无需设置”是否仍要求外部参与者注册账号？"
+      },
+      "transferable_insights": [
+        "做在线批改工具时，可以把通话入口放在作业旁，让师生对着同一份内容讨论。"
+      ],
+      "validation_questions": [
+        "两人同步看视频，一人暂停或拖动进度，另一端能否保持对齐？",
+        "邀请未注册的外部协作者，对方能否不注册就参与评审？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "同步看片有望减少反复报时间点；如果网络波动时仍要手动对齐，省事程度就会打折。"
+    },
+    {
+      "id": "1376100",
+      "name": "Claude 3D Builds",
+      "name_zh": "Claude 3D Builds（Claude 三维建模工具）",
+      "tagline_zh": "描述一个物体，得到可打印的三维模型",
+      "description_zh": "告诉 Claude 你想做什么，或提供照片、草图、CAD 文件，它会生成三维模型；你还可以聊天修改，查看运动模拟，并获得可能弯曲或断裂位置的初步估算。模型可导出为 STL、3MF 或 STEP；不需要 CAD 经验，目前处于 Claude Pro、Max 和 Ultra 的测试阶段。",
+      "intro_zh": "适合不熟悉 CAD、想把文字、照片或草图变成三维模型并导出打印的人。",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/RAGX3WEZ5SXMJ5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/70579a4c-cdcb-4981-860d-320d905ef607/73cc2809f81cd6b9207c0faded8dbf5b6607a1899aaf1bd6081ac04af2b63dc5.png?auto=format",
+      "votes_count": 163,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "输入、修改、模拟和导出流程明确，但实际建模与打印效果未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "涉及几何生成和受力预估，但未说明输入条件、准确度和实现方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "多种输入到对话修改再到标准格式导出的流程有借鉴价值。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "想把想法、照片、草图或 CAD 文件变成三维文件的人会需要它。不熟 CAD 时，建模、修改和整理输出格式都麻烦。",
+        "workflow": "先描述物体或提供照片、草图、CAD 文件，再生成模型；通过聊天修改，查看运动模拟和弯折/断裂位置的初步估算，最后导出 STL、3MF 或 STEP。",
+        "ai_value": "介绍没提 AI 的具体实现，主要描述的是用对话生成和修改模型，再配合模拟与格式导出。",
+        "differentiation": "它把建模、聊天修改、模拟和导出放在一起；最可能的阻力是已有 CAD 用户不确定生成模型的尺寸和结构是否可靠。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到支持文字、照片、草图和 CAD 文件输入，可聊天修改、模拟运动、估算弯折或断裂位置，并导出 STL、3MF、STEP。",
+        "possible_approach": "如果自己做，可以先把文字、图像或 CAD 信息转成几何约束（尺寸、形状和连接规则），再生成模型；然后用运动和受力计算检查，最后导出目标格式。",
+        "tradeoffs": "最容易出错的是把照片或文字准确变成尺寸；尺寸一错，打印件可能装不上，弯折或断裂估算也会失真。",
+        "unknowns": "介绍没说仿真需要哪些材料、受力条件，也没给出尺寸精度或估算误差范围。"
+      },
+      "transferable_insights": [
+        "做需要生成文件的产品时，可借鉴“多种输入→对话修改→标准格式导出”的短流程，让用户逐步修正结果。"
+      ],
+      "validation_questions": [
+        "给一个尺寸明确的零件，检查导出文件的尺寸是否一致。",
+        "用材料和受力条件已知的零件，对照模拟的弯折或断裂位置。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "好处是降低从想法到三维文件的建模门槛；最大疑问是输出尺寸与结构判断的可靠程度。"
+    },
+    {
+      "id": "1377353",
+      "name": "Things MCP",
+      "name_zh": "Things MCP",
+      "tagline_zh": "让 AI 助手帮你整理 Things 里的待办事项",
+      "description_zh": "Things MCP 让 ChatGPT、Claude 等助手操作 Things 中的待办。Mac 端可以整理收件箱、调整日期和搭建项目；云端可以从外部添加待办，但不能读取已有内容。",
+      "intro_zh": "给用 Things 管任务的人，让 AI 帮忙整理、改期或批量建立项目和待办。",
+      "url": "https://www.producthunt.com/products/things?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/QSN3IEJP4LRNVX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/a629a817-b8ae-461c-ba0b-be363682a618/ccc3397afe7d0fd1168cb80212f5b8d3395c48f160254f71443121de35758e24.png?auto=format",
+      "votes_count": 119,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用场景和能省掉的手工整理动作很清楚，但实际准确性没有材料支持。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "本地可读写、云端只能新增的权限边界很具体，直接影响产品怎么设计。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把高权限操作留在本地、远程入口限制成只新增，是可以借鉴的权限设计。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用 Things 管很多待办或项目的人，会遇到收件箱堆积、逐条改日期、手工拆项目这些重复操作。以前要自己逐项整理，现在可以让 AI 按要求处理。",
+        "workflow": "先在 Things 中开启相关功能。Mac 上可让 ChatGPT 或 Claude 整理 Inbox、调整待办日期或创建完整项目；通过云端时，ChatGPT、Claude 或 Grok 只能新增待办，不能读取已有任务。",
+        "ai_value": "AI 负责理解用户的自然语言要求，并把它变成整理、改期或新增待办等动作。介绍没有说明 AI 如何判断分类和日期。",
+        "differentiation": "省掉的是逐条打开 Things、修改和录入任务的操作。最可能阻碍切换的是权限顾虑：助手一旦能读取和修改现有任务，用户会在意它是否会误改。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "官方支持 MCP，即让 AI 助手与 Things 连接的方式；Mac 端可操作已有任务，云端服务器只能新增，且功能默认关闭，Things 3.26 处于公开测试阶段。",
+        "possible_approach": "如果自己做，可以先把待办软件允许的动作做成一组明确工具，例如新增、改日期、移动到项目；再让 AI 根据用户的话选择工具。远程使用时，可以只开放新增这类低风险动作。",
+        "tradeoffs": "最容易出错的是把自然语言理解成错误操作，例如把“下周再做”改成错误日期。用户看到的后果就是已有任务被错误调整，而且批量操作会放大影响。",
+        "unknowns": "介绍没有说明执行修改前是否会展示预览、要求确认，或提供方便的撤销方式。"
+      },
+      "transferable_insights": [
+        "做能修改用户数据的 AI 产品时，可以按风险拆权限：本地允许读取和修改，远程入口只开放新增等更受限的动作。",
+        "面对批量整理场景，可以把原本逐项点击的操作变成一句自然语言指令，但最好配合确认或撤销机制。"
+      ],
+      "validation_questions": [
+        "我会先让它批量调整一组带有模糊日期表达的待办，检查日期理解错时能否及时发现并撤销。",
+        "我会从云端助手尝试查询已有任务，确认它确实只能新增，不能读取原有内容。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最具体的好处是能把整理 Inbox、改日期和搭项目从逐项操作变成一次指令；最影响判断的是批量修改出错后有没有清楚的确认和撤销保护。"
+    },
+    {
+      "id": "1378161",
+      "name": "Lelu",
+      "name_zh": "Lelu",
+      "tagline_zh": "为 Claude Code、Codex 和 AI 智能体提供操作防护",
+      "description_zh": "Lelu 是开源授权引擎，在 AI 智能体执行前检查操作，支持人工批准和操作日志，用于拦住 Claude Code 删除用户主目录之类的危险命令。新增的 lelu-mcp 可作为本地 MCP（让 AI 连接外部工具的协议）服务器运行，也可放在任意 MCP 服务器前做代理，让风险调用等待确认，批准仅覆盖展示过的准确参数。",
+      "intro_zh": "给使用 AI 编程助手的开发者，在工具调用执行前检查风险，并把危险操作交给人确认。",
+      "url": "https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/IAZ4BUUXVAB7PB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/5f523409-c92e-4ef5-bfe1-4acc73d4f136/3b40ead58f645b3fbbd0014e9cbf4409727ac9b60111cf40dd7ec3537271f335.png?auto=format",
+      "votes_count": 100,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "执行前拦截误操作的用途清楚，实际覆盖范围待确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "批准的参数必须与实际执行相同，是明确且影响安全的实现难点。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按准确参数批准的做法，可用于其他代用户执行操作的工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者让 AI 助手执行命令时，可能碰上误删文件等操作，需要在执行前拦住。",
+        "workflow": "本地运行 lelu-mcp，或放到现有 MCP 服务器前做代理；风险调用等待人工批准，操作留有日志。",
+        "ai_value": "AI 是被约束的执行方。Lelu 检查操作并等待批准，介绍没说它是否用 AI 判断风险。",
+        "differentiation": "相比事后查日志，它把人工确认提前到执行前；但确认若太频繁，可能打断开发工作。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是开源授权引擎，支持本地 MCP 服务和代理模式，批准仅覆盖展示过的准确参数。",
+        "possible_approach": "如果自己做，可以先拦截调用并展示参数，再把批准绑定到这组参数；执行前核对，参数变了就重新申请。",
+        "tradeoffs": "难在让实际执行参数与批准时完全一致；一旦错配，可能误操作用户没同意的目录。",
+        "unknowns": "介绍没说能否拦住绕开 MCP、直接运行的命令。"
+      },
+      "transferable_insights": [
+        "做能修改文件的 AI 助手时，可让批准只对展示过的参数有效，参数一变就要求重新确认。"
+      ],
+      "validation_questions": [
+        "在测试目录中，批准后修改路径参数，原批准是否会失效？",
+        "让助手直接运行一条不经 MCP 的无害命令，能否触发检查？"
+      ],
+      "category": "安全隐私",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重批准范围被限制在已展示的参数，避免用户同意的内容与实际执行不符；但它能覆盖哪些执行入口还不清楚。"
+    },
+    {
+      "id": "1375024",
+      "name": "Mistral 5",
+      "name_zh": "Mistral 5",
+      "tagline_zh": "面向多步任务自动执行和编程工作的开放权重前沿模型",
+      "description_zh": "Mistral AI 推出与 NVIDIA 合作开发的 NemoChonks 系列，包含 Mistral 5 Nano 和 Flash，并称两款模型能以更小规模和更低成本提供前沿水平的表现。厂商还称，它们擅长网络防御，拒绝恶意任务的比率领先行业，运行 AI 任务的性价比突出，目前已按其所称的灵活开放权重许可提供预览。",
+      "intro_zh": "给开发任务助手和编程工具的团队用，提供 Nano、Flash 两款模型预览，供接入产品前评估。",
+      "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/NH72Y3JJNMJAMS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/dea20146-99e6-41cf-98cc-ecee28e89b76.jpeg?auto=format",
+      "votes_count": 240,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "开发团队的资源压力明确，但成本和任务效果缺少对照数据。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "小模型如何保住复杂任务能力值得关注，但介绍没给实现细节。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "结合任务质量和资源用量选模型的方法可借用，实际收益待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发团队想把模型接进编程或多步任务助手，同时控制运行资源和费用。",
+        "workflow": "目前可按许可获取预览。介绍没给具体部署或接入步骤，无法还原完整使用流程。",
+        "ai_value": "AI 用于处理编程和网络防御任务；能否独立调用工具完成操作，介绍没说。",
+        "differentiation": "它主打以更小规模降低成本，但没有给对照数据。团队可能不愿切换，是担心已有任务的效果下降。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "两款模型与 NVIDIA 合作开发，并开放权重（可获取训练后的模型参数）。",
+        "possible_approach": "如果自己做，可以先让较强模型示范编程任务，再用示例训练小模型，最后用未参与训练的题目测试代码。",
+        "tradeoffs": "用示例训练小模型时，复杂约束可能学不全，结果是代码能运行，却没完成用户要求。",
+        "unknowns": "开放权重许可是否允许按团队预期的方式商用？"
+      },
+      "transferable_insights": [
+        "做编程助手时，可以同时测任务通过率和运行资源用量，避免只因模型小就认定更划算。"
+      ],
+      "validation_questions": [
+        "用现有项目的固定测试题跑两款模型，生成代码的测试通过率是多少？",
+        "在计划使用的机器上，完成同一批任务的实际运行成本是多少？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "我看重可获取权重带来的部署选择；但没有硬件与测试条件，无法判断“低成本”是否适用于自己的任务。"
+    },
+    {
+      "id": "1377568",
+      "name": "Devin for iPhone and iPad",
+      "name_zh": "Devin for iPhone and iPad",
+      "tagline_zh": "用手机启动、指导并合并编程代理的工作",
+      "description_zh": "Devin 是 Cognition 的 AI 软件工程师；新的 iPhone 和 iPad 应用支持用文字或语音启动会话，在 Devin 需要你时发送通知，并让你在应用内审阅和合并代码合并申请（pull request）。每个会话运行在独立的云电脑上，关闭应用后仍会继续工作；应用可免费下载，Devin 方案在应用内付费。",
+      "intro_zh": "适合需要随时跟进代码任务的开发者：用手机发起会话，收到提醒后审阅并合并代码变更。",
+      "url": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/X6MI6TNTMBUZOS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/8d87419e-27e8-4cbb-a356-c8be18ca9ed7/2751826bb4c14e43e94f9f2d1ef6544c1544e5d5871c6a298b629d12c92f14bd.png?auto=format",
+      "votes_count": 134,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "目标用户、移动端流程和后台继续运行的好处都写清了，但实际代码质量与适用范围没有数据。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "云电脑和移动通知指出了实现关键，但没有说明状态同步、权限或代理执行细节。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "后台任务加按需提醒的流程可借鉴，但适用边界和实际效果仍待验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "它面向需要让编程代理处理代码任务、但经常离开电脑的开发者。任务启动、等待人工回应、审阅并合并代码都可能要求回到开发环境；资料没有说明用户原来具体怎么完成这些事。",
+        "workflow": "用户在 iPhone 或 iPad 上输入文字或说话，启动会话。会话在独立云电脑上继续运行；需要用户时应用发通知，用户再回到应用审阅并合并 pull request（代码合并申请）。",
+        "ai_value": "AI 在会话中负责编程代理工作，用户用文字或语音给它任务，等它需要人时再介入并审核结果。介绍没有说明它使用什么模型，也没有给出代码质量或速度数据。",
+        "differentiation": "对需要一直在电脑前操作的流程，它可能省去守候和回到电脑处理提醒的麻烦。最可能的换用阻力是手机屏幕是否能完整呈现复杂代码差异和冲突，资料没有说明。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到 iPhone/iPad 应用、可输入或语音启动会话、每个会话运行在独立云电脑上，并支持通知及应用内审阅、合并 pull request。",
+        "possible_approach": "如果自己做，可以先把每个代码任务放进独立的远程开发环境，再让手机端发送文字或语音指令；随后保存会话状态，在需要人工决定时推送通知，最后把代码差异和结果放进应用供用户审阅。",
+        "tradeoffs": "最容易出错的是手机端与云会话的状态同步。若应用没有准确显示代理是在等待、完成还是失败，用户可能错过介入时机，也无法放心审阅和合并。",
+        "unknowns": "介绍没有说明应用内是否提供足够完整的变更审阅信息，无法判断用户能否安全合并代码。"
+      },
+      "transferable_insights": [
+        "你做需要人工审核的后台自动化产品时，可以让任务在远程环境继续运行，只在需要用户决定时推送通知，并把批准动作放在同一入口。"
+      ],
+      "validation_questions": [
+        "拿一个无风险的小仓库，检查后台会话在等待、完成和失败时能否准确通知。",
+        "让它生成一次小改动，检查应用能否显示完整变更和必要提示，再决定能否放心合并。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "最直接的好处是不用一直守着电脑也能跟进代码代理任务；但手机端能否完整、可靠地审阅和合并代码，资料没有回答。"
+    },
+    {
+      "id": "1368467",
+      "name": "YoLearn Live Tutor",
+      "name_zh": "YoLearn Live Tutor",
+      "tagline_zh": "能对话、画图并结合课本讲解的实时 AI 导师",
+      "description_zh": "学生可以与按学科设置的实时 AI 导师面对面交流，导师会在画布上边画边解释，并以印度 NCERT 教材为依据，面向 CBSE 六至十二年级，支持 22 种印度语言。学生可选主题或提问，通过对话学习并使用 AI 工具练习；产品称它会记住用户。",
+      "intro_zh": "面向学习 CBSE 六至十二年级课程的学生，用对话、画布讲解和练习理解教材主题。",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/OSIYGLNV7EY3PZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/560d07e2-c349-44a0-a9b9-9ebeb784a5cf.jpeg?auto=format",
+      "votes_count": 131,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "目标年级、教材和交互方式清楚，但学习效果没有材料验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "教材依据与画布讲解带来内容对齐问题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "对话配合图示是具体做法，但适用效果仍需验证。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "CBSE 六至十二年级学生学习教材主题时，可能需要把疑问、口头解释和图示结合起来。资料没有说明他们原本采用哪种办法。",
+        "workflow": "学生选择主题或提出问题，与对应学科的 AI 导师对话；导师边解释边在画布上示意，学生还可以使用 AI 工具练习。",
+        "ai_value": "AI 导师按学科与学生对话、讲解并配合画布示意；介绍还提到 AI 工具练习和记住用户，但没有说明记忆哪些内容。",
+        "differentiation": "它把教材范围、对话讲解和画布示意放在同一学习场景里，可能少在讲解与图示间来回切换。若学生看不到回答对应的教材出处，仍可能需要自己核对。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍称产品提供按学科设置的实时 AI 导师，可在画布上画图讲解；内容依据 NCERT 教材，覆盖 CBSE 六至十二年级和 22 种印度语言，并提供 AI 练习及记忆用户功能。",
+        "possible_approach": "如果自己做，可以先把课本按章节拆成便于查找的小段，再按学生问题找到相关内容，让导师据此解释并配上画布示意。练习题也可围绕同一章节生成。这是实现思路，非官方方案。",
+        "tradeoffs": "最容易出错的是找到不相关的课本内容；解释和图示就可能讲偏，学生会被误导，还得回书里核对。",
+        "unknowns": "“记住你”具体保存哪些学习信息、用户能否查看或删除，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做面向教材的学习产品时，可把对话讲解和画布示意放在同一轮答疑里，适合需要图形解释的概念。"
+      ],
+      "validation_questions": [
+        "让学生问一个课本内的问题，检查回答能否对应到正确章节，并核对关键知识点。",
+        "用两种支持的印度语言问同一个问题，检查回答意思和画布示意是否一致。"
+      ],
+      "category": "教育学习",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "课本范围内对话讲解并画图，能把疑问变成具体示意；但教材出处是否可见、回答是否准确仍未说明。"
+    },
+    {
+      "id": "1376837",
+      "name": "Speechless",
+      "name_zh": "Speechless",
+      "tagline_zh": "Mac 无声听写",
+      "description_zh": "让你把完整上下文交给 Codex，而不让整个办公室听见。对着 Mac 摄像头无声说出提示词，Speechless 读取唇部动作并输入文字；麦克风关闭，英语听写可在 macOS 14 或更高版本的 Apple 芯片 Mac 上离线运行。",
+      "intro_zh": "给在办公室用 Codex 的 Mac 用户：对着摄像头无声说提示词，把想法转成文字。",
+      "url": "https://www.producthunt.com/products/speechless-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CX67ZVHHVTD6DK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/4f039a66-af8a-47bf-bee8-a81dd0ba43ec/32a90df60d2f7ea6a189da73618ad30a6845585f1962f760ceb1d7abe384ad99.gif?auto=format",
+      "votes_count": 128,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "明确解决办公室里不便开口输入 Codex 提示词的问题，但没有识别效果数据。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "无声读唇的难点明确，但资料没有给出识别率或技术细节。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "静音输入和明确标注设备范围可借鉴，实际适用性仍取决于识别准确度。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "在办公室用 Codex、又不方便让周围听见提示词的人会需要它。想口述 bug 时，可能得找更私密的地方。",
+        "workflow": "在兼容的 Mac 上对着摄像头无声说英语提示词；Speechless 读唇后输入文字，麦克风保持关闭，过程可离线。资料未说明如何启动或文字具体输入到哪里。",
+        "ai_value": "介绍没提 AI；它用 Mac 摄像头读唇并把英语转成文字，Codex 是使用场景。",
+        "differentiation": "相比开口听写，它省去发声并让麦克风保持关闭；最可能的换用阻力是读错代码词汇后还得修正。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确说它通过 Mac 摄像头读唇、关闭麦克风，并支持 Apple 芯片 Mac 上 macOS 14 或更高版本的英语离线听写。",
+        "possible_approach": "如果自己做，可以先从摄像头画面提取连续的嘴部动作，再结合英语词句上下文还原文字，最后输入 Codex。口型本身可能对应多个发音，需要上下文帮忙判断。",
+        "tradeoffs": "最难的是从口型分辨相似发音；如果把函数名或技术词认错，用户就得检查并重改提示词。",
+        "unknowns": "介绍没有给出无声读唇的准确率，尤其不清楚代码标识符容易误识到什么程度。"
+      },
+      "transferable_insights": [
+        "做办公输入工具时，可以把无声输入设为明确模式，并标出支持的语言、系统和设备；适合不便开口且设备符合要求的场景。"
+      ],
+      "validation_questions": [
+        "让用户无声输入一段含函数名和缩写的 Codex 提示词，检查转写是否需要大量修正。",
+        "在兼容 Mac 上检查文字能否直接进入 Codex 输入位置，还是需要用户手动复制。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "它让用户在共享办公室里无声输入 Codex 提示词；但代码词汇的识别准确度仍不清楚。"
+    },
+    {
+      "id": "1371279",
+      "name": "Muse Glimmer 1.5",
+      "name_zh": "Muse Glimmer 1.5",
+      "tagline_zh": "Open-weight 30B AI for local coding and agents",
+      "description_zh": "Meta’s Muse Glimmer 1.5 is a 30B multimodal model for coding and agentic workflows on local hardware. It adds video input, a 1M-token context window and more efficient reasoning with fewer tool calls. Download the weights and run it offline on a Mac or PC with a single consumer GPU.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/56U24FOWDA75FF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/18d2ea25-0300-4627-9560-8ad875fe6108.png?auto=format",
+      "votes_count": 97,
+      "scores": {
+        "product_value": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "technical_insight": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "分析生成失败"
+        }
+      },
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "'NoneType' object has no attribute 'strip'"
+    }
+  ]
+}
