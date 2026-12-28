@@ -1,490 +1,448 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-12-27T22:46:07+08:00",
-  "generation_error": false,
+  "generated_at": "2026-12-29T02:00:52+08:00",
+  "generation_error": true,
   "products": [
     {
-      "id": "1382296",
-      "name": "Google Flow Agent",
-      "name_zh": "Google Flow Agent",
-      "tagline_zh": "一次对话，制作带配音和音乐的 60 秒视频",
-      "description_zh": "Google Flow 的新助手能在一次对话中规划、生成、评分和剪辑最长 60 秒的多镜头视频，列出镜头清单、撰写旁白并配音、用 Lyria 制作配乐，还能让标志和文字动起来。它支持替换镜头或修改标题而不重做整片，并以 16:9、9:16 或 1:1 导出；目前在桌面网页向 Google AI Ultra 订阅用户开放抢先体验，计划于 2027 年初扩大开放范围。",
-      "intro_zh": "给制作短视频的内容团队，用对话生成带旁白和配乐的成片，再指定修改镜头或标题。",
-      "url": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/SZLKGLG27G25TI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/7d1fd6b7-06bb-41fa-8ddd-34c70f9e398a/db84c18a529032e33732aa36f332fc74139d6c7d1f7db2bce0b88d5ef77fd34c.png?auto=format",
-      "votes_count": 238,
+      "id": "1343153",
+      "name": "Product Hunt Wrapped 2026",
+      "name_zh": "Product Hunt Wrapped 2026",
+      "tagline_zh": "把你在 Product Hunt 上作为创作者的一年，讲成一个故事",
+      "description_zh": "这是一份面向创作者的年度回顾，把产品发布、票数和排名整理成故事，最后给出一个创作者画像。2026 版改用 Product Hunt 账号登录，无须粘贴令牌（用于授权的一段字符），支持手机使用、按所选年份统计并与 2025 年对比，还加入画像稀有度、画像与去年的变化、细分领域与发布节奏、好友对比、2026 年创作者排行榜，以及分享到 X、LinkedIn 和 Threads 的功能。",
+      "intro_zh": "给在 Product Hunt 发布产品的创作者用，把发布、票数和排名整理成可分享的年度故事。",
+      "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format",
+      "votes_count": 246,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "制作和修改的需求清楚，但成片质量尚未验证。"
+          "reason": "年度回顾的用途清楚，登录方式也有明确改进，但统计准确性尚未验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "局部修改涉及旁白与画面的配合，但实现方式未披露。"
+          "reason": "跨年数据如何归属是具体问题，但介绍没有交代统计规则。"
         },
         "transferability": {
           "score": 4,
-          "reason": "只改指定部分并保留其余内容，可借到演示文稿生成工具中。"
+          "reason": "年度对比可借给有历史记录的产品，适用条件也比较清楚。"
         }
       },
       "product_analysis": {
-        "target_problem": "做一分钟内的多镜头视频，需要统筹镜头、旁白和配乐，修改一处也可能影响其他部分。",
-        "workflow": "在桌面网页的对话中提出需求，生成视频后指定换镜头或改标题，再按横屏、竖屏或方形导出。",
-        "ai_value": "AI 负责安排镜头、生成内容、评分和剪辑，也负责写旁白和配音。",
-        "differentiation": "局部修改不用重做整片；但目前需 Google AI Ultra 订阅，偶尔做视频的人可能不愿为此付费。"
+        "target_problem": "创作者想复盘一年或对外展示成果时，需要把零散的发布记录整理成一份回顾。",
+        "workflow": "用 Product Hunt 账号登录，选择年份，查看年度故事，再与好友比较或分享到社交平台。",
+        "ai_value": "介绍没提 AI，主要靠数据汇总、年度对比和创作者画像改善回顾体验。",
+        "differentiation": "以前要粘贴令牌，现在可以用账号登录，少了一步手动操作。不过，仅为一份回顾而授权账号，可能让部分人犹豫。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确提到用 Lyria 生成配乐。",
-        "possible_approach": "如果自己做，可以先把脚本拆成镜头，分别保存画面、旁白和配乐，再按时间拼合；修改时只重做受影响的部分。",
-        "tradeoffs": "难点是换镜头后仍让旁白对上画面。若镜头时长变了却没调整旁白，用户还得检查整片。",
-        "unknowns": "生成内容能否用于商业发布，介绍没有说明。"
+        "disclosed_facts": "使用 Product Hunt 账号登录，支持手机使用和按指定年份统计。",
+        "possible_approach": "如果自己做，可以先接入账号登录并读取获准的数据，再按年份汇总发布、票数和排名，最后按固定规则生成画像与回顾页。",
+        "tradeoffs": "年份筛选最容易出错。若发布时间和投票时间混着算，跨年产品的结果就可能失真。",
+        "unknowns": "画像的稀有度以哪些创作者为统计范围？"
       },
       "transferable_insights": [
-        "做演示文稿生成工具时，可让用户只改一页并保留其他页面，减少全篇重做。"
+        "做学习或运动记录产品时，可以把今年和去年并排展示；前提是两年的数据按同一规则统计。"
       ],
       "validation_questions": [
-        "替换一个时长不同的镜头后，旁白还能对准画面吗？",
-        "导出内容的授权条款是否允许商业发布？"
-      ],
-      "category": "设计创意",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "最看重局部修改有望减少返工；但换镜头后能否保留其余内容并保持旁白与画面对应，还需验证。"
-    },
-    {
-      "id": "1377989",
-      "name": "Second Brain for AI 4.2",
-      "name_zh": "Second Brain for AI 4.2",
-      "tagline_zh": "供 Claude、ChatGPT 和 Cursor 共用的开源记忆",
-      "description_zh": "Second Brain 让 Claude、ChatGPT、Cursor 和 GitHub Copilot 共用一份记忆，免费并开放源代码，运行在你自己的 Cloudflare 云服务账户中，而非第三方软件服务中。4.2 版新增在聊天里浏览记忆，并为每次修改提供撤销功能。",
-      "intro_zh": "给同时使用多个 AI 助手的人，把常用背景存成共享记忆，在聊天里查看已存内容。",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/VWDY7NMFHU7SXK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/4e36db3b-cec2-4dc3-8120-5735c789fd25.png?auto=format",
-      "votes_count": 219,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "跨工具复用背景的用途清楚，接入门槛尚未说明。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "多个助手修改同一份记忆后如何撤销，是具体的实现难题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "在聊天中展示已存资料，可借用于需要长期记忆的助手。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "在聊天助手和编程助手之间切换时，用户可能需要反复交代同一份项目背景。",
-        "workflow": "在自己的 Cloudflare 账户中运行，让支持的助手共用记忆。使用时可在聊天里浏览记忆，也能撤销修改。",
-        "ai_value": "这里的作用是给不同 AI 复用已存信息，介绍没说会自动整理记忆。",
-        "differentiation": "可以少在工具之间搬运背景；但在自有账户中运行，可能增加配置负担。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "源代码公开，运行在用户自己的 Cloudflare 账户中。",
-        "possible_approach": "如果自己做，可以先让几个助手读写同一份记录，再保存每次修改前的内容，供查看和撤销。",
-        "tradeoffs": "撤销旧修改时，若覆盖了另一个助手后写的内容，用户就可能丢掉新信息。",
-        "unknowns": "免费是否也包含 Cloudflare 的运行费用？"
-      },
-      "transferable_insights": [
-        "做需要长期记忆的助手时，可把已存资料展示在聊天里，让用户及时发现过时内容。"
-      ],
-      "validation_questions": [
-        "在一个助手写入测试背景，另一个助手能否读到同一条？",
-        "两个助手先后修改同一条记忆，撤销较早修改会不会覆盖较新内容？"
+        "找一个跨年仍有投票的产品，核对年度回顾中的票数归属。",
+        "查看画像稀有度是否说明了比较人群。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重能在聊天里核对已存内容；若每次都要手动写入记忆，省下的操作可能有限。"
+      "overall_reason": "我看重它把年度回顾和历史对比放在一起；最影响判断的是票数按哪种时间归属，介绍没交代。"
     },
     {
-      "id": "1375472",
-      "name": "GPT-6.2 Cyber",
-      "name_zh": "GPT-6.2 Cyber",
-      "tagline_zh": "用于漏洞利用、补丁和二进制文件分析的 OpenAI 安全模型",
-      "description_zh": "介绍称，GPT-6.2 Cyber 是 OpenAI 用于寻找漏洞利用方式、修补缺陷并攻击测试自身补丁的安全模型，也支持无源代码固件（设备内运行的软件）的二进制逆向（从程序文件分析其行为）。访问需通过 Daybreak 申请：该模型仅面向 Daybreak Red 选定客户，介绍称拒答更少的 Astra 和 Sol 则面向范围更广的 Daybreak Blue 群体，价格未公布。",
-      "intro_zh": "给软件和设备安全工程师，用模型找漏洞、修补缺陷，并检查补丁是否还有安全问题。",
-      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/OQ4MRAAXGSUIWQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/ae3b2e37-7592-4f57-a8d5-503339729ea3.png?auto=format",
-      "votes_count": 183,
+      "id": "1383495",
+      "name": "T3 Code v0.1.18",
+      "name_zh": "T3 Code v0.1.18",
+      "tagline_zh": "用一个开源应用集中运行编程助手",
+      "description_zh": "T3 Code 可在同一应用中运行 Claude Code、Codex、OpenCode、Grok Build 等编程助手，沿用已有订阅，并支持在电脑上发起对话、到手机上批准下一步。v0.1.18 新增内置 GitHub Copilot、T3 Code Wrapped 2026、用于遮蔽密钥的 /secret 命令，以及 Windows 和 Linux 托盘模式（在系统托盘中运行，测试版）；软件免费，采用 MIT 开源许可。",
+      "intro_zh": "给使用多种 AI 编程助手的开发者，集中处理开发任务，并在手机上批准下一步操作。",
+      "url": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/3ac9ccba-d50a-4a86-8802-1352c93e0630/8090caf96df9bfec364ff481fb8d0352ace1778fe01f0231b8be38f9590cf4dd.png?auto=format",
+      "votes_count": 231,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "修补和复测的需求清楚，实际能省多少工作尚未说明。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "模型自检可能重复误判，是影响补丁可信度的具体问题。"
-        },
-        "transferability": {
-          "score": 3,
-          "reason": "修补后再验证的做法可复用，但验证方式没有披露。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "软件和设备安全团队查出漏洞后，还要修补并复测。麻烦在于补丁写出来，不等于风险已经消失。",
-        "workflow": "通过 Daybreak 申请访问。介绍列出找漏洞、修补、攻击测试补丁三类工作，未交代具体操作。",
-        "ai_value": "AI 被用于漏洞分析、修补和复测，能独立完成到哪一步没有说明。",
-        "differentiation": "如果三类工作能连续进行，可能减少交接。受限开放则让未获资格的团队无法直接使用。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍称支持二进制逆向，包括没有源代码的固件。",
-        "possible_approach": "如果自己做，可以先让模型读取代码或程序分析结果，再提出补丁，并在隔离环境运行验证测试。",
-        "tradeoffs": "模型检查自己的补丁时，可能重复原先的误判，把仍有问题的修补当成成功。",
-        "unknowns": "没有源代码时，修补结果以什么形式交付？"
-      },
-      "transferable_insights": [
-        "做自动改代码的工具时，让每次修改附带可重复运行的检查，别只输出“已修好”。"
-      ],
-      "validation_questions": [
-        "用团队自有的已知缺陷样例，独立测试能否确认补丁有效？",
-        "对修补版本运行原有功能测试，正常功能是否受损？"
-      ],
-      "category": "安全隐私",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重修补后继续检查；能否提供模型自检之外的有效证据，最影响判断。"
-    },
-    {
-      "id": "1379261",
-      "name": "Loglane",
-      "name_zh": "Loglane",
-      "tagline_zh": "免费开源，帮你和编程助手查看程序运行情况",
-      "description_zh": "你的编程助手可以查询所有日志（程序运行记录）、调用轨迹（请求经过的环节）和指标（错误率等数值），找出故障并检查修复是否生效。你可以把 Loglane 部署在自己的 Cloudflare 账户下，也可以交给产品方托管。",
-      "intro_zh": "给使用编程助手的开发者，让助手查询程序运行信息，定位故障并检查修复结果。",
-      "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/RNEQ26IRLMFZSD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/01dd27ae-cdf9-47d4-843f-c933f407387f/e1317ca749bcdf34677673f2f16d229de3f9e5006706289a1cc9d3dcbcd8b7d9.webp?auto=format",
-      "votes_count": 151,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "排障与修复检查的用途明确，实际准确性仍待试用。"
+          "reason": "多助手管理和移动端批准的用途清楚，但常用功能是否完整覆盖仍待确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "修复验证有具体技术问题，但介绍未交代判定方法。"
+          "reason": "手机批准如何对应电脑端的当前操作，是具体但尚未交代的技术问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "改完代码再查运行结果的做法，可借给自动修复工具。"
+          "reason": "沿用已有订阅、把待批准操作送到手机，都有明确的借鉴场景。"
         }
       },
       "product_analysis": {
-        "target_problem": "用编程助手排查故障时，需要让它看到程序的运行情况，而不只看代码。",
-        "workflow": "先选择自部署或托管。编程助手查询运行信息，排查问题，再检查修复结果。",
-        "ai_value": "编程助手把运行信息用于排障和复查；介绍没说 Loglane 本身是否内置 AI。",
-        "differentiation": "助手能自己取排障信息，可能减少人工转述；重新接入现有项目的工作量可能让人犹豫。"
+        "target_problem": "交替用几种编程助手的开发者，需要照看不同任务；离开电脑后，也可能还有操作等着批准。",
+        "workflow": "沿用已有订阅，在应用里运行支持的助手；在电脑发起对话，再从手机批准下一步。",
+        "ai_value": "编程任务由接入的 AI 助手处理，资料没说 T3 Code 会额外审查代码质量。",
+        "differentiation": "统一入口可减少工具间切换；若常用功能没接全，用户可能仍不愿离开原工具。"
       },
       "technical_analysis": {
-        "disclosed_facts": "开源，可部署在自己的 Cloudflare 账户下，也可由产品方托管。",
-        "possible_approach": "如果自己做，可以先按请求整理运行信息，再让助手查询；修复后用同类请求复查。",
-        "tradeoffs": "修复前后若检查的不是同类请求，助手可能把没触发故障当成修好了。",
-        "unknowns": "编程助手具体怎样发起查询，介绍没说。"
+        "disclosed_facts": "代码采用 MIT 开源许可；/secret 用于遮蔽密钥（访问服务的凭证）。",
+        "possible_approach": "如果自己做，可以先接入各助手的对话和待批准操作，再同步到手机，将批准结果传回对应助手。",
+        "tradeoffs": "最容易出错的是手机批准与实际操作的对应关系；若显示旧状态，用户可能放行原本没想执行的改动。",
+        "unknowns": "沿用已有订阅时，具体支持哪些套餐？"
       },
       "transferable_insights": [
-        "做自动修复工具时，可以在改代码后加一步运行结果检查，避免把代码改完直接当作成功。"
+        "做需要人工批准的长任务工具时，可以把待确认操作送到手机，让用户不必一直守在电脑旁。"
       ],
       "validation_questions": [
-        "用一个已知故障，检查助手能否查到对应请求的运行信息。",
-        "保留故障但不触发相关请求，检查助手是否误报修复成功。"
+        "用一份已有订阅，检查能否启动对应助手。",
+        "电脑端任务状态变化后，检查手机是否仍能批准过期操作。"
       ],
       "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "自有 Cloudflare 部署提供了托管之外的选择；但接入现有项目要改多少代码，介绍没有交代。"
+      "overall_reason": "我看重的是离开电脑后还能批准下一步；但手机显示的操作能否跟上电脑端变化，最影响我是否敢用。"
     },
     {
-      "id": "1363725",
-      "name": "Figma for ChatGPT",
-      "name_zh": "Figma for ChatGPT",
-      "tagline_zh": "不离开 ChatGPT，完成设计、规格说明和代码开发交接",
-      "description_zh": "这款插件把 Figma 实时画布带进 ChatGPT，可选择文件、请求设计变体，把反馈整理成包含目标、界面细节和待确认问题的规格说明，再分享设计与说明链接，要求为现有代码库编写代码。另有相关应用可将对话转为 FigJam 图表和白板，资料未说明套餐与价格。",
-      "intro_zh": "给产品和设计团队用，在 ChatGPT 中修改界面、整理规格说明，再把设计和说明交给开发。",
-      "url": "https://www.producthunt.com/products/figma?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/RBBJOUDPCTK3AM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/68543225-16b8-462e-bb86-c32e4ebdd1c3.png?auto=format",
-      "votes_count": 141,
+      "id": "1384887",
+      "name": "Tower of HN",
+      "name_zh": "Tower of HN",
+      "tagline_zh": "走进 Hacker News，听评论被朗读出来",
+      "description_zh": "它把 Hacker News 首页变成一座动态高塔：每层是一篇帖子，每桌是一串讨论，评论到来时按原文朗读，每人有自己的声音，会转向回复对象，并在讨论激烈时站起来。你可以拖动底部时间线，从第一条评论回放某层讨论，或点击 Lean back 自动游览；可免费在浏览器使用，无需注册。",
+      "intro_zh": "给想听 Hacker News 讨论的人，把帖子变成可逛的楼层，用不同声音朗读评论。",
+      "url": "https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SI54LLQYJG2FOM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/03adf57f-591c-484c-84d6-8c4f1cb2d93d/b45a989a64abbdf4481b401d4801d3118382ec8833609d646a1f091f42b3cbf4.jpeg?auto=format",
+      "votes_count": 159,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "改设计、整理反馈和交接开发的用途清楚，但代码可用性尚无材料支持。"
+          "reason": "听讨论和回放的用途清楚，但是否比读文字省力还未确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "设计与规格说明能否保持一致，是具体且影响交接的问题。"
+          "reason": "回放时如何对齐朗读与人物动作，是具体且影响理解的问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "将目标、界面细节和待确认问题分别整理，适合借用于需求评审。"
+          "reason": "用人物朝向表达回复对象，可借给多人讨论回放。"
         }
       },
       "product_analysis": {
-        "target_problem": "界面评审后，产品和设计团队要把零散反馈整理成开发能照着做的要求，这一步需要额外梳理。",
-        "workflow": "选 Figma 文件，请求设计变体；把反馈转成规格说明，再分享设计与说明链接，请它为现有代码库写代码。",
-        "ai_value": "AI 按要求生成设计变体，并把反馈整理成包含目标、界面细节和待确认问题的说明。",
-        "differentiation": "改图和整理说明集中在对话里，可以少切换工具；若反馈仍留在别处，团队可能要维护两份记录。"
+        "target_problem": "常看 Hacker News、又不想一直盯着文字的人可能会需要它。长回复串里，辨认谁在接谁的话也可能费力。",
+        "workflow": "在浏览器进入高塔听评论；拖动底部时间线可从首条评论回放某层，按 Lean back 则自动游览。",
+        "ai_value": "介绍没提 AI，主要靠评论朗读、楼层布局和人物动作改变浏览方式。",
+        "differentiation": "听评论可以少盯文字；但想快速扫出重点的人，可能不愿等逐条朗读。"
       },
       "technical_analysis": {
-        "disclosed_facts": "插件将 Figma 实时画布带入 ChatGPT，相关应用可将对话转为 FigJam 图表和白板。",
-        "possible_approach": "如果自己做，可以先让对话工具读取并修改选中的设计，再按固定模板整理反馈，保留设计和说明链接。",
-        "tradeoffs": "最难的是让说明跟上设计改动。两者不一致，开发就可能按旧要求写代码。",
-        "unknowns": "设计更新后，规格说明会自动更新，还是需要重新生成？"
+        "disclosed_facts": "介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先把帖子、讨论串对应到楼层和桌子，再把评论的朗读、回复对象和人物动作放到同一条时间线上，支持回放。",
+        "tradeoffs": "最容易出错的是回放时声音与人物转向没对齐。用户可能误以为一句话在回应另一个人。",
+        "unknowns": "拖动时间线后，人物朝向是否也会恢复到对应时刻，介绍没说明。"
       },
       "transferable_insights": [
-        "做需求评审工具时，可把待确认问题单独列出，交接前补齐，避免把猜测当成已定需求。"
+        "做多人讨论回放时，可以让发言者面向回复对象，帮助用户看出谁在回应谁。"
       ],
       "validation_questions": [
-        "改一次按钮的跳转目标后，规格说明是否同步更新？",
-        "选现有项目的一个页面请求写代码，生成结果能否在原项目运行？"
+        "拖到一条回复前再播放，发声人物是否朝向它实际回复的人？",
+        "只听一段多人讨论，能否分清不同发言者？"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重从首条评论补听上下文；但长讨论能否让人听明白，而不只是看起来热闹，还需要试用确认。"
+    },
+    {
+      "id": "1363354",
+      "name": "Canva Dream Lab",
+      "name_zh": "Canva Dream Lab",
+      "tagline_zh": "Canva 重新打造的图像、视频与音频 AI 创作空间",
+      "description_zh": "Dream Lab 是 Canva 重新打造的 AI 创作空间，可从文字提示、参考图或现成生成方案开始，切换模型生成图片、视频片段、音乐和音效。结果可在 Canva 中裁剪、调整尺寸并发布，支持 Canva Craft、GPT Image、Minimax、Seedance 等模型，向 Free、Pro 和 Business 方案开放。",
+      "intro_zh": "给运营和设计人员用，从文字、参考图或现成方案生成素材，再放进 Canva 编辑发布。",
+      "url": "https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/U5AM7JUGCRXBIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/478582f1-4178-4fd9-a67d-5c7d21c1436b.avif?auto=format",
+      "votes_count": 104,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "从生成到编辑发布的用途清楚，但实际省时程度尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "切换模型时如何处理输入差异是具体问题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把生成结果直接交给编辑器，适合已有编辑功能的创作产品借鉴。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "运营和设计人员做宣传素材时，需要的不只是一张生成图，还要把它改成能发布的成品。",
+        "workflow": "用文字、参考图或现成方案起步，按需切换模型生成，再打开到 Canva 裁剪、改尺寸并发布。",
+        "ai_value": "AI 负责生成图片、视频片段、音乐和音效。",
+        "differentiation": "已有 Canva 工作习惯的人可以接着编辑；其他团队可能不愿为此更换编辑环境。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍列出 Canva Craft、GPT Image、Minimax、Seedance 等模型，并支持切换模型。",
+        "possible_approach": "如果自己做，可以先提供统一输入页，再按各模型要求整理文字和参考图，最后把结果送进编辑器。",
+        "tradeoffs": "难点是处理各模型可能存在的输入差异。切换时若参考图不能沿用，用户可能得重新准备素材。",
+        "unknowns": "介绍没有说明各方案的生成额度。"
+      },
+      "transferable_insights": [
+        "做带编辑器的创作产品时，可在生成结果旁放“继续编辑”，让用户直接修改素材。"
+      ],
+      "validation_questions": [
+        "把一张生成图打开到 Canva，能否直接调整尺寸？",
+        "切换到另一模型后，原参考图能否继续使用？"
       ],
       "category": "设计创意",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重它把待确认问题明确列出，帮助开发少猜需求；但说明能否跟上后续改图，仍是影响判断的关键。"
+      "overall_reason": "最具体的好处是把生成接到后续编辑上；最影响判断的是切换模型是否需要重做输入。"
     },
     {
-      "id": "1381680",
-      "name": "SolidCraft",
-      "name_zh": "SolidCraft",
-      "tagline_zh": "面向你和编程助手的开源三维计算机辅助设计（CAD）工具",
-      "description_zh": "SolidCraft 是免费开源的参数化（用尺寸等参数控制形状）三维 CAD 工具，支持 Windows、macOS、Linux 和网页。桌面端可让 Claude Code 或 Codex 设计零件，自己调整尺寸后，再让助手继续设计。",
-      "intro_zh": "给设计三维零件的人用，让编程助手设计模型，自己调整尺寸后，再交回助手继续做。",
-      "url": "https://www.producthunt.com/products/solidcraft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/AWZ7C5KWBOMYCP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/007de330-5bfc-41a3-ab32-20b10936c447.jpeg?auto=format",
-      "votes_count": 113,
+      "id": "1384116",
+      "name": "Traversal: Remote Desktop",
+      "name_zh": "Traversal: Remote Desktop",
+      "tagline_zh": "在 iPhone 上远程查看 Mac 桌面",
+      "description_zh": "可在 iPhone 或 iPad 上实时查看 Mac 的实际屏幕；厂商称，家中网络使用 Sharp Text 的 4:4:4 色彩（完整颜色采样）时最高每秒 120 帧，外出经 Tailscale（连接异地设备的组网工具）使用 4:2:0 色彩（减少颜色采样）时最高每秒 60 帧。无需 Traversal 账户，会话采用端到端加密，即内容在发送端加密、接收端解密。",
+      "intro_zh": "给需要远程看屏的 Mac 用户，在 iPhone 或 iPad 上实时查看电脑当前画面。",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/E5SHKV5UBDJMZ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/5865eb35-ccb1-454a-a5e2-f42cb9379cfa/93112ebd4ec331ce1526201f603f7ae61b70349dc7d7e4a34d66fda3bd4ab53e.jpeg?auto=format",
+      "votes_count": 94,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "零件设计与手动调尺寸的配合场景明确，实际省事程度仍待验证。"
+          "reason": "使用场景明确，但手机看屏的实际体验尚未验证。"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "人工修改后如何让助手接着做，有具体问题，但实现细节未披露。"
+          "score": 4,
+          "reason": "文字清晰度与传输负担之间，有具体的取舍问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "保留人工编辑入口、让助手接续新版，可借到其他内容编辑工具。"
+          "reason": "按网络场景设置画质预设，可借给其他远程看屏产品。"
         }
       },
       "product_analysis": {
-        "target_problem": "零件设计者既想让 AI 做设计，又要亲自调尺寸。麻烦在于人工改完后，助手需要理解这些修改，才能接着做。",
-        "workflow": "在桌面端请 Claude Code 或 Codex 设计零件，手动调整尺寸，再让助手继续设计。",
-        "ai_value": "AI 承担零件设计操作，并能接续人工修改。介绍没有说明网页端也支持这项协作。",
-        "differentiation": "它让人和助手能在同一个设计上交替修改。若现有模型格式不兼容，用户可能不愿迁移。"
+        "target_problem": "Mac 不在手边时，用户仍可能需要查看屏幕内容。手机屏幕较小，文字是否清楚尤其重要。",
+        "workflow": "在家通过家庭网络查看 Mac 屏幕；外出则通过 Tailscale 连接后查看。介绍没有交代首次连接步骤。",
+        "ai_value": "介绍没提 AI，主要靠实时传屏和不同色彩采样方式改善观看体验。",
+        "differentiation": "省去注册 Traversal 账户这一步；但外出需要 Tailscale，额外配置可能让人不愿换用。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍明确提到参数化三维建模、跨平台支持，以及桌面端与编程助手协作。",
-        "possible_approach": "如果自己做，可以先把模型和尺寸保存成可共同修改的数据，再让助手每次继续前读取最新版。",
-        "tradeoffs": "难点是让助手拿到最新尺寸；若仍沿用旧值，继续设计时可能覆盖人工修改，导致返工。",
-        "unknowns": "支持哪些已有 CAD 文件格式，介绍没说。"
+        "disclosed_facts": "介绍明确提到两种色彩采样模式、外出经 Tailscale 连接，以及会话端到端加密。",
+        "possible_approach": "如果自己做，可以先连续捕获 Mac 屏幕，压缩后传到手机显示，再按网络条件调整画质。",
+        "tradeoffs": "难点是兼顾文字清晰和传输量。网络吃紧时，可能要在画面卡顿和文字变糊之间取舍。",
+        "unknowns": "外出使用前，用户需要怎样配置 Tailscale？"
       },
       "transferable_insights": [
-        "做 AI 图形编辑工具时，可以保留直接修改入口，让助手从用户改过的版本继续，不要求用户把每处调整都写成指令。"
+        "做远程看屏产品时，可以按家中和外出分别设置画质预设，减少用户理解颜色采样参数的负担。"
       ],
       "validation_questions": [
-        "手动改一个尺寸，再让助手修改另一处，检查前一个尺寸是否保留。",
-        "尝试导入自己常用格式的模型，检查能否继续编辑。"
+        "外出连接后，手机上能否读清 Mac 文档里的小字号文字？",
+        "没有用过 Tailscale 的人，能否独立完成首次外出连接？"
       ],
-      "category": "设计创意",
+      "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我看重人工调尺寸后还能继续协作；如果助手会覆盖已改尺寸，交替编辑反而可能增加返工。"
+      "overall_reason": "我更看重手机上能读清电脑文字，而非最高帧率；外出模式能否保住小字可读性，还要实测。"
     },
     {
-      "id": "1293188",
-      "name": "ThinkRail",
-      "name_zh": "ThinkRail",
-      "tagline_zh": "越用越好的 AI 代理开发环境",
-      "description_zh": "ThinkRail 是基于 Pi 构建并沿用其理念的开发环境，面向 AI 代理（代人执行开发任务的程序）。它用 git worktrees（同一代码项目的多个独立工作目录）隔离工作区，支持按规格说明开发，并帮助跟踪、控制和审查代理的工作。",
-      "intro_zh": "给使用 AI 写代码的开发者，在独立工作区中推进任务，并跟踪、控制和审查代理的工作。",
-      "url": "https://www.producthunt.com/products/thinkrail?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/E2MMOLJUCPXTYL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/d744d1b9-ee49-4ff6-99bf-1b1538c9bb93.jpeg?auto=format",
-      "votes_count": 106,
+      "id": "1383461",
+      "name": "ElevenLabs Voice Design v4",
+      "name_zh": "ElevenLabs Voice Design v4",
+      "tagline_zh": "用简单的文字描述，创建逼真的 AI 声音",
+      "description_zh": "使用 Voice Design v4 AI 变声工具改变你的声音。通过 Eleven v4，为游戏、配音、有声书等创建独特的角色声音。",
+      "intro_zh": "给游戏、配音和有声书创作者用，把对声音的文字描述变成角色声音。",
+      "url": "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/18c9e832-578d-41e3-a058-9eba6db94637.webp?auto=format",
+      "votes_count": 108,
       "scores": {
         "product_value": {
-          "score": 4,
-          "reason": "任务隔离与工作审查对应明确需求，但实际省事程度尚未验证。"
+          "score": 3,
+          "reason": "使用场景清楚，声音质量和实际可用程度仍需试听。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "工作目录隔离有具体讨论价值，但隔离范围和控制方式尚不清楚。"
+          "reason": "角色音色能否在长段内容中保持一致，是具体的技术问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "按任务分开文件和审查改动，可借给其他会修改文件的代理工具。"
+          "reason": "让用户用日常语言描述目标，可借用于其他创作工具。"
         }
       },
       "product_analysis": {
-        "target_problem": "用 AI 代理做开发时，多项任务的改动可能混在一起，开发者还需要弄清每个代理做了什么。",
-        "workflow": "用户可先写清开发要求，在独立工作区推进任务，并跟踪、控制和审查代理的工作。介绍没有提供具体操作步骤。",
-        "ai_value": "AI 代理参与开发执行，但介绍没说明它能独立完成哪些任务，不能据此判断自动化程度。",
-        "differentiation": "把任务隔离和工作审查放进同一环境，可能减少工具间的切换；迁移已有的编辑器习惯可能让用户犹豫。"
+        "target_problem": "创作者为角色找声音时，需要把脑中的声音要求变成可听的结果，才能判断是否合适。",
+        "workflow": "用文字描述想要的声音，再创建角色声音。简介也提到变声，但没交代录音如何输入。",
+        "ai_value": "AI 负责按描述创建声音。“逼真”是产品宣传的效果，需要试听确认。",
+        "differentiation": "文字描述可能方便创作者尝试不同声音方向；但已有固定角色音色的人，可能不愿换掉熟悉的听感。"
       },
       "technical_analysis": {
-        "disclosed_facts": "基于 Pi，使用 git worktrees 隔离工作区，支持按规格说明开发。",
-        "possible_approach": "如果自己做，可以先为每项任务建立独立代码目录，再把需求说明和代码改动放在一起供用户审查。",
-        "tradeoffs": "难点是隔离范围：代码目录分开，不代表任务使用的数据也分开。若共用数据被一个代理改动，其他任务仍可能受影响。",
-        "unknowns": "标语里的“越用越好”靠什么实现，介绍没有解释。"
+        "disclosed_facts": "介绍提到用文字创建 AI 声音和 AI 变声，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先收集用户对音色的描述，再让语音生成模型按要求读固定台词，供用户试听后修改描述。",
+        "tradeoffs": "同一角色说长段台词时，音色可能逐渐变化，让听众觉得中途换了配音者。",
+        "unknowns": "文字创建声音和变声是两个独立功能，还是必须一起使用？"
       },
       "transferable_insights": [
-        "做会修改文件的 AI 工具时，可以给每项任务独立目录，让用户按任务检查改动，避免把所有修改混在一起验收。"
+        "做插画风格等可自定义的创作工具时，可以让用户先用日常语言描述目标，不要求先学专业参数。"
       ],
       "validation_questions": [
-        "让两个任务修改同一文件，检查改动是否各自保留在独立工作区？",
-        "在代理执行时尝试停止，检查它是否还会继续修改文件？"
+        "不上传录音，只写声音描述，能否得到可试听的角色声音？",
+        "用同一角色声音读较长台词，前后音色是否一致？"
       ],
-      "category": "开发工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我最看重把代理的改动分开检查，方便用户判断哪些修改能接受。最影响判断的是“控制”具体能做到什么，尤其能否及时停止不合预期的操作。"
+      "category": "AI工具",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "我更看重它让角色设想有机会先被听见；但长段配音能否保持同一音色，会直接影响它能否用于成品。"
     },
     {
-      "id": "1382806",
-      "name": "Google Stitch Skills",
-      "name_zh": "Google Stitch Skills",
-      "tagline_zh": "让 AI 编程助手用上 Google Stitch 的能力",
-      "description_zh": "Google Stitch Skills 为 Claude Code、Codex、Cursor 和 Antigravity 等 AI 编程助手提供 16 项开源技能（供助手执行特定任务的能力包）。它支持在编程流程中生成界面设计、将 Stitch 页面转成 React 和 React Native 组件（可复用的界面代码）、从现有代码提取设计系统，以及制作产品演示视频。",
-      "intro_zh": "给使用 AI 编程助手的开发者，在写代码时生成界面，并把 Stitch 页面转成组件。",
-      "url": "https://www.producthunt.com/products/stitch-by-google?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/4NMVQ2U4V7GP7U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/7886d0b5-7b00-4377-9577-046a5f7f214e.png?auto=format",
+      "id": "1384281",
+      "name": "Learning Loop Lab",
+      "name_zh": "Learning Loop Lab",
+      "tagline_zh": "用动态图解学习人工智能",
+      "description_zh": "提供 12 门免费课程、276 个课时，覆盖人工智能、前端、后端、数据库、系统设计、开发运维、安全、算法和移动开发。可以逐步查看演示，观察其中的运行过程。",
+      "intro_zh": "给学习人工智能和软件开发的人，用动态图解逐步查看技术概念的运行过程。",
+      "url": "https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/M2H7HNZPVUL2A5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/c1ee3c23-7326-4261-a9e4-65e6dd0a7974.jpeg?auto=format",
       "votes_count": 95,
       "scores": {
         "product_value": {
-          "score": 4,
-          "reason": "设计转代码的用途明确，但生成结果能减少多少修改尚不清楚。"
+          "score": 3,
+          "reason": "学习对象和演示方式清楚，能否帮助掌握知识还待确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "页面转组件涉及具体的布局还原问题，介绍未说明如何处理。"
+          "reason": "图解简化后如何保持规则准确，是具体问题，但实现未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "从已有代码提取设计规则，是团队界面工具可以借用的具体做法。"
+          "reason": "把过程拆成可逐步查看的图解，能借用于技术文档和培训。"
         }
       },
       "product_analysis": {
-        "target_problem": "用 AI 编程助手做界面的开发者会需要它，尤其是已有 Stitch 设计、还要将其落实为项目代码的人。",
-        "workflow": "在编程助手里生成设计，再将 Stitch 页面转成组件；也可从现有代码提取设计系统（共用的界面样式与组件规则）。",
-        "ai_value": "AI 负责设计生成、代码转换和设计规则提取。实际能省多少事，取决于输出还要改多少。",
-        "differentiation": "设计转组件可以留在编程流程里完成；若生成代码不合项目已有写法，开发者可能仍要重写。"
+        "target_problem": "自学编程时，算法和系统内部如何运转不容易直接看到。学习者可能记住术语，却没弄懂每一步如何衔接。",
+        "workflow": "选择课程和课时，再按步骤查看图解展示的运行过程。",
+        "ai_value": "人工智能是学习主题之一。介绍没说用 AI 辅助教学，主要呈现方式是动态图解和逐步演示。",
+        "differentiation": "相比只读说明，逐步演示可能减少在脑中还原过程的负担。已有课程的用户，可能不愿重新走一遍学习内容。"
       },
       "technical_analysis": {
-        "disclosed_facts": "提供 16 项开源技能，面向 Claude Code 等编程助手，支持生成 React 和 React Native 组件。",
-        "possible_approach": "如果自己做，可以先读取设计中的元素和样式，再生成组件代码，用预览校对布局。",
-        "tradeoffs": "页面转组件时，若只保住一种宽度下的外观，换屏幕就可能错位，用户还得手动修布局。",
-        "unknowns": "从代码提取出的设计规则，能否用于后续页面生成？"
+        "disclosed_facts": "介绍提到动态图解和逐步演示，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先列出一个示例每一步的数据变化，再按顺序画成图，让用户用按钮逐步查看。",
+        "tradeoffs": "最容易错在省掉关键条件。图解即使连贯，也可能让用户把只适用于某个例子的步骤当成通用规则。",
+        "unknowns": "演示是固定动画，还是能随输入变化的可运行示例？"
       },
       "transferable_insights": [
-        "做团队界面工具时，可从已有代码提取设计规则，减少让用户从头填写规范的工作。"
+        "做技术文档时，可以在概念旁放一个逐步变化的小例子，适合解释排队、数据流转这类过程。"
       ],
       "validation_questions": [
-        "用同一个 Stitch 页面生成组件，缩窄预览窗口后，布局是否仍正常？",
-        "提取已有项目的设计规则后，能否用它约束下一次页面生成？"
+        "找一节自己熟悉的算法课，核对图示每一步是否符合算法规则。",
+        "检查能否更换示例输入，让图解展示相应变化。"
       ],
-      "category": "开发工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重利用已有代码整理设计规则；但新界面能否继续沿用这些规则，会影响它能否长期融入开发工作。"
+      "category": "教育学习",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "我看重能逐步查看运行过程，而不只看最终结果；但演示是否允许改变输入，影响它能否帮助用户探索新问题。"
     },
     {
-      "id": "1379473",
-      "name": "Vercel Racing Club",
-      "name_zh": "Vercel Racing Club",
-      "tagline_zh": "与领先 AI 模型训练出的车手竞速",
-      "description_zh": "Vercel Racing Club 是一款浏览器赛车游戏，八个 AI 模型会自主编写、测试并优化各自的驾驶程序。你可以与这些车手比赛，观看模型间的对决和大奖赛，并了解 Vercel Sandbox、Workflow 和 AI Gateway 如何支持训练过程。",
-      "intro_zh": "给想与 AI 竞速的玩家和关注 AI 编程的开发者用，可在浏览器里比赛或观看模型对决。",
-      "url": "https://www.producthunt.com/products/vercel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/ULWF742KGR2ZKW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/acb9bd1b-62d6-4c82-928b-979e8e3fb790.png?auto=format",
-      "votes_count": 89,
+      "id": "1384790",
+      "name": "Blood Browser",
+      "name_zh": "Blood Browser",
+      "tagline_zh": "A 26 MB headless browser written from scratch in Blood",
+      "description_zh": "We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SORMKMIBLP37HL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/27a7a903-005b-4cef-955a-c679b1efbc86.png?auto=format",
+      "votes_count": 201,
       "scores": {
         "product_value": {
-          "score": 4,
-          "reason": "参赛和观赛的场景明确，但游戏体验与训练过程的展示深度仍待确认。"
+          "score": null,
+          "reason": "分析生成失败"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "自动写程序再用比赛检验有具体讨论点，但训练细节披露不多。"
+          "score": null,
+          "reason": "分析生成失败"
         },
         "transferability": {
-          "score": 4,
-          "reason": "让生成的代码接受可见的任务检验，可借给 AI 编程教学产品。"
+          "score": null,
+          "reason": "分析生成失败"
         }
       },
-      "product_analysis": {
-        "target_problem": "想看模型写的程序能否跑好，光读代码不够直观；赛车把程序表现变成能观看的结果。",
-        "workflow": "在浏览器里参与竞速，或观看模型对决和大奖赛，也可以了解驾驶程序的训练过程。",
-        "ai_value": "八个模型各自编写驾驶程序，再自行测试和优化。AI 负责生成并改进控制赛车的代码。",
-        "differentiation": "它把程序运行结果变成可参与的比赛；但只想快速了解模型表现的人，可能嫌观赛费时。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍明确列出 Vercel Sandbox、Workflow 和 AI Gateway 支持训练过程，未说明各自分工。",
-        "possible_approach": "如果自己做，可以先让模型生成控制赛车的代码，试跑后记录成绩和失误，再把记录交给模型修改。",
-        "tradeoffs": "难点是让比较条件一致。若某个模型多练很多次，名次可能更受练习次数影响，用户容易误判模型能力。",
-        "unknowns": "各模型是否有相同的训练次数上限，介绍没有交代。"
-      },
-      "transferable_insights": [
-        "做 AI 编程教学时，可以让生成的代码直接运行成小游戏，让学习者观察任务表现，而不只阅读代码。"
-      ],
-      "validation_questions": [
-        "能否查到各模型的训练次数，确认它们是否在相同限制下参赛？",
-        "完整跑一场人机比赛，操控是否有明显延迟？"
-      ],
-      "category": "游戏娱乐",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重它让代码效果可见、可交手；但训练条件未交代清楚，不能把比赛名次直接当作模型能力排名。"
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "id": "1369695",
-      "name": "Sendster AI",
-      "name_zh": "Sendster AI",
-      "tagline_zh": "可自行部署的 AI 邮件营销软件，主打更低成本",
-      "description_zh": "Sendster AI 是需在自己管理的服务器上部署的邮件营销软件，内置 AI 邮件写作，可连接 Amazon SES、Gmail、PowerMTA 或其他支持 SMTP（邮件发送协议）的服务，厂商称一次付费即可向不限数量的联系人发送不限量邮件。它还提供潜客收集表单、自动回复、连续邮件、联系人分组、带数十种模板的免代码邮件设计器、邮箱验证、旨在改善投递的内容与发信连接轮换、向其他软件推送事件通知、Zapier 应用连接和统计分析。",
-      "intro_zh": "给做邮件营销的团队用，自行部署后连接发信服务，用 AI 写邮件并安排发送。",
-      "url": "https://www.producthunt.com/products/sendster-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/ZV3XZMD4JFIRLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/7b65bad0-fe31-4d7b-8de7-c763dac652c6/c4b1f9a6413d034de335b5de1859755761baea50062f4c5f3b9e55d16b1bfa5d.png?auto=format",
-      "votes_count": 15,
+      "id": "1383496",
+      "name": "Reverse API Engineer",
+      "name_zh": "Reverse API Engineer",
+      "tagline_zh": "Turn websites into typed API clients",
+      "description_zh": "Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/QDJFKM7SDECVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/00bcb23e-833e-4cc5-9893-0d1f7cfbe356/5f65fe3a5c99f054b02197bd8683228ea9069526a2b1a97144e2823a2b9f9f9a.gif?auto=format",
+      "votes_count": 130,
       "scores": {
         "product_value": {
-          "score": 4,
-          "reason": "写信、排版和安排发送的用途明确，省钱程度仍需核实。"
+          "score": null,
+          "reason": "分析生成失败"
         },
         "technical_insight": {
-          "score": 3,
-          "reason": "如何区分发信成功与真正进入收件箱，是具体问题，但实现细节未披露。"
+          "score": null,
+          "reason": "分析生成失败"
         },
         "transferability": {
-          "score": 4,
-          "reason": "将内容编辑与可选发信服务分开，可借给需要多种发送渠道的消息产品。"
+          "score": null,
+          "reason": "分析生成失败"
         }
       },
-      "product_analysis": {
-        "target_problem": "适合持续发送营销邮件的团队。除了写文案，还要管理联系人分组和后续邮件的发送安排。",
-        "workflow": "自行部署并连接发信服务，再写邮件、用模板排版，设置联系人分组和连续邮件。",
-        "ai_value": "AI 用来起草邮件，减少从空白开始写文案的工作。",
-        "differentiation": "写稿、排版和安排发送能在一处完成；但维护服务器可能让没有技术人手的团队不愿换。"
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Unterminated string starting at: line 24 column 24 (char 940)"
+    },
+    {
+      "id": "1380003",
+      "name": "Hy4.1-flash",
+      "name_zh": "Hy4.1-flash",
+      "tagline_zh": "Tencent's cost-efficient 220B model, 1M context, with vision",
+      "description_zh": "Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/GEVTL52NNR32FN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/a608c1eb-48e7-4532-85f0-6941b0fba034.png?auto=format",
+      "votes_count": 123,
+      "scores": {
+        "product_value": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "technical_insight": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "分析生成失败"
+        }
       },
-      "technical_analysis": {
-        "disclosed_facts": "支持自行部署、多种发信服务、邮箱验证和向其他软件推送事件通知。",
-        "possible_approach": "如果自己做，可以先让模型按活动要点写草稿，再按联系人分组和时间安排发送，连接发信服务并记录结果。",
-        "tradeoffs": "最容易误判的是投递结果：发信服务报成功，邮件仍可能进垃圾箱。若只统计发送成功，团队可能高估触达。",
-        "unknowns": "一次性售价具体覆盖哪些费用，介绍没有说清楚。"
-      },
-      "transferable_insights": [
-        "做消息通知产品时，可以把内容编辑与发送渠道分开，让已有发信服务的客户继续使用自己的渠道。"
-      ],
-      "validation_questions": [
-        "给自己控制的几个邮箱发测试邮件，检查是否进入收件箱。",
-        "核对费用条款，确认一次性付款是否包含第三方发信费用。"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我看重它允许用户选择发信服务；但“不限量”之外的持续费用不清楚，还不能据此判断总成本更低。"
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
     }
   ]
 }
