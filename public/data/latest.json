@@ -1,448 +1,490 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2026-12-29T02:00:52+08:00",
-  "generation_error": true,
+  "generated_at": "2026-12-29T23:58:13+08:00",
+  "generation_error": false,
   "products": [
     {
-      "id": "1343153",
-      "name": "Product Hunt Wrapped 2026",
-      "name_zh": "Product Hunt Wrapped 2026",
-      "tagline_zh": "把你在 Product Hunt 上作为创作者的一年，讲成一个故事",
-      "description_zh": "这是一份面向创作者的年度回顾，把产品发布、票数和排名整理成故事，最后给出一个创作者画像。2026 版改用 Product Hunt 账号登录，无须粘贴令牌（用于授权的一段字符），支持手机使用、按所选年份统计并与 2025 年对比，还加入画像稀有度、画像与去年的变化、细分领域与发布节奏、好友对比、2026 年创作者排行榜，以及分享到 X、LinkedIn 和 Threads 的功能。",
-      "intro_zh": "给在 Product Hunt 发布产品的创作者用，把发布、票数和排名整理成可分享的年度故事。",
-      "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/RBRLMPFY7NCUV7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/mcp-draft-media/62f8f481-d356-4d67-9af5-27635a7bee9e.jpeg?auto=format",
-      "votes_count": 246,
+      "id": "1369654",
+      "name": "AI Engineering from Scratch",
+      "name_zh": "AI Engineering from Scratch",
+      "tagline_zh": "542 节免费课，从神经网络学到 AI 上线应用",
+      "description_zh": "先用 Python 编程语言写一个神经网络（从数据中学习规律的模型），再使用 PyTorch（训练模型的工具库）；接着写分词器（把文字拆成模型可处理单元的程序）、训练小型 GPT 文本生成模型，并做一个能改文件、运行测试的编程助手。课程免费且开源，包含 79 个项目和六本书，其中 452 节课可在浏览器里免注册运行。",
+      "intro_zh": "给想动手学 AI 的开发者，用循序课程练习写模型，最终做出能改文件、跑测试的编程助手。",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format",
+      "votes_count": 250,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "年度回顾的用途清楚，登录方式也有明确改进，但统计准确性尚未验证。"
+          "reason": "学习路线和实践任务清楚，但所需基础与设备要求未说明。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "跨年数据如何归属是具体问题，但介绍没有交代统计规则。"
+          "reason": "浏览器练习如何衔接模型训练是具体问题，但运行方式未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "年度对比可借给有历史记录的产品，适用条件也比较清楚。"
+          "reason": "免注册运行练习的做法，可借用于其他编程课程。"
         }
       },
       "product_analysis": {
-        "target_problem": "创作者想复盘一年或对外展示成果时，需要把零散的发布记录整理成一份回顾。",
-        "workflow": "用 Product Hunt 账号登录，选择年份，查看年度故事，再与好友比较或分享到社交平台。",
-        "ai_value": "介绍没提 AI，主要靠数据汇总、年度对比和创作者画像改善回顾体验。",
-        "differentiation": "以前要粘贴令牌，现在可以用账号登录，少了一步手动操作。不过，仅为一份回顾而授权账号，可能让部分人犹豫。"
+        "target_problem": "想学 AI 开发的人，既要弄懂模型，也要把知识用进完整项目，学习顺序不容易安排。",
+        "workflow": "先用 Python 手写神经网络，再学 PyTorch，随后写分词器、训练小型 GPT，最后做编程助手。",
+        "ai_value": "AI 是学习和实现的对象。介绍没说有 AI 导师帮助讲解或纠错。",
+        "differentiation": "课程替学习者安排了进阶顺序；但只想尽快做应用的人，可能不愿从手写模型开始。"
       },
       "technical_analysis": {
-        "disclosed_facts": "使用 Product Hunt 账号登录，支持手机使用和按指定年份统计。",
-        "possible_approach": "如果自己做，可以先接入账号登录并读取获准的数据，再按年份汇总发布、票数和排名，最后按固定规则生成画像与回顾页。",
-        "tradeoffs": "年份筛选最容易出错。若发布时间和投票时间混着算，跨年产品的结果就可能失真。",
-        "unknowns": "画像的稀有度以哪些创作者为统计范围？"
+        "disclosed_facts": "452 节课支持免注册在浏览器中运行。",
+        "possible_approach": "如果自己做，可以先准备每课代码和所需软件，再接入网页运行环境，让用户改代码后直接看结果。",
+        "tradeoffs": "难点是训练练习需要多少计算资源。若网页环境撑不住，用户可能得另配环境才能继续。",
+        "unknowns": "小型 GPT 训练是否包含在可用浏览器运行的课程中？"
       },
       "transferable_insights": [
-        "做学习或运动记录产品时，可以把今年和去年并排展示；前提是两年的数据按同一规则统计。"
+        "做编程教学时，可让用户先免注册跑通一个练习，再决定是否投入完整课程。"
       ],
       "validation_questions": [
-        "找一个跨年仍有投票的产品，核对年度回顾中的票数归属。",
-        "查看画像稀有度是否说明了比较人群。"
+        "不注册运行一节课，能否得到代码执行结果？",
+        "跟做小型 GPT 训练，是否必须另备计算资源？"
+      ],
+      "category": "教育学习",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重能先动手再决定是否继续学；但浏览器课程覆盖哪些训练项目，会影响后续准备。"
+    },
+    {
+      "id": "1376384",
+      "name": "Conjuro",
+      "name_zh": "Conjuro",
+      "tagline_zh": "从客户通话到任务再到发票，目标是不漏计费。",
+      "description_zh": "Conjuro 记录客户通话，把每项承诺变成有负责人的任务，跟踪用时，并把已批准的工时加入发票。你可以自带 Claude 或 Codex，通过 MCP（让 AI 连接外部工具的协议）在产品内工作，每次改动都由你批准。",
+      "intro_zh": "给按工时收费的团队用，把客户通话里的承诺整理成任务，并将获批工时计入发票。",
+      "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/mcp-draft-media/41a94b0b-36b2-4109-ba5a-b58873f4184d.jpeg?auto=format",
+      "votes_count": 225,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "从承诺到开票的用途清楚，实际能减少多少漏记尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "如何避免把讨论误记成承诺，是具体问题，但实现细节很少。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "涉及金额的操作先经人批准，可借到其他费用管理产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "服务团队与客户通话后，需要记住答应了什么、谁来做，并把相应工时算进账单。",
+        "workflow": "记录通话，将承诺整理成有负责人的任务；跟踪工时，再把已批准的时数加入发票。",
+        "ai_value": "AI 能在产品内执行操作；是否负责识别通话承诺，介绍没有说清。",
+        "differentiation": "获批工时直接加入发票，可少做开票前的汇总；逐次审批也可能让人嫌繁琐。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "Claude 或 Codex 可通过 MCP 在产品内操作，每次改动须由用户批准。",
+        "possible_approach": "如果自己做，可以先把通话转成文字，提取承诺和负责人，再为任务记录工时，获批后写入发票。",
+        "tradeoffs": "难点在于分清讨论和承诺。若把假设当成承诺，用户就得在审批时筛掉多余任务。",
+        "unknowns": "工时会自动记录，还是需要用户手动开始和结束计时？"
+      },
+      "transferable_insights": [
+        "做报销或费用管理产品时，可以让 AI 先提出记账改动，经用户批准后再写入账单。"
+      ],
+      "validation_questions": [
+        "用一段包含假设讨论的客户通话，检查它会不会生成多余任务。",
+        "记录一段已知时长的工作，检查工时是否还需要手动补录。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我看重它把年度回顾和历史对比放在一起；最影响判断的是票数按哪种时间归属，介绍没交代。"
+      "overall_reason": "最有用的是获批工时能直接进入发票；计时方式还不清楚，可能影响每天实际能省多少整理工作。"
     },
     {
-      "id": "1383495",
-      "name": "T3 Code v0.1.18",
-      "name_zh": "T3 Code v0.1.18",
-      "tagline_zh": "用一个开源应用集中运行编程助手",
-      "description_zh": "T3 Code 可在同一应用中运行 Claude Code、Codex、OpenCode、Grok Build 等编程助手，沿用已有订阅，并支持在电脑上发起对话、到手机上批准下一步。v0.1.18 新增内置 GitHub Copilot、T3 Code Wrapped 2026、用于遮蔽密钥的 /secret 命令，以及 Windows 和 Linux 托盘模式（在系统托盘中运行，测试版）；软件免费，采用 MIT 开源许可。",
-      "intro_zh": "给使用多种 AI 编程助手的开发者，集中处理开发任务，并在手机上批准下一步操作。",
-      "url": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/BW6VSP3I3T7YZP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/3ac9ccba-d50a-4a86-8802-1352c93e0630/8090caf96df9bfec364ff481fb8d0352ace1778fe01f0231b8be38f9590cf4dd.png?auto=format",
-      "votes_count": 231,
+      "id": "1367567",
+      "name": "World Model for Agentic Commerce",
+      "name_zh": "World Model for Agentic Commerce",
+      "tagline_zh": "上线前，用 AI 购物助手测试商店结账流程",
+      "description_zh": "Gordon 将产品称为面向 AI 代购的“世界模型”，在真实交易开始前模拟购物，覆盖不同通信规则、付款渠道、代理身份核验服务（KYA）和钱包使用限制。它称能发现超支、偏离用户要求或结账时受骗等风险，并用基于 5200 万笔实际交易训练的风险模型为每笔交易评分，指出风险所在。",
+      "intro_zh": "给准备接待 AI 购物助手的商店团队用，在上线前模拟购物，找出结账过程中的风险。",
+      "url": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/HR5UPAH62A437N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/958d82bf-50a0-4eaa-b32e-9b79cac988ea.png?auto=format",
+      "votes_count": 204,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "多助手管理和移动端批准的用途清楚，但常用功能是否完整覆盖仍待确认。"
+          "reason": "上线前检查代购风险的用途清楚，识别效果待确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "手机批准如何对应电脑端的当前操作，是具体但尚未交代的技术问题。"
+          "reason": "如何判断订单偏离用户要求是具体难题，但介绍没解释判断方法。"
         },
         "transferability": {
           "score": 4,
-          "reason": "沿用已有订阅、把待批准操作送到手机，都有明确的借鉴场景。"
+          "reason": "把预算和购买要求变成测试条件，可借给代购类产品。"
         }
       },
       "product_analysis": {
-        "target_problem": "交替用几种编程助手的开发者，需要照看不同任务；离开电脑后，也可能还有操作等着批准。",
-        "workflow": "沿用已有订阅，在应用里运行支持的助手；在电脑发起对话，再从手机批准下一步。",
-        "ai_value": "编程任务由接入的 AI 助手处理，资料没说 T3 Code 会额外审查代码质量。",
-        "differentiation": "统一入口可减少工具间切换；若常用功能没接全，用户可能仍不愿离开原工具。"
+        "target_problem": "商店开放 AI 代购后，付款成功不代表订单符合顾客的预算和要求。这类错误也需要在上线前检查。",
+        "workflow": "在真实交易开始前，让 Gordon 模拟 AI 购物，再查看逐笔交易的风险评分和风险点。",
+        "ai_value": "AI 模拟购物助手的购买行为，风险模型逐笔评分，帮助发现超支、买偏或结账受骗的问题。",
+        "differentiation": "它把代购风险检查提前到真实交易之前。接入现有付款系统要改多少，可能影响团队是否愿意用。"
       },
       "technical_analysis": {
-        "disclosed_facts": "代码采用 MIT 开源许可；/secret 用于遮蔽密钥（访问服务的凭证）。",
-        "possible_approach": "如果自己做，可以先接入各助手的对话和待批准操作，再同步到手机，将批准结果传回对应助手。",
-        "tradeoffs": "最容易出错的是手机批准与实际操作的对应关系；若显示旧状态，用户可能放行原本没想执行的改动。",
-        "unknowns": "沿用已有订阅时，具体支持哪些套餐？"
+        "disclosed_facts": "介绍称风险模型用 5200 万笔实际交易训练，并为每笔交易评分。",
+        "possible_approach": "如果自己做，可以先设定预算和购买要求，让 AI 在测试商店下单，再对照订单标出违规处。",
+        "tradeoffs": "难在准确判断“买偏了”。如果只看金额，没超预算但买错商品的订单也可能漏报。",
+        "unknowns": "具体支持哪些付款渠道和身份核验服务，介绍没有列出。"
       },
       "transferable_insights": [
-        "做需要人工批准的长任务工具时，可以把待确认操作送到手机，让用户不必一直守在电脑旁。"
+        "做能替用户下单的助手时，可以把预算和购买要求写成测试条件，别只检查付款是否成功。"
       ],
       "validation_questions": [
-        "用一份已有订阅，检查能否启动对应助手。",
-        "电脑端任务状态变化后，检查手机是否仍能批准过期操作。"
+        "给出一笔未超预算但买错商品的测试订单，它能否标出偏离要求？",
+        "店铺正在使用的付款渠道，能否用于模拟测试？"
       ],
       "category": "开发工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我看重的是离开电脑后还能批准下一步；但手机显示的操作能否跟上电脑端变化，最影响我是否敢用。"
+      "overall_reason": "我看重的是把预算和购买要求也纳入结账测试；但风险分数能否准确识别偏离要求，仍需验证。"
     },
     {
-      "id": "1384887",
-      "name": "Tower of HN",
-      "name_zh": "Tower of HN",
-      "tagline_zh": "走进 Hacker News，听评论被朗读出来",
-      "description_zh": "它把 Hacker News 首页变成一座动态高塔：每层是一篇帖子，每桌是一串讨论，评论到来时按原文朗读，每人有自己的声音，会转向回复对象，并在讨论激烈时站起来。你可以拖动底部时间线，从第一条评论回放某层讨论，或点击 Lean back 自动游览；可免费在浏览器使用，无需注册。",
-      "intro_zh": "给想听 Hacker News 讨论的人，把帖子变成可逛的楼层，用不同声音朗读评论。",
-      "url": "https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/SI54LLQYJG2FOM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/03adf57f-591c-484c-84d6-8c4f1cb2d93d/b45a989a64abbdf4481b401d4801d3118382ec8833609d646a1f091f42b3cbf4.jpeg?auto=format",
-      "votes_count": 159,
+      "id": "1259002",
+      "name": "AIWriteBook",
+      "name_zh": "AIWriteBook",
+      "tagline_zh": "按你的口吻写书、改稿、排版并发行",
+      "description_zh": "AIWriteBook 主打从构思或 Word 草稿开始，按作者口吻完成写作和出版准备，在同一工作区支持 30 多种语言合写、全稿审阅及逐条接受或拒绝修改。它可导出印刷用 PDF、封面展开图和 EPUB 电子书，再用免费 Chrome 扩展填写 KDP（亚马逊自助出版平台）表单来协助上架，也支持绘本、漫画和有声书；厂商称已有超过 5 万名作者使用。",
+      "intro_zh": "给准备自行出书的作者用，从构思或 Word 草稿开始写、改和排版，整理成出版文件。",
+      "url": "https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/2dafe5be-dbaa-4b61-8f41-b63a07c7185e/b2c7d5e32b31f112dcd13a325a60ede483a343a11980715c5915b84a5e2937b1.jpeg?auto=format",
+      "votes_count": 196,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "听讨论和回放的用途清楚，但是否比读文字省力还未确认。"
+          "reason": "作者和多工具切换的问题很明确，但实际省时多少尚无验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "回放时如何对齐朗读与人物动作，是具体且影响理解的问题。"
+          "reason": "整本书修改时如何保持前后一致是具体难题，但实现方式未披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "用人物朝向表达回复对象，可借给多人讨论回放。"
+          "reason": "逐条确认修改的做法可借给报告和长文编辑器。"
         }
       },
       "product_analysis": {
-        "target_problem": "常看 Hacker News、又不想一直盯着文字的人可能会需要它。长回复串里，辨认谁在接谁的话也可能费力。",
-        "workflow": "在浏览器进入高塔听评论；拖动底部时间线可从首条评论回放某层，按 Lean back 则自动游览。",
-        "ai_value": "介绍没提 AI，主要靠评论朗读、楼层布局和人物动作改变浏览方式。",
-        "differentiation": "听评论可以少盯文字；但想快速扫出重点的人，可能不愿等逐条朗读。"
+        "target_problem": "自行出书的作者，以前可能要搭配写作、编辑、排版和封面工具，现在可以把这些工作集中处理。",
+        "workflow": "从构思或 Word 草稿开始合写，审阅全稿并逐条接受或拒绝修改。随后导出出版文件，用扩展填写 KDP 表单。",
+        "ai_value": "AI 辅助合写和改稿，主打保留作者口吻；能否稳定保留个人风格，需要拿真实书稿检查。",
+        "differentiation": "省去不同工具间的文件交接。已有成熟排版习惯的作者，可能不愿换掉熟悉的软件。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "提供印刷用 PDF、封面展开图和 EPUB 导出，以及填写 KDP 表单的 Chrome 扩展。",
+        "possible_approach": "如果自己做，可以先保存书稿和书籍资料，再让 AI 参照作者样文提出修改。作者逐条确认后，生成出版文件，再把资料填入表单。",
+        "tradeoffs": "全稿修改难在前后统一。若各章的人物称呼或术语被改得不一致，作者仍要通读核对。",
+        "unknowns": "全稿审阅支持多长的书，介绍没说明。"
+      },
+      "transferable_insights": [
+        "做报告或长文编辑器时，可以把修改拆成可逐条接受或拒绝的建议，避免直接覆盖原稿。"
+      ],
+      "validation_questions": [
+        "选取多章反复出现同一人物的书稿，改稿后称呼是否仍然一致？",
+        "导出的印刷 PDF 能否通过 KDP 的文件检查？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重作者能逐条决定改不改；还要确认被拒绝的改法会不会在下一轮再次出现，造成反复纠正。"
+    },
+    {
+      "id": "1386062",
+      "name": "Claude Cross-Project Messaging",
+      "name_zh": "Claude Cross-Project Messaging",
+      "tagline_zh": "让你的 Claude 项目彼此交流",
+      "description_zh": "不同 Claude 项目可互发消息、提问并交换上下文（回答问题所需的背景资料），无需手动复制粘贴，其他项目的回答可直接出现在当前对话中。你可以逐条批准消息、允许持续通信，或在项目设置中关闭消息功能。",
+      "intro_zh": "给同时使用多个 Claude 项目的人，在当前对话里向其他项目提问并接收回答。",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/IKDPB44LTGOUG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/256c07b7-d353-4588-9242-f66776fce639.jpeg?auto=format",
+      "votes_count": 177,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "跨项目复制粘贴的麻烦和替代方式都很清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "共享范围如何限制是具体难题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "逐条批准与持续许可的组合可借给多工作区工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要借用另一个 Claude 项目的上下文时，以前要手动复制粘贴，现在可以直接跨项目提问。",
+        "workflow": "在当前对话里向另一项目提问，答案回到这里。消息可逐条批准、持续允许或关闭。",
+        "ai_value": "介绍没提 AI 的具体作用，主要靠项目间传递消息和上下文来减少手动操作。",
+        "differentiation": "省掉手动搬资料，但不愿开放持续通信的人，可能仍要频繁批准消息。"
       },
       "technical_analysis": {
         "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先把帖子、讨论串对应到楼层和桌子，再把评论的朗读、回复对象和人物动作放到同一条时间线上，支持回放。",
-        "tradeoffs": "最容易出错的是回放时声音与人物转向没对齐。用户可能误以为一句话在回应另一个人。",
-        "unknowns": "拖动时间线后，人物朝向是否也会恢复到对应时刻，介绍没说明。"
+        "possible_approach": "如果自己做，可以先确认目标项目和许可，再发送问题及允许共享的上下文，最后把回答放回原对话。",
+        "tradeoffs": "难点是限定消息能带走哪些资料。范围过大，可能把不想共享的内容发给另一项目。",
+        "unknowns": "持续通信的许可是针对指定项目，还是覆盖所有项目？"
       },
       "transferable_insights": [
-        "做多人讨论回放时，可以让发言者面向回复对象，帮助用户看出谁在回应谁。"
+        "做多工作区工具时，可提供逐条批准和持续许可两档，让用户按信任程度选择。"
       ],
       "validation_questions": [
-        "拖到一条回复前再播放，发声人物是否朝向它实际回复的人？",
-        "只听一段多人讨论，能否分清不同发言者？"
-      ],
-      "category": "社交生活",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重从首条评论补听上下文；但长讨论能否让人听明白，而不只是看起来热闹，还需要试用确认。"
-    },
-    {
-      "id": "1363354",
-      "name": "Canva Dream Lab",
-      "name_zh": "Canva Dream Lab",
-      "tagline_zh": "Canva 重新打造的图像、视频与音频 AI 创作空间",
-      "description_zh": "Dream Lab 是 Canva 重新打造的 AI 创作空间，可从文字提示、参考图或现成生成方案开始，切换模型生成图片、视频片段、音乐和音效。结果可在 Canva 中裁剪、调整尺寸并发布，支持 Canva Craft、GPT Image、Minimax、Seedance 等模型，向 Free、Pro 和 Business 方案开放。",
-      "intro_zh": "给运营和设计人员用，从文字、参考图或现成方案生成素材，再放进 Canva 编辑发布。",
-      "url": "https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/U5AM7JUGCRXBIT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/478582f1-4178-4fd9-a67d-5c7d21c1436b.avif?auto=format",
-      "votes_count": 104,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "从生成到编辑发布的用途清楚，但实际省时程度尚未验证。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "切换模型时如何处理输入差异是具体问题，但实现细节未披露。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "把生成结果直接交给编辑器，适合已有编辑功能的创作产品借鉴。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "运营和设计人员做宣传素材时，需要的不只是一张生成图，还要把它改成能发布的成品。",
-        "workflow": "用文字、参考图或现成方案起步，按需切换模型生成，再打开到 Canva 裁剪、改尺寸并发布。",
-        "ai_value": "AI 负责生成图片、视频片段、音乐和音效。",
-        "differentiation": "已有 Canva 工作习惯的人可以接着编辑；其他团队可能不愿为此更换编辑环境。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍列出 Canva Craft、GPT Image、Minimax、Seedance 等模型，并支持切换模型。",
-        "possible_approach": "如果自己做，可以先提供统一输入页，再按各模型要求整理文字和参考图，最后把结果送进编辑器。",
-        "tradeoffs": "难点是处理各模型可能存在的输入差异。切换时若参考图不能沿用，用户可能得重新准备素材。",
-        "unknowns": "介绍没有说明各方案的生成额度。"
-      },
-      "transferable_insights": [
-        "做带编辑器的创作产品时，可在生成结果旁放“继续编辑”，让用户直接修改素材。"
-      ],
-      "validation_questions": [
-        "把一张生成图打开到 Canva，能否直接调整尺寸？",
-        "切换到另一模型后，原参考图能否继续使用？"
-      ],
-      "category": "设计创意",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "最具体的好处是把生成接到后续编辑上；最影响判断的是切换模型是否需要重做输入。"
-    },
-    {
-      "id": "1384116",
-      "name": "Traversal: Remote Desktop",
-      "name_zh": "Traversal: Remote Desktop",
-      "tagline_zh": "在 iPhone 上远程查看 Mac 桌面",
-      "description_zh": "可在 iPhone 或 iPad 上实时查看 Mac 的实际屏幕；厂商称，家中网络使用 Sharp Text 的 4:4:4 色彩（完整颜色采样）时最高每秒 120 帧，外出经 Tailscale（连接异地设备的组网工具）使用 4:2:0 色彩（减少颜色采样）时最高每秒 60 帧。无需 Traversal 账户，会话采用端到端加密，即内容在发送端加密、接收端解密。",
-      "intro_zh": "给需要远程看屏的 Mac 用户，在 iPhone 或 iPad 上实时查看电脑当前画面。",
-      "url": "https://www.producthunt.com/products/traversal-remote-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/E5SHKV5UBDJMZ4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/5865eb35-ccb1-454a-a5e2-f42cb9379cfa/93112ebd4ec331ce1526201f603f7ae61b70349dc7d7e4a34d66fda3bd4ab53e.jpeg?auto=format",
-      "votes_count": 94,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "使用场景明确，但手机看屏的实际体验尚未验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "文字清晰度与传输负担之间，有具体的取舍问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "按网络场景设置画质预设，可借给其他远程看屏产品。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "Mac 不在手边时，用户仍可能需要查看屏幕内容。手机屏幕较小，文字是否清楚尤其重要。",
-        "workflow": "在家通过家庭网络查看 Mac 屏幕；外出则通过 Tailscale 连接后查看。介绍没有交代首次连接步骤。",
-        "ai_value": "介绍没提 AI，主要靠实时传屏和不同色彩采样方式改善观看体验。",
-        "differentiation": "省去注册 Traversal 账户这一步；但外出需要 Tailscale，额外配置可能让人不愿换用。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍明确提到两种色彩采样模式、外出经 Tailscale 连接，以及会话端到端加密。",
-        "possible_approach": "如果自己做，可以先连续捕获 Mac 屏幕，压缩后传到手机显示，再按网络条件调整画质。",
-        "tradeoffs": "难点是兼顾文字清晰和传输量。网络吃紧时，可能要在画面卡顿和文字变糊之间取舍。",
-        "unknowns": "外出使用前，用户需要怎样配置 Tailscale？"
-      },
-      "transferable_insights": [
-        "做远程看屏产品时，可以按家中和外出分别设置画质预设，减少用户理解颜色采样参数的负担。"
-      ],
-      "validation_questions": [
-        "外出连接后，手机上能否读清 Mac 文档里的小字号文字？",
-        "没有用过 Tailscale 的人，能否独立完成首次外出连接？"
+        "逐条批准前，能否看见这条消息将发送的完整内容？",
+        "关闭消息后，再发起跨项目请求，检查是否确实被阻止。"
       ],
       "category": "效率工具",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重手机上能读清电脑文字，而非最高帧率；外出模式能否保住小字可读性，还要实测。"
+      "overall_reason": "我看重回答能留在当前对话，少一次手工搬运；最影响判断的是用户能否看清每次共享的内容。"
     },
     {
-      "id": "1383461",
-      "name": "ElevenLabs Voice Design v4",
-      "name_zh": "ElevenLabs Voice Design v4",
-      "tagline_zh": "用简单的文字描述，创建逼真的 AI 声音",
-      "description_zh": "使用 Voice Design v4 AI 变声工具改变你的声音。通过 Eleven v4，为游戏、配音、有声书等创建独特的角色声音。",
-      "intro_zh": "给游戏、配音和有声书创作者用，把对声音的文字描述变成角色声音。",
-      "url": "https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/WX75XGT7PG7A7D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/18c9e832-578d-41e3-a058-9eba6db94637.webp?auto=format",
+      "id": "1386770",
+      "name": "ZigZag",
+      "name_zh": "ZigZag",
+      "tagline_zh": "面向机器刺绣的现代工具",
+      "description_zh": "ZigZag 是一款免费、开源（代码公开）的机绣编辑器，适用于桌面电脑、平板和网页。可以导入 SVG 图形（放大后仍清晰）或从头绘制，使用 11 种针迹类型，借助内置 AI 助手查找缝制问题，再导出 PES/DST（刺绣机读取的针迹文件）或直接发送到机器。",
+      "intro_zh": "给机绣设计者用的编辑器，用来制作刺绣图案、检查缝制问题，再把设计交给机器。",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/XEV7VMXSHEOQ6F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/336ae6cd-8e45-4f34-9eb1-e2e2090806ce.jpeg?auto=format",
+      "votes_count": 140,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "设计、查错和输出的用途清楚，机器适配范围仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "针迹检查有具体难点，但介绍没讲判断方法。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把生产问题检查放进设计过程，可借给其他制作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "做机绣图案的人，需要把图形安排成机器能缝的针迹。图案看着正常，也可能存在上机后才暴露的缝制问题。",
+        "workflow": "导入图形或从空白绘制，用提供的针迹类型编辑，并借助 AI 查找问题。完成后导出文件，或直接发送给机器。",
+        "ai_value": "AI 用于辅助发现缝制问题。它是否能减少试绣返工，需要实际检验。",
+        "differentiation": "编辑和缝制检查放在一起，便于边改边查。已有设计文件较多的人，可能会顾虑旧文件能否继续编辑。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持 SVG 导入、11 种针迹和 PES/DST 导出；内置 AI 助手，未说明具体实现。",
+        "possible_approach": "如果自己做，可以先把图形变成按顺序落针的路线，再检查落针是否过密，让 AI 解释警告，最后导出机器文件。",
+        "tradeoffs": "难在判断针迹密度是否适合实际布料。若判断失准，用户可能上机后才发现布料起皱。",
+        "unknowns": "直接发送功能支持哪些刺绣机，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做面向机器的设计工具时，可以在导出前标出问题的具体位置，让用户回到对应位置修改，而不只提示“文件有错”。"
+      ],
+      "validation_questions": [
+        "用一份刻意把落针排得过密的图案，检查 AI 能否指出问题？",
+        "向手头的刺绣机直传小样，检查机器能否正常接收？"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重提前发现缝制问题，避免做完图才发现不能顺利缝。最影响判断的是，检查是否考虑实际使用的布料。"
+    },
+    {
+      "id": "1386818",
+      "name": "Willow Notetaker for iOS",
+      "name_zh": "Willow Notetaker for iOS",
+      "tagline_zh": "随身携带的会议笔记",
+      "description_zh": "Willow Notetaker 即将推出 iOS 版，可直接在 Willow 应用里记笔记。你可以回看转写文本、查看决策和待办事项，也可以向 Willow 询问漏掉的细节。",
+      "intro_zh": "给需要用手机跟进会议的人，用 Willow 记笔记、查会议内容，并追问遗漏的细节。",
+      "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YYWKUQDXJEBTJM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/a099cb15-6ee6-4dc8-b173-1e7a3bb46529/791097d132adb1678e883c6350ae2e168781b748d5530fe0f9c6374f61d073a1.jpeg?auto=format",
+      "votes_count": 115,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "手机上查会议结论和待办的用途清楚，但会议内容如何进入应用尚不明确。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "如何避免把讨论误当待办，是具体且影响使用的问题，但实现未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "先呈现结论和待办、再允许追问细节的安排，可以借到其他记录工具中。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "会后要确认某项决定、安排下一步任务的人，需要回查会议内容。长篇转写保留了细节，但找一个结论可能要反复翻。",
+        "workflow": "在 Willow 应用里记笔记，再回看转写、决策和待办；不清楚某个细节时，向 Willow 提问。",
+        "ai_value": "介绍没提 AI，主要靠手机端查阅和提问来改善体验，不能据此确认答案如何生成。",
+        "differentiation": "能直接查看决策和待办，可能少翻一些转写；若需要改变现有记录习惯，用户可能不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "将推出 iOS 版；介绍没说转写和问答具体用什么技术。",
+        "possible_approach": "如果自己做，可以先把会议内容转成文字，再提取决策和待办；回答问题时，先找到相关原文，再据此作答。",
+        "tradeoffs": "提取待办时若把讨论中的建议当成正式承诺，用户可能误以为有人已经答应执行。",
+        "unknowns": "会议内容如何进入应用，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做客服或项目记录工具时，可以先呈现结论和下一步，让只想跟进任务的人少翻全文，再支持追问细节。"
+      ],
+      "validation_questions": [
+        "核对一场含未定事项的会议，待办是否误把建议当成承诺？",
+        "尝试在 iOS 版打开一份已有会议记录，能否继续查看？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重直接查看决策和待办，方便会后跟进；最影响判断的是，这些内容能否忠实保留讨论里的条件。"
+    },
+    {
+      "id": "1375497",
+      "name": "Lanes by Polylane",
+      "name_zh": "Lanes by Polylane",
+      "tagline_zh": "持续改进软件的自主代理",
+      "description_zh": "Lanes 是持续改进软件的自主代理：给它一个目标，例如将结账耗时保持在 300 毫秒以内，它会在指标偏离时查看指标、日志和代码，提交修复代码供审核，再检查指标是否恢复。你也可以分别让代理关注错误、云费用或注册流失，让它们持续跟进这些目标。",
+      "intro_zh": "给维护线上软件的研发团队用，设定性能等目标后，让代理排查指标异常并提交修复代码。",
+      "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CWWCLEUFM3CMWJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/15cbbb92-30c9-4384-a8f2-6fa678f26fc7.png?auto=format",
+      "votes_count": 109,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "维护目标和处理动作清楚，实际修复效果待确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "找准异常原因并验证修复结果，是具体且重要的技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按指标拆分维护任务的做法明确，可借用于监控类产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要守住线上性能目标的研发团队，可能随时遇到异常，排查时还得对照运行记录和代码。",
+        "workflow": "设定目标，例如结账耗时低于 300 毫秒；偏离时，代理检查指标、日志和代码，提交修改，再核对指标。",
+        "ai_value": "介绍没明确提 AI，重点是让自主代理接手发现异常后的排查和修复提议。",
+        "differentiation": "从排查推进到提交修改，可能减少手动修复的工作；但团队仍可能需要花时间审核生成的改动。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到指标、日志和代码这三类输入，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先监测目标，再用 AI 程序阅读相关日志、生成修改，审核生效后重新测量指标。",
+        "tradeoffs": "最难的是找准指标变差的原因；猜错后，代码改了，原问题却还在。",
+        "unknowns": "介绍没说用测试环境还是线上数据来确认指标恢复。"
+      },
+      "transferable_insights": [
+        "做监控工具时，可以按性能、费用分别设任务，让每个任务只追一个明确目标。"
+      ],
+      "validation_questions": [
+        "给它一个原因已知的性能故障，提交的修改能否找准原因？",
+        "它报告恢复时，能否指明所用指标及测量环境？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重它在提交修改后还核对目标指标；但验证发生在哪个环境，直接影响能否把结果当作线上问题已解决。"
+    },
+    {
+      "id": "1369796",
+      "name": "NotClass",
+      "name_zh": "NotClass",
+      "tagline_zh": "配有 AI 老师、但不替你思考的白板",
+      "description_zh": "说出你认为会发生什么，NotClass 会把它画在白板上并演示，让你看到想法在哪里不成立，再给你一个可拖动的对象和一个问题，而不只是另一段文字。你可以用语音或文字提问，也可以加入自己的课程内容；可免费试用。",
+      "intro_zh": "给想检查自己理解的学习者，把想法画成白板演示，再用动手操作和回答问题继续学。",
+      "url": "https://www.producthunt.com/products/notclass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/PJG2COWNUZDPUH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/aba7e195-1515-41c9-a81f-25e6d71e068c/61f9edecb013981fc2111ff47a2e41da5f9e0e5d37ab26106bfb2e86e86287b3.png?auto=format",
       "votes_count": 108,
       "scores": {
         "product_value": {
-          "score": 3,
-          "reason": "使用场景清楚，声音质量和实际可用程度仍需试听。"
+          "score": 4,
+          "reason": "检验理解的场景清楚，但演示能否可靠地暴露错误还需确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "角色音色能否在长段内容中保持一致，是具体的技术问题。"
+          "reason": "把自然语言变成可靠演示有具体难点，但实现资料少。"
         },
         "transferability": {
           "score": 4,
-          "reason": "让用户用日常语言描述目标，可借用于其他创作工具。"
+          "reason": "先预测、再操作和回答问题的做法，可借用于有明确规则的教学。"
         }
       },
       "product_analysis": {
-        "target_problem": "创作者为角色找声音时，需要把脑中的声音要求变成可听的结果，才能判断是否合适。",
-        "workflow": "用文字描述想要的声音，再创建角色声音。简介也提到变声，但没交代录音如何输入。",
-        "ai_value": "AI 负责按描述创建声音。“逼真”是产品宣传的效果，需要试听确认。",
-        "differentiation": "文字描述可能方便创作者尝试不同声音方向；但已有固定角色音色的人，可能不愿换掉熟悉的听感。"
+        "target_problem": "学习者想确认自己理解得对不对时，需要找到推理在哪一步失效，而不只读到一个结论。",
+        "workflow": "用语音或文字说出自己的判断，查看白板演示，再操作给出的对象、回答问题。也可以加入自己的课程内容。",
+        "ai_value": "AI 负责把用户描述变成白板内容，并给出下一步问题；介绍没说明它如何判断用户是否理解正确。",
+        "differentiation": "相比只给文字解释，它增加了动手检验。只想尽快查到答案的人，可能不愿多做这些步骤。"
       },
       "technical_analysis": {
-        "disclosed_facts": "介绍提到用文字创建 AI 声音和 AI 变声，没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先收集用户对音色的描述，再让语音生成模型按要求读固定台词，供用户试听后修改描述。",
-        "tradeoffs": "同一角色说长段台词时，音色可能逐渐变化，让听众觉得中途换了配音者。",
-        "unknowns": "文字创建声音和变声是两个独立功能，还是必须一起使用？"
+        "disclosed_facts": "介绍提到 AI 老师和语音输入，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先让 AI 把说法拆成对象和关系，再用预设规则生成可操作的演示，围绕结果提问。",
+        "tradeoffs": "最容易错在把说法转成演示。若错误假设也能顺畅播放，学习者可能把画面连贯误当成推理正确。",
+        "unknowns": "加入自己的课程后，哪些内容能转成可操作的演示？"
       },
       "transferable_insights": [
-        "做插画风格等可自定义的创作工具时，可以让用户先用日常语言描述目标，不要求先学专业参数。"
+        "做理科练习工具时，可以让学生先预测结果，再调一个条件观察变化，最后解释差异。"
       ],
       "validation_questions": [
-        "不上传录音，只写声音描述，能否得到可试听的角色声音？",
-        "用同一角色声音读较长台词，前后音色是否一致？"
-      ],
-      "category": "AI工具",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "我更看重它让角色设想有机会先被听见；但长段配音能否保持同一音色，会直接影响它能否用于成品。"
-    },
-    {
-      "id": "1384281",
-      "name": "Learning Loop Lab",
-      "name_zh": "Learning Loop Lab",
-      "tagline_zh": "用动态图解学习人工智能",
-      "description_zh": "提供 12 门免费课程、276 个课时，覆盖人工智能、前端、后端、数据库、系统设计、开发运维、安全、算法和移动开发。可以逐步查看演示，观察其中的运行过程。",
-      "intro_zh": "给学习人工智能和软件开发的人，用动态图解逐步查看技术概念的运行过程。",
-      "url": "https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/M2H7HNZPVUL2A5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/c1ee3c23-7326-4261-a9e4-65e6dd0a7974.jpeg?auto=format",
-      "votes_count": 95,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "学习对象和演示方式清楚，能否帮助掌握知识还待确认。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "图解简化后如何保持规则准确，是具体问题，但实现未披露。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "把过程拆成可逐步查看的图解，能借用于技术文档和培训。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "自学编程时，算法和系统内部如何运转不容易直接看到。学习者可能记住术语，却没弄懂每一步如何衔接。",
-        "workflow": "选择课程和课时，再按步骤查看图解展示的运行过程。",
-        "ai_value": "人工智能是学习主题之一。介绍没说用 AI 辅助教学，主要呈现方式是动态图解和逐步演示。",
-        "differentiation": "相比只读说明，逐步演示可能减少在脑中还原过程的负担。已有课程的用户，可能不愿重新走一遍学习内容。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "介绍提到动态图解和逐步演示，没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先列出一个示例每一步的数据变化，再按顺序画成图，让用户用按钮逐步查看。",
-        "tradeoffs": "最容易错在省掉关键条件。图解即使连贯，也可能让用户把只适用于某个例子的步骤当成通用规则。",
-        "unknowns": "演示是固定动画，还是能随输入变化的可运行示例？"
-      },
-      "transferable_insights": [
-        "做技术文档时，可以在概念旁放一个逐步变化的小例子，适合解释排队、数据流转这类过程。"
-      ],
-      "validation_questions": [
-        "找一节自己熟悉的算法课，核对图示每一步是否符合算法规则。",
-        "检查能否更换示例输入，让图解展示相应变化。"
+        "给出一个明显错误的判断，检查演示能否暴露错误。",
+        "拖动对象后，检查后续问题是否跟着操作结果变化。"
       ],
       "category": "教育学习",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "我看重能逐步查看运行过程，而不只看最终结果；但演示是否允许改变输入，影响它能否帮助用户探索新问题。"
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重让用户先作判断，给后续教学留下具体依据；最影响判断的是，它能检验推理，还是仅把说法画得令人信服。"
     },
     {
-      "id": "1384790",
-      "name": "Blood Browser",
-      "name_zh": "Blood Browser",
-      "tagline_zh": "A 26 MB headless browser written from scratch in Blood",
-      "description_zh": "We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.",
-      "intro_zh": "",
-      "url": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/SORMKMIBLP37HL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/27a7a903-005b-4cef-955a-c679b1efbc86.png?auto=format",
-      "votes_count": 201,
+      "id": "1385486",
+      "name": "visiongrep",
+      "name_zh": "visiongrep",
+      "tagline_zh": "为 AI 助手打造的命令行图片搜索工具",
+      "description_zh": "这是一个命令行工具（通过输入文字指令操作），能根据文字描述、示例照片或两者组合，在文件夹里找图片。它在本地运行 CLIP（匹配文字与图片内容的模型），无需上传或 API 密钥（调用在线服务的凭证），面向 Claude Code、Codex 等 AI 编程助手，也支持手动使用，按 MIT 开源许可发布。",
+      "intro_zh": "给用 AI 编程助手处理本地素材的人，按文字描述或示例图，在文件夹里寻找需要的图片。",
+      "url": "https://www.producthunt.com/products/visiongrep?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/WCKAY5KGJWU4IF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/91117e60-7924-4f32-9bec-58ee70f48402.jpeg?auto=format",
+      "votes_count": 101,
       "scores": {
         "product_value": {
-          "score": null,
-          "reason": "分析生成失败"
+          "score": 4,
+          "reason": "本地按内容找图的用途清楚，检索准确度未验证。"
         },
         "technical_insight": {
-          "score": null,
-          "reason": "分析生成失败"
+          "score": 3,
+          "reason": "文字与示例图共同检索时，如何取舍条件是具体问题。"
         },
         "transferability": {
-          "score": null,
-          "reason": "分析生成失败"
+          "score": 4,
+          "reason": "文字和示例图双入口，可借给素材检索产品。"
         }
       },
-      "product_analysis": {},
-      "technical_analysis": {},
-      "transferable_insights": [],
-      "validation_questions": [],
-      "category": "",
-      "overall_suggestion": "生成失败",
-      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
-      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "id": "1383496",
-      "name": "Reverse API Engineer",
-      "name_zh": "Reverse API Engineer",
-      "tagline_zh": "Turn websites into typed API clients",
-      "description_zh": "Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.",
-      "intro_zh": "",
-      "url": "https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/QDJFKM7SDECVJ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/00bcb23e-833e-4cc5-9893-0d1f7cfbe356/5f65fe3a5c99f054b02197bd8683228ea9069526a2b1a97144e2823a2b9f9f9a.gif?auto=format",
-      "votes_count": 130,
-      "scores": {
-        "product_value": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "technical_insight": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "transferability": {
-          "score": null,
-          "reason": "分析生成失败"
-        }
+      "product_analysis": {
+        "target_problem": "开发者处理本地素材时，可能知道要什么画面，却不知道文件名，难以直接定位。",
+        "workflow": "指定文件夹，提供文字描述、示例照片或两者，再由工具查找图片。",
+        "ai_value": "AI 负责把描述或示例图与文件夹中的图片做内容匹配。",
+        "differentiation": "可交给编程助手找图，减少手动检索；但不熟悉命令行的人可能不愿学指令。"
       },
-      "product_analysis": {},
-      "technical_analysis": {},
-      "transferable_insights": [],
-      "validation_questions": [],
-      "category": "",
-      "overall_suggestion": "生成失败",
-      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
-      "scoring_error": "Unterminated string starting at: line 24 column 24 (char 940)"
-    },
-    {
-      "id": "1380003",
-      "name": "Hy4.1-flash",
-      "name_zh": "Hy4.1-flash",
-      "tagline_zh": "Tencent's cost-efficient 220B model, 1M context, with vision",
-      "description_zh": "Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.",
-      "intro_zh": "",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/GEVTL52NNR32FN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/a608c1eb-48e7-4532-85f0-6941b0fba034.png?auto=format",
-      "votes_count": 123,
-      "scores": {
-        "product_value": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "technical_insight": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "transferability": {
-          "score": null,
-          "reason": "分析生成失败"
-        }
+      "technical_analysis": {
+        "disclosed_facts": "使用本地 CLIP 模型，不上传图片、不需 API 密钥，代码按 MIT 许可开源。",
+        "possible_approach": "如果自己做，可以先用模型把图片转成数值表示并保存，再同样转换查询，按相似程度返回候选图片。",
+        "tradeoffs": "最难的是匹配细节；若只看出题材相近、忽略颜色要求，用户还得逐张核对。",
+        "unknowns": "文字与示例图要求冲突时，会优先按哪一个找？"
       },
-      "product_analysis": {},
-      "technical_analysis": {},
-      "transferable_insights": [],
-      "validation_questions": [],
-      "category": "",
-      "overall_suggestion": "生成失败",
-      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
-      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
+      "transferable_insights": [
+        "做素材库时，可同时提供文字和示例图入口，让用户说不清需求时也能开始找。"
+      ],
+      "validation_questions": [
+        "用确定含有目标图片的文件夹，搜索具体颜色要求，检查目标能否排在前面。",
+        "输入内容相冲突的文字和示例图，检查结果偏向哪一个条件。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "不用上传图片是明确的好处；检索结果是否足够准，决定了能否真省下人工挑图的时间。"
     }
   ]
 }
