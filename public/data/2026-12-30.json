@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-30",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2026-12-31T23:29:59+08:00",
+  "generation_error": true,
+  "products": [
+    {
+      "id": "1348439",
+      "name": "Dingbat",
+      "name_zh": "Dingbat",
+      "tagline_zh": "告诉你刚才哪个应用响了提示音的免费 Mac 小组件",
+      "description_zh": "Dingbat 是一款免费的 Mac 小组件，在你听到提示音却找不到来源时，显示对应的应用或网站，并带你返回。它还会把过去一天的通知分为需要立即处理和可以稍后处理两类，通知历史保存在你的 Mac 上。",
+      "intro_zh": "给听到提示音却找不到来源的 Mac 用户，标出发声的应用或网站，并带你返回处理。",
+      "url": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/7KMBK3M6WGC5HY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format",
+      "votes_count": 232,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "声音来源不明的场景清楚，也提供了回到来源的入口。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "识别通知对应的具体网站有实际难点，但实现方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把来源提示与返回入口放在一起，可借给多来源消息产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同时开着多个应用和网站的 Mac 用户，可能听到提示音，却不知道该回到哪里处理。",
+        "workflow": "查看小组件标出的应用或网站，再由它带回来源；也可查看过去一天按紧急程度分组的通知。",
+        "ai_value": "介绍没提 AI，主要靠标出通知来源、整理通知来改善体验。",
+        "differentiation": "它省去自行寻找声音来源的麻烦；但很少遇到这个问题的人，可能不愿多装一个小组件。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是 Mac 小组件，通知历史保存在本机。",
+        "possible_approach": "如果自己做，可以先验证能否取得通知来源，再关联到应用或网站并加上返回入口，最后用预设规则区分轻重缓急。",
+        "tradeoffs": "难点可能是把浏览器通知对应到具体网站。若只能识别浏览器，用户仍得自己找页面。",
+        "unknowns": "通知紧急程度依据什么判断，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做多来源消息工具时，可以把来源名称和返回入口放在一起，让用户看到提醒后能直接回去处理。"
+      ],
+      "validation_questions": [
+        "让同一浏览器的两个网站分别发通知，检查能否区分具体网站。",
+        "用即将开始的会议通知，检查是否被归入需要立即处理的一组。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重从提示音直接回到来源，少花时间寻找；能否准确区分浏览器里的不同网站，最影响判断。"
+    },
+    {
+      "id": "1390754",
+      "name": "Wislet",
+      "name_zh": "Wislet",
+      "tagline_zh": "用一座鲜活的三维小岛呈现你的天气",
+      "description_zh": "Wislet 用三维小岛显示天气：棕榈随风弯曲，水面随潮汐变化，日月对应室外位置，岛上的老人早晨钓鱼、下雨回家。它提供小组件和降雨、热带风暴、地震提醒，音乐在 iPhone 上边播放边创作；免费，无广告、无需账号，也不追踪用户。",
+      "intro_zh": "给喜欢直观看天气的 iPhone 用户，用一座随天气变化的小岛呈现室外状况。",
+      "url": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/437a827c-7800-412a-93f8-b21b15337a68/281edbc8ca7d21c260f228c69cfc38893ff48ad9af38174e7490ea3669e17330.png?auto=format",
+      "votes_count": 189,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "天气展示和预警用途清楚，但看图是否更方便还未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "天气数据与场景同步有具体问题可讨论，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "用画面展示日常状态、用通知提示事件，可借到其他状态页。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "如果只想快速感受外面什么样，逐项理解天气数据可能显得费劲。它适合偏好直观画面、顺手看天气的人。",
+        "workflow": "打开应用观察小岛，也可以使用小组件查看，并接收降雨、热带风暴和地震提醒。介绍没有说明具体设置步骤。",
+        "ai_value": "介绍没提 AI，主要靠随天气变化的场景动画来改善体验。",
+        "differentiation": "它把风变成树的弯曲、雨变成人物回家，少了一步自行想象；但习惯读精确数值的人可能不愿换用。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到三维场景随天气变化，以及音乐在 iPhone 上边播放边创作。",
+        "possible_approach": "如果自己做，可以先获取天气数据，再把风雨对应到树木和人物动作，数据更新时同步改变画面。",
+        "tradeoffs": "最容易出错的是数据已经变化，画面却还停在旧状态。用户可能把晴朗场景当成实时天气，误判室外情况。",
+        "unknowns": "介绍没说明天气和预警数据来自哪里。"
+      },
+      "transferable_insights": [
+        "做设备状态页时，可以让设备图随运行状态变化，异常时再发提醒，分别照顾日常查看和需要立即注意的情况。"
+      ],
+      "validation_questions": [
+        "实际开始下雨后，小岛画面是否及时跟着变化？",
+        "手机锁屏后，降雨提醒能否正常送达？"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "小岛可能让人更愿意常看天气，这是我最看重的好处；但预警数据来源不明，不能把提醒可靠性当成已知。"
+    },
+    {
+      "id": "1389964",
+      "name": "Left on README",
+      "name_zh": "Left on README",
+      "tagline_zh": "看看你如何对待编程助手，以及它们的使用成本",
+      "description_zh": "Left on README 读取编程助手保存在电脑上的聊天记录，展示你让助手等了多久、哪些问题未回答、哪些话反复说，并汇总 token（模型处理文字的计量单位）、子助手（被分派任务的辅助助手）和 MCP（助手连接外部工具的规范）调用，按 API（软件间交换数据的接口）价格估算费用。它支持 Claude Code、Codex、OpenCode、Gemini CLI、Copilot CLI 和 Grok Build，免费开源，在本机运行且不上传数据。",
+      "intro_zh": "给经常用编程助手写代码的人，从本机聊天记录里查看沟通习惯、用量和费用估算。",
+      "url": "https://www.producthunt.com/products/left-on-readme?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/OCPO3WDXN7SGSU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/82d0d2f4-30aa-45b4-aeb6-1060cf9a1ed2/860c8b286355339966ea193ae4d2599de81dd08bf3e4b3049c917a3d30ed0073.png?auto=format",
+      "votes_count": 144,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用对象和复盘内容清楚，但统计能带来多少改善仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "跨助手汇总用量有具体难点，但介绍未披露处理方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "单列未回复问题的做法，可以借到其他助手产品的复盘功能中。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "经常用编程助手的开发者，可能想知道哪些沟通反复发生。相关线索散在聊天记录里。",
+        "workflow": "工具读取本机保存的聊天。用户查看等待、漏答、重复内容，以及用量和费用汇总。",
+        "ai_value": "介绍没提用 AI 做分析，主要靠整理聊天记录来呈现协作习惯和消耗。",
+        "differentiation": "把沟通习惯和花费放在一起看。若用户只想核对实际账单，按接口价折算可能不够。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持六种编程助手的本机聊天记录，在本机运行且不上传数据，免费开源。",
+        "possible_approach": "如果自己做，可以先把不同助手的记录整理成统一格式，再识别问答间隔和重复内容，最后汇总用量并套用价格表。",
+        "tradeoffs": "汇总时要分清主助手与子助手的用量是否重叠。如果同一笔消耗出现两次，估算费用就会偏高。",
+        "unknowns": "费用估算采用哪个时间点的价格，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做助手使用报告时，可以把未回复的问题单列出来，让用户决定是否继续处理。"
+      ],
+      "validation_questions": [
+        "用一段已知包含子助手任务的记录，核对总用量是否被重复相加？",
+        "挑一段明确漏答的对话，检查它能否找出那条未回复问题？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重它能指出反复交代的内容，为整理固定说明提供线索；费用汇总是否重复计数，是最需要确认的问题。"
+    },
+    {
+      "id": "1390485",
+      "name": "workflou",
+      "name_zh": "workflou",
+      "tagline_zh": "AI 写好了你的应用，现在看看它如何运作。",
+      "description_zh": "workflou 读取应用代码，用通俗英语解释用户注册或付款时会发生什么。点击某一步，可以查看哪些情况会阻碍它，以及该把哪些代码行交给你的 AI；可在线使用，也可使用支持自带 AI 模型的 Mac 应用。",
+      "intro_zh": "给用 AI 写应用、又不熟悉代码的人，用英语解释注册或付款过程，并指出相关代码。",
+      "url": "https://www.producthunt.com/products/workflou?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/23QBKC22D5G4ZV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/c9d48b0f-5be6-4ea8-be49-43f94f5ceab6.png?auto=format",
+      "votes_count": 138,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用场景和帮助很清楚，但实际排错效果未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "如何把分散的代码还原成完整流程，是具体的技术难点。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把解释连回原始代码的做法，可借用于其他排错工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用 AI 做出应用后，产品负责人可能仍看不懂注册、付款如何完成，出错时也不知道该查哪段代码。",
+        "workflow": "让它读取应用代码，查看流程；点击某一步，查看阻碍条件和可交给 AI 的代码行。",
+        "ai_value": "它把代码变成通俗说明，方便继续向 AI 提问；模型在分析中具体做哪一步，介绍没说。",
+        "differentiation": "把流程说明和代码位置放在一起，可能减少翻找；但介绍只提到英语说明，中文用户可能仍需翻译。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "提供网页版和可自带 AI 模型的 Mac 应用。",
+        "possible_approach": "如果自己做，可以先找注册、付款的起点，再追踪相关代码，让模型按步骤解释并标出出处。",
+        "tradeoffs": "难在把一次操作涉及的代码找全。若漏掉付款确认等后续步骤，用户可能按不完整的说明排查。",
+        "unknowns": "自带模型时，代码是否仍会发送到 workflou 的服务？"
+      },
+      "transferable_insights": [
+        "做面向非技术用户的排错工具时，可把每条解释连到原始代码，方便使用者把问题交给开发者。"
+      ],
+      "validation_questions": [
+        "选一个已知会失败的注册流程，看它是否指出真正的阻碍条件。",
+        "在 Mac 版接入自带模型，检查应用代码实际发送到哪里。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最有用的是让用户向 AI 提问时带上具体代码；但它能否讲全注册、付款的实际过程，仍决定了说明是否可信。"
+    },
+    {
+      "id": "1388999",
+      "name": "GitHub Copilot Automations for JetBrains",
+      "name_zh": "GitHub Copilot Automations for JetBrains",
+      "tagline_zh": "在 JetBrains 编程软件中定时执行重复的 AI 编码任务",
+      "description_zh": "GitHub Copilot Automations 让开发者直接在 JetBrains 编程软件中安排周期性的 AI 编码任务，不用每次手动启动 Copilot 会话。它支持设置 cron 定时触发、用自动化模板创建流程，以及随时停止正在运行的任务。",
+      "intro_zh": "给用 JetBrains 写代码的开发者，把重复的 AI 编码任务安排成定时运行。",
+      "url": "https://www.producthunt.com/products/github-copilot?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SEGANDOH4IR5X6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/3bca6b0b-9edd-4000-a5e7-9d2fa5493bd7.png?auto=format",
+      "votes_count": 104,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "省去重复启动会话的操作，但适合自动执行的任务范围还不清楚。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "中途停止后如何处理未完成的修改，是一个具体的实现问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "模板配合定时执行，可以借给任务内容稳定的开发工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "反复执行同类编码任务的开发者，以前需要一次次手动开启 Copilot 会话，现在可以安排周期运行。",
+        "workflow": "用自动化模板创建流程，再设置重复执行的时间。任务按计划启动，需要时可以停止正在运行的任务。",
+        "ai_value": "AI 负责执行编码任务，定时规则负责启动。介绍没展开它能完成哪些具体开发工作。",
+        "differentiation": "省下的是每次手动发起任务的操作。如果输出仍需逐次大量修正，开发者可能不愿交给它自动执行。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持 cron（用表达式规定运行时间）触发、自动化模板和停止运行中的任务；介绍没说具体使用什么模型。",
+        "possible_approach": "如果自己做，可以先保存任务说明和运行时间，再按时启动 AI 编码，并为每次运行记录状态、提供停止控制。",
+        "tradeoffs": "最容易出问题的是停止后的代码状态。若任务只改了一部分文件就停下，用户可能得手动清理或恢复。",
+        "unknowns": "关闭 JetBrains 后，定时任务是否仍会执行？这决定了用户是否必须一直开着软件。"
+      },
+      "transferable_insights": [
+        "做定期检查类工具时，可以把任务说明做成模板，再让用户设置执行周期；适合内容稳定、需要反复运行的任务。"
+      ],
+      "validation_questions": [
+        "在临时项目里中途停止任务，检查是否留下未完成的文件修改。",
+        "关闭 JetBrains 后等到预定时间，检查任务是否实际启动。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重它让重复任务不再依赖人记着启动；但介绍没有具体任务示例，还不能判断省下的操作是否足以抵消检查结果的工作。"
+    },
+    {
+      "id": "1378899",
+      "name": "Fumadocs Factory",
+      "name_zh": "Fumadocs Factory",
+      "tagline_zh": "让文档随代码变化保持准确",
+      "description_zh": "Fumadocs Factory 会监测代码库，自动起草文档更新，供你审核和发布。可前往 factory.fumadocs.dev 开始使用。",
+      "intro_zh": "给维护开发文档的团队用，跟踪代码变化，起草文档更新，供维护者审核后发布。",
+      "url": "https://www.producthunt.com/products/fumadocs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/XKC5KD6TXR6LFX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/f5582e57-817a-4c8a-a618-b6e72084cca6.png?auto=format",
+      "votes_count": 90,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "代码变化后的文档维护需求明确，但草稿质量尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "找准受影响的文档是具体难点，介绍未交代实现方法。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "由变化触发更新草稿、再交给人审核的做法，适合持续维护的内容产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发团队修改代码后，需要让使用说明跟上。麻烦在于判断哪些文档受影响，再逐项修改。",
+        "workflow": "工具监测代码库并自动起草文档更新，用户审核后再发布。介绍没有展开接入步骤。",
+        "ai_value": "介绍没提 AI，主要靠监测代码变化和自动起草来减少手工整理，不能确定草稿是否由模型生成。",
+        "differentiation": "它可以减少人工起草更新内容的工作；但若审核仍需逐处翻代码，团队可能不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到监测代码库、自动起草文档更新，没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先比较修改前后的代码，再从现有文档中找相关段落，让模型起草修改，最后交给人审核。",
+        "tradeoffs": "最容易出错的是把代码变化对应到文档。若漏掉受影响页面，用户可能看到互相矛盾的新旧说明。",
+        "unknowns": "介绍没说草稿能否指出对应的代码变化，这会影响维护者核对内容的难度。"
+      },
+      "transferable_insights": [
+        "做开发工具的文档维护功能时，可以用代码变化触发更新草稿，并在发布前保留人工确认，减少维护者从头整理的工作。"
+      ],
+      "validation_questions": [
+        "做一次会影响使用说明的代码修改，检查对应文档是否被纳入更新。",
+        "检查每处修改建议能否追溯到具体代码变化。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "最有用的可能是少漏掉文档更新；如果它找不准受影响页面，自动起草也未必能减轻维护负担。"
+    },
+    {
+      "id": "1389133",
+      "name": "Remote for Aware Sessions",
+      "name_zh": "Remote for Aware Sessions",
+      "tagline_zh": "用链接分享编程助手的实时会话",
+      "description_zh": "把链接发给队友，他们无需账号就能在浏览器里看 Aware 的编程助手 Captain 实时工作，跟进对话、工具使用记录和输出。对方申请控制后，你决定是否允许其提问或指挥 Captain 改文件，还能设置时限或随时收回控制权。",
+      "intro_zh": "给使用 Captain 的开发团队，发链接让同事观看编码过程，再决定是否允许对方参与操作。",
+      "url": "https://www.producthunt.com/products/aware-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3ER5HWTJNKBYA2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/594ab2b1-e1b5-4c5f-86fd-e39f24eff07c.jpeg?auto=format",
+      "votes_count": 90,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "协作对象和参与方式清楚，实际省时程度尚未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "撤权能否及时生效会影响文件安全，是具体的技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "先旁观、后授权的做法可用于其他多人协作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者需要同事了解 Captain 正在做什么，又不想直接开放修改文件的权限。",
+        "workflow": "发出链接，同事免账号观看；对方申请控制后，你再授权，并可限时或收回。",
+        "ai_value": "Captain 接受同事的问题或改文件指令；介绍没说分享功能另外用了 AI。",
+        "differentiation": "旁观者不用注册；但没用 Captain 的团队可能不愿为此更换编程工具。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持浏览器实时查看对话、工具使用记录和输出，操作权限可限时、可收回。",
+        "possible_approach": "如果自己做，可以先把会话同步到只读网页，再开放授权操作，每次执行前检查权限是否仍有效。",
+        "tradeoffs": "最难的是及时收回权限。若系统仍接受旧页面发来的指令，对方就可能继续让助手改文件。",
+        "unknowns": "收回控制权后，已提交但尚未执行的改文件指令会怎样？"
+      },
+      "transferable_insights": [
+        "做协作工具时，可先让受邀者免注册旁观，需要操作时再由发起人授权。"
+      ],
+      "validation_questions": [
+        "收回权限后，在同事未刷新的页面尝试改文件，检查是否被拒绝。",
+        "只允许提问后，让同事请求修改文件，检查是否被拦住。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把讨论留在正在运行的会话里，可能减少同事补背景的麻烦；能否可靠地收回修改权限，仍需实测。"
+    },
+    {
+      "id": "1390446",
+      "name": "Tesser",
+      "name_zh": "Tesser",
+      "tagline_zh": "为每个编程助手和 Git 工作树配一台云端电脑",
+      "description_zh": "Tesser 为每个 Git 工作树（同一代码仓库的独立工作目录）提供一台 Linux 虚拟机（用软件隔出的电脑环境），运行开发服务器、测试和构建。代码保留在本地，改动文件经 SSH（加密远程连接）同步，应用仍从本机地址打开；支持 Claude Code、Codex、Cursor 等工具，1.0 起也能运行在自己的 AWS（亚马逊云）账户或 Linux 设备上。",
+      "intro_zh": "给并行使用多个编程助手的开发者，把各工作目录的测试、构建和开发服务器放到独立远端环境。",
+      "url": "https://www.producthunt.com/products/tesser-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/B3FNN3ZQ74FC6D?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/e4fc493a-ee1e-4d13-aa1e-044539e54c44.png?auto=format",
+      "votes_count": 87,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用人群和要移走的计算任务明确，但实际同步体验尚未确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "本地改动与远端测试能否保持一致，是具体且影响结果的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "保留本地操作入口、把耗资源任务移到远端的做法可以借用。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同时用多个编程助手时，本机若还要跑多套服务器、测试和构建，就可能资源吃紧。",
+        "workflow": "代码留在本地，各工作树的改动同步到对应虚拟机。服务器、测试和构建在远端运行，应用仍从本机地址打开。",
+        "ai_value": "介绍没说 Tesser 自身使用 AI；它为 Claude Code、Codex、Cursor 等工具提供远端开发环境。",
+        "differentiation": "把运行任务移出笔记本，同时保留本地代码和访问入口；经常离线开发的人可能不愿切换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "每个 Git 工作树对应独立的 Linux 虚拟机，改动文件通过 SSH 同步。",
+        "possible_approach": "如果自己做，可以先按工作目录建立独立远端环境，再同步文件、运行任务，并把远端服务接到本机访问地址。",
+        "tradeoffs": "最容易出错的是改动尚未同步就开始测试，导致用户拿旧代码的结果判断新改动。",
+        "unknowns": "多个工作树同时启动服务时，本机访问入口如何区分？"
+      },
+      "transferable_insights": [
+        "做远程测试工具时，可以保留本地文件和查看入口，只把耗资源的执行任务放到远端。"
+      ],
+      "validation_questions": [
+        "修改本地文件后立即运行测试，远端测试用到的是刚修改的版本吗？",
+        "让两个工作树显示不同页面，本机访问入口能否分别打开正确版本？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重远端运行的应用仍能从本机地址打开，减少入口变化；最影响判断的是文件同步落后时，用户能否及时发现。"
+    },
+    {
+      "id": "1390787",
+      "name": "CPM-o Desktop",
+      "name_zh": "CPM-o Desktop",
+      "tagline_zh": "AI 助手工作时，你也能与它交谈",
+      "description_zh": "CPM-o Desktop 是一款开源 AI 助手，将 MiniCPM-o 5.5 与用户自选的后台模型搭配使用。你可以共享屏幕、追问或中途更改指令，也能用语音指挥 Claude Code 和 Codex。",
+      "intro_zh": "给需要中途调整 AI 任务的人，共享屏幕并继续追问，也能用语音指挥编程助手。",
+      "url": "https://www.producthunt.com/products/minicpm-4-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/PKMIX4RMHADQTF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/3371cc99-776e-4860-8f2b-c79f7f78c101.webp?auto=format",
+      "votes_count": 85,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "任务中追问和改要求的用途清楚，但实际控制效果待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "新指令怎样影响正在执行的任务，是明确的问题，但实现未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "在任务执行中保留修改要求的入口，可借用于其他 AI 助手。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "让 AI 做任务时，要求未必能一次说全。需要看着执行过程再追问或改方向的人，会用到它。",
+        "workflow": "搭配自选后台模型，在任务中共享屏幕、追问或改要求；也可语音指挥 Claude Code、Codex。",
+        "ai_value": "AI 接收语音指令，屏幕共享为交流提供当前背景。两个模型各负责哪一步，介绍没说。",
+        "differentiation": "省事点是任务没做完也能补充要求。共享屏幕可能涉及敏感内容，这会影响用户是否愿意启用。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是开源助手，搭配 MiniCPM-o 5.5 和另一款由用户选择、在后台工作的 AI 模型。",
+        "possible_approach": "如果自己做，可以先把语音转成文字，附上屏幕画面，再把更新后的要求交给执行任务的模型。",
+        "tradeoffs": "最难的是处理仍在执行的旧操作。若只更新对话而没调整执行，助手可能继续按旧要求做事。",
+        "unknowns": "共享的屏幕画面会发给哪些模型或服务，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做编程助手时，让用户在执行中补充要求，并明确提示新要求从哪一步开始生效。"
+      ],
+      "validation_questions": [
+        "任务执行到一半改一条要求，后续动作会按新要求执行吗？",
+        "共享屏幕前，能否知道画面会发送给哪些服务？"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重能在执行途中纠正方向；但新指令何时真正影响操作，比能否持续交谈更影响使用判断。"
+    },
+    {
+      "id": "1390441",
+      "name": "Bloodmotion",
+      "name_zh": "Bloodmotion",
+      "tagline_zh": "Open-source software to turn HTML to video without a browser",
+      "description_zh": "Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP into MP4, WebM, MOV or GIF from the command line. It has its own rendering engine, so there is no Chrome to install or start. In draft quality our first launch film renders 3.0x as fast as with HyperFrames. Change one word and only the frames that look different are drawn again. Runs on Linux, macOS and Windows, works with AI coding agents, Apache-2.0.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3H65WDHSUUJWIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/af321879-6ee7-49c4-997e-e63cc12daf48.png?auto=format",
+      "votes_count": 173,
+      "scores": {
+        "product_value": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "technical_insight": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "分析生成失败"
+        }
+      },
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
+}
