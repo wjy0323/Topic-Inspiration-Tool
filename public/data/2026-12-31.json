@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-31",
+  "schema_version": 2,
+  "analysis_style": "plain_language_v1",
+  "source_mode": "producthunt_api",
+  "generated_at": "2027-01-02T00:00:24+08:00",
+  "generation_error": true,
+  "products": [
+    {
+      "id": "1390140",
+      "name": "Firecrawl People Search",
+      "name_zh": "Firecrawl People Search",
+      "tagline_zh": "直接在 ChatGPT 和 Claude 中搜索 2.5 亿多人的资料",
+      "description_zh": "Firecrawl People Search 让你在 ChatGPT 和 Claude 内按职位、公司和地点搜索职业档案，寻找创始人、买家和候选人。介绍称其覆盖 2.5 亿多份档案，一次提问可返回当前职称、工作经历和技能，并通过一个 Firecrawl 连接在 65 家以上数据提供方间自动转用备用来源。",
+      "intro_zh": "给招聘和销售人员用，在 ChatGPT 或 Claude 中按职业条件找人，并查看对方的职位、经历和技能。",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format",
+      "votes_count": 252,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "找人的条件和返回内容清楚，但资料准确性仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "多来源切换涉及人员识别问题，但具体处理方法未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "一次查询配合备用来源切换，可借用于其他多来源查询工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "招聘人员找候选人、销售人员找潜在买家时，需要按职业条件筛人，再核对履历是否符合要求。",
+        "workflow": "在 ChatGPT 或 Claude 中按职位、公司和地点提问，获取匹配人员的当前职称、工作经历和技能。",
+        "ai_value": "AI 对话是查人的入口。介绍没说明模型是否负责理解筛选条件或整理结果。",
+        "differentiation": "查询可以留在现有对话中，减少换工具。若资料不够新，用户可能仍要另查。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "一个 Firecrawl 连接支持在 65 家以上数据提供方间自动转用备用来源。",
+        "possible_approach": "如果自己做，可以先把提问拆成筛选条件，再查询数据源；无结果时改查备用来源，并核对返回的人是否符合条件。",
+        "tradeoffs": "难点是认对人：换用备用来源时，若把同名者当成目标人物，就可能给出错误履历。",
+        "unknowns": "职业资料多久更新一次，介绍没说。"
+      },
+      "transferable_insights": [
+        "做多来源资料查询工具时，可在后台尝试备用来源，让用户不必换个入口重问一次。"
+      ],
+      "validation_questions": [
+        "查询一位已知近期换工作的人，检查返回职位是否已经更新。",
+        "查询一位有同名者的人，检查返回经历是否混入另一人的资料。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "一个连接覆盖多家来源，可能减少分别接入的工作；但切换来源后能否始终认对人，会直接影响结果能不能用。"
+    },
+    {
+      "id": "1391870",
+      "name": "blood-dav",
+      "name_zh": "blood-dav",
+      "tagline_zh": "单个可执行文件的 WebDAV 服务，用 Blood 编写。",
+      "description_zh": "blood-dav 是用纯 Blood 编写的独立 WebDAV（通过网络读写文件的标准）服务端，以单个可执行文件提供，无需额外安装运行环境，支持 macOS 和 Linux。厂商称它小巧、快速，可为每个编程助手或 CI 任务（自动构建、测试代码的任务）分别启动新实例。",
+      "intro_zh": "给开发者提供可独立启动的网络文件服务，供编程助手或自动构建任务读写文件。",
+      "url": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/52d92ff4-3759-4314-82cf-a790be46606d.png?auto=format",
+      "votes_count": 178,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用对象和部署上的便利清楚，启动开销仍需实测。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "按任务启动实例带来具体的文件隔离问题，但实现细节未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "单文件分发和每任务启动一份服务，可借给临时开发工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "每个自动化任务都要新开文件服务时，安装和维护额外运行环境会增加准备工作。",
+        "workflow": "在 macOS 或 Linux 上运行该程序，启动文件服务。厂商称可为每个编程助手或自动构建任务新开一个实例。",
+        "ai_value": "介绍没提 AI，主要靠单文件部署减少环境准备。",
+        "differentiation": "无需额外安装运行环境，部署所需组件少；但已有共享文件服务的团队，可能不想再管理随任务增减的进程。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "采用纯 Blood 编写，单个可执行文件，无运行时依赖，支持 macOS 和 Linux。",
+        "possible_approach": "如果自己做，可以先实现指定目录的网络读写，再打包成无需另装运行环境的程序，供每个任务单独启动。",
+        "tradeoffs": "要小心实例之间的文件边界：进程分开了，若目录仍共用，任务就可能互相覆盖文件。",
+        "unknowns": "能否把每个实例的文件访问限定在各自目录？"
+      },
+      "transferable_insights": [
+        "做自动化测试工具时，可借用“每任务一份服务”的做法，再为每份分配独立目录，避免测试文件混用。"
+      ],
+      "validation_questions": [
+        "启动两个实例，检查能否把文件访问分别限制在两个任务目录。",
+        "在目标自动构建环境中，只提供可执行文件，检查能否正常启动。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "免装额外运行环境是最直接的好处；但按任务开实例能否真正隔开文件访问，介绍没交代。"
+    },
+    {
+      "id": "1384029",
+      "name": "Notion Custom Blocks",
+      "name_zh": "Notion Custom Blocks",
+      "tagline_zh": "描述你的需求，在 Notion 里构建自己的工具",
+      "description_zh": "Custom Blocks 可基于实时 Notion 数据构建仪表盘、图表、表单和小型团队工具，你可以向 Notion AI 描述需求，或用 Claude Code、Codex 这类编程助手构建。成品可作为页面区块、数据库视图或全屏页面使用，在沙箱（受限制的运行环境）中运行，用户只能看到原本有权访问的数据；目前在 Business 和 Enterprise 套餐中提供测试版。",
+      "intro_zh": "给用 Notion 协作的团队，把描述的需求做成小工具，直接放在日常工作页面里用。",
+      "url": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/PLYF5FKY7VVWYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/2b08183e-6204-452a-922a-1b374f82cc00/368be3c738ed05de0ed20a44d2d151e989715799d9035161658a35bd88cde74c.png?auto=format",
+      "votes_count": 156,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "使用场景清楚，但生成工具能否直接投入使用尚未验证。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "生成工具如何遵守原有数据权限，是具体且重要的问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把定制工具放回数据所在页面，是可借用的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用 Notion 管团队事务的人，可能需要按自己的方式整理数据，现成组件未必够用。",
+        "workflow": "向 Notion AI 描述需求，或用编程助手构建，再把成品放进页面区块、数据库视图或全屏页面。",
+        "ai_value": "AI 把文字需求变成工具，减少手写代码的需要；生成结果仍要检查。",
+        "differentiation": "工具留在 Notion 内，可能减少切换；但未使用相应套餐的团队暂时用不了。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "区块使用实时 Notion 数据，在沙箱中运行，用户只能看到自己有权访问的数据。",
+        "possible_approach": "如果自己做，可以先让 AI 根据需求生成组件，再放进隔离环境；取数据时按当前查看者的权限检查。",
+        "tradeoffs": "最容易出错的是读取数据时用错查看者的权限，让协作者看到原本无权查看的内容。",
+        "unknowns": "生成后能否继续用文字修改，而不用手动改代码？"
+      },
+      "transferable_insights": [
+        "做项目管理产品时，可让用户按需生成统计组件，再直接嵌进项目页，处理团队各不相同的小需求。"
+      ],
+      "validation_questions": [
+        "撤销测试账号的数据库访问权限后，它还能否从区块读到数据？",
+        "给已生成的图表提一次修改要求，能否不写代码完成？"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重工具能留在数据旁边；若生成后每次修改都要写代码，非技术用户的收益就会打折。"
+    },
+    {
+      "id": "1389507",
+      "name": "ActionMeshV2 by Meta",
+      "name_zh": "ActionMeshV2 by Meta",
+      "tagline_zh": "把视频变成会动的三维模型",
+      "description_zh": "ActionMeshV2 是 Meta 的研究模型，能把视频动作复制到三维模型上；可只凭视频生成模型，也可使用自带网格（由顶点和面组成的三维表面）并保留纹理（模型表面的图像）。它还支持 3D Gaussians（用带颜色的小椭球表示物体），并称长片段中形状能保持稳定；可在浏览器体验 Hugging Face 演示，或用 NVIDIA 显卡运行代码，模型参数免费供非商业研究使用。",
+      "intro_zh": "给三维动画创作者和研究者用，把视频动作变成三维动画，也能带入自己的模型。",
+      "url": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YEIZ7W7QWJR2C7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/a6b73157-fdbf-4109-bf63-227210ecde34/086e5e380f89fa4fe04803e8c4f70d0310c1aa6ced894ab0fc0681e3164df556.jpeg?auto=format",
+      "votes_count": 92,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "视频转三维动画的用途明确，但结果能否接入现有制作流程尚不清楚。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "长片段中如何保持模型形状，是有明确使用后果的技术问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "同时支持直接生成和使用已有素材，适合借鉴到创作工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "做三维动画或动作研究的人，可能需要把视频动作用到三维模型上，同时保留已有模型的外观。",
+        "workflow": "给它视频，生成带动作的三维模型；若同时提供已有模型，就把动作转过去并保留纹理。",
+        "ai_value": "AI 承担模型生成和动作转移，用户不用先准备三维模型也能开始。",
+        "differentiation": "保留自带模型的纹理，可能省去重新制作外观的工作。但免费模型参数仅限非商业研究，商业项目不能直接按此授权使用。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持网格和 3D Gaussians，代码可在 NVIDIA 显卡上运行。",
+        "possible_approach": "如果自己做，可以先从视频生成基础模型，或读入用户模型；再估计各帧的运动，让同一个模型跟着动。",
+        "tradeoffs": "长片段里，动作变化可能被误当成形状变化，导致模型比例漂移，用户还得修复变形。",
+        "unknowns": "输出格式能否直接用于常用三维软件继续编辑，介绍没说。"
+      },
+      "transferable_insights": [
+        "做创作工具时，可以同时提供“直接生成”和“带入已有素材”两种入口，让已有资产的用户不必从头制作。"
+      ],
+      "validation_questions": [
+        "用一段长视频生成动画，同一部位的比例是否会随时间改变？",
+        "把输出文件导入自己常用的三维软件，能否继续编辑？"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重它能沿用已有模型的外观，减少重复制作；但输出能否继续编辑，会直接影响它在正式项目里的用途。"
+    },
+    {
+      "id": "1385660",
+      "name": "Travv World",
+      "name_zh": "Travv World",
+      "tagline_zh": "一起规划旅行，从最初的想法到谁该付给谁多少钱",
+      "description_zh": "把团体旅行集中在一个地方规划，不必分散在聊天、表格和对付款情况的记忆里；说明目的地、时间和同行者，再分享邀请链接，朋友就能加入同一趟旅行。粘贴 Instagram Reel 后挑选要加入的地点，按天和地图查看行程，在行程内聊天、分摊费用；iPhone 和 Android 均可免费下载。",
+      "intro_zh": "给结伴出游的人用，把朋友邀进同一趟旅行，一起选地点、查看每日安排和分摊费用。",
+      "url": "https://www.producthunt.com/products/travv-world?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/DHBD6CMQKLF24X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/40f955a3-c8fa-4fbe-aea8-875d31790021/64d6ce596f007c54e7f9ea0baa462d06276fca6ec400ae35ea4b01fed248f1a1.png?auto=format",
+      "votes_count": 17,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "分散规划和记账的问题清楚，但同行者是否愿意一起用仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "把视频里的地点对应到地图有具体难点，但处理方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "围绕一次活动组织资料、用邀请链接聚齐成员，可借到其他多人活动工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "朋友结伴出游时，若原先把安排和付款记录分散在聊天、表格里，就得来回核对。现在可以集中查看。",
+        "workflow": "说明目的地、时间和同行者，发链接邀请朋友；粘贴 Reel 挑选地点，按天或地图看行程，在行程里聊天和分账。",
+        "ai_value": "介绍没提 AI，主要靠共享行程、聊天和分账来集中旅行信息。",
+        "differentiation": "省去在几处反复对照资料；但同行者可能不愿为一次旅行再用一个应用。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "可粘贴 Instagram Reel 并挑选地点加入行程；介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先提取视频里出现的地名，再用地图查找候选地点，交给用户确认后加入行程。",
+        "tradeoffs": "最要防的是把同名店匹配到别的城市，用户可能因此把错误地点排进当天行程。",
+        "unknowns": "分账能否让一笔费用只由部分成员承担，介绍没说。"
+      },
+      "transferable_insights": [
+        "做聚餐、露营等多人活动工具时，可以用一个活动邀请链接，把成员带进同一份计划。"
+      ],
+      "validation_questions": [
+        "粘贴一条涉及同名门店的 Reel，检查选出的地点是否在正确城市。",
+        "检查一笔仅部分成员参与的费用，能否只让这些人分摊。"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "把费用分摊放在行程里，有望少用一张记账表；但能否只给部分成员分账，仍不清楚。"
+    },
+    {
+      "id": "1391532",
+      "name": "Clipanda",
+      "name_zh": "Clipanda",
+      "tagline_zh": "AI 做出了你的应用，现在也能演示它。",
+      "description_zh": "Clipanda 通过读取应用代码制作演示视频，把录制、剪辑和视频排期放在一起。它为 AI 提供一套框架，用来了解应用、记住用户风格，并在视频里重现应用动画。",
+      "intro_zh": "给需要展示应用的开发者和产品团队用，读取代码制作演示视频，并集中处理剪辑和排期。",
+      "url": "https://www.producthunt.com/products/clipanda?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CMGJK37CSUJANZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/25617aae-e2a0-4643-99c8-80b8e6739b94/53d0c9a7a24e7edf34eedb3479caa4a64e1805591cd511294bd3f18bdd455399.png?auto=format",
+      "votes_count": 16,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "演示制作场景清楚，几项工作可以集中处理，但成片质量待确认。"
+        },
+        "technical_insight": {
+          "score": 4,
+          "reason": "从代码重现应用动画，存在值得检查的画面准确性问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "保存用户风格供后续内容复用，是可以借鉴的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "开发者发布或更新应用时，需要让别人看懂功能，录制和剪辑演示也得花时间。",
+        "workflow": "让它读取应用代码，制作演示视频，再在同一处剪辑和排期。介绍未说明具体接入步骤。",
+        "ai_value": "AI 从代码了解应用，并在视频里重现动画；记住用户风格，供后续制作复用。",
+        "differentiation": "集中处理几项制作任务，可能少切换工具；但允许它读取代码，可能让团队犹豫。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "明确提到读取应用代码作为输入，未披露具体模型和录制方式。",
+        "possible_approach": "如果自己做，可以先从代码找出页面和操作，再运行应用录制画面。按保存的风格设置剪辑，最后加入排期管理。",
+        "tradeoffs": "难点可能是正确还原点击后的画面；若理解错代码，视频中的动画就可能与实际应用不符。",
+        "unknowns": "视频画面来自实际运行应用，还是根据代码重新生成？"
+      },
+      "transferable_insights": [
+        "做持续生成内容的工具时，可保存用户确认过的风格设置，让下次输出沿用，减少重复调整。"
+      ],
+      "validation_questions": [
+        "挑一个交互动画，对照应用实际运行的画面，检查视频是否忠实还原。",
+        "连续制作两条演示，检查第二条能否沿用第一次确认的风格。"
+      ],
+      "category": "AI工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我最看重减少反复设置视频风格的机会；但动画能否对应真实交互，会影响成片能不能用于对外展示。"
+    },
+    {
+      "id": "1393047",
+      "name": "Unsloth Creative Studio",
+      "name_zh": "Unsloth Creative Studio",
+      "tagline_zh": "用本地 AI 生成图片、视频和音频",
+      "description_zh": "在自己的电脑上生成图片、视频和音频。Unsloth Creative Studio 免费且开源（程序代码可查看、修改），是 Unsloth Desktop 的一部分。",
+      "intro_zh": "给想在自己电脑上制作素材的创作者，用本地 AI 生成图片、视频和音频。",
+      "url": "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/c6632c92-9e0e-42f2-acc5-65dd3d683902.jpeg?auto=format",
+      "votes_count": 172,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "本机生成素材的用途清楚，但硬件门槛和成品质量未知。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "本机生成的资源限制是具体问题，但缺少实现细节。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "把多类生成放进桌面产品可借鉴，实际便利程度待确认。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "需要制作多种素材，又希望生成任务在自己电脑上完成的创作者，会需要这类工具。介绍没有说明他们原来使用什么工具。",
+        "workflow": "在 Unsloth Desktop 中用它生成图片、视频或音频。具体怎么输入需求、修改和导出结果，介绍没说。",
+        "ai_value": "AI 负责生成素材，本机运行是它的使用方式。但不能仅凭“本地”就认定全程无需联网。",
+        "differentiation": "三类生成放进同一桌面产品，可能减少分别找工具的麻烦。最可能影响换用意愿的是电脑带不带得动。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持在本机用 AI 生成图片、视频和音频；免费、开源，属于 Unsloth Desktop。",
+        "possible_approach": "如果自己做，可以先跑通一种本机生成程序，再接入另外两类，统一发起任务和保存结果。",
+        "tradeoffs": "难点是控制任务所需内存。视频生成若超出本机可用内存，可能中断，用户得重新运行。",
+        "unknowns": "介绍没有给出最低硬件要求。"
+      },
+      "transferable_insights": [
+        "做多种 AI 素材工具时，可以把不同生成任务放进一个桌面产品，减少用户切换应用。"
+      ],
+      "validation_questions": [
+        "在自己的电脑上生成一段视频，检查任务能否完成。",
+        "准备好运行所需文件后断网，检查图片生成能否完成。"
+      ],
+      "category": "设计创意",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "免费且开源，方便有开发能力的团队按需改造；但硬件要求不明，不能因为软件免费就判断使用门槛低。"
+    },
+    {
+      "id": "1086168",
+      "name": "Murror: Practice Care",
+      "name_zh": "Murror: Practice Care",
+      "tagline_zh": "练习关怀他人，也感受关怀的回馈",
+      "description_zh": "Murror 把关怀变成每天的小练习：关注重要的人，找到合适的表达，主动联系，记住对方在意的事，一起回顾并在线下见面。每一次关怀行动都会让你的 Reflection 花园开花。",
+      "intro_zh": "给想更主动关心亲友的人，把联系对方、记住重要小事变成每天能做的练习。",
+      "url": "https://www.producthunt.com/products/murror?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/4DUOTUCTI5PJA4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/193054fe-0d0d-4dec-b97d-d075c4e5ddbb.png?auto=format",
+      "votes_count": 124,
+      "scores": {
+        "product_value": {
+          "score": 3,
+          "reason": "关怀练习的场景清楚，但花园能否帮助用户坚持还待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "如何让花园反映真实行动，而非点击次数，是具体的设计问题。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "用可见变化反馈日常小行动，可借用于需要长期坚持的产品。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "面向想维系亲友关系、又不知道怎样开口的人。要解决的是从想起对方走到实际联系。",
+        "workflow": "先关注重要的人、找到合适表达，再主动联系、记住对方在意的事，一起回顾或线下见面。关怀行动会带动 Reflection 花园开花。",
+        "ai_value": "介绍没提 AI，主要靠日常关怀练习和花园反馈来改善体验。",
+        "differentiation": "花园给日常关怀增加了可见反馈；但不喜欢游戏化的人，可能觉得这是一层额外负担。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍没说具体用什么技术。",
+        "possible_approach": "如果自己做，可以先让用户确认已完成的关怀，再保存这次记录，用它更新花园的生长状态。",
+        "tradeoffs": "实现时最容易把准备动作误算成关怀完成。若只凭点击让花园生长，用户可能刷了进度，却没有真正联系对方。",
+        "unknowns": "花园依据什么确认一次关怀已经发生，介绍没有说明。"
+      },
+      "transferable_insights": [
+        "做习惯养成产品时，可以用植物生长反馈已完成的小行动，让用户看到积累，而不只看到次数。"
+      ],
+      "validation_questions": [
+        "完成一次线下见面后，检查怎样让这次行动反映在花园里。",
+        "连续用一周，检查自己主动联系亲友的次数是否增加。"
+      ],
+      "category": "社交生活",
+      "overall_suggestion": "值得参考",
+      "overall_reason": "我更看重“记住对方在意的事”这一步，它给下一次联系提供了具体内容；但完成一次关怀需要额外做多少操作，还不清楚。"
+    },
+    {
+      "id": "1392298",
+      "name": "0security",
+      "name_zh": "0security",
+      "tagline_zh": "Open source AI agents that find and fix security holes",
+      "description_zh": "0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/4c374ce9-3c28-4b88-ba73-618715ed7207.jpeg?auto=format",
+      "votes_count": 183,
+      "scores": {
+        "product_value": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "technical_insight": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "分析生成失败"
+        }
+      },
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "1391715",
+      "name": "Stem Fission by Meta",
+      "name_zh": "Stem Fission by Meta",
+      "tagline_zh": "Split any song into vocals, drums, bass and the rest",
+      "description_zh": "Stem Fission is an open-source model from Meta that takes a finished song and splits it into four tracks: vocals, drums, bass and other instruments. Use the large model for the best quality, or the small one, which runs around 40x faster. A third model removes reverb from isolated vocals. Run it with one command on your own GPU, or try a community demo in your browser. Code and weights are free under the MIT license.",
+      "intro_zh": "",
+      "url": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/TZNYQAQTRIBRV6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/1e881836-ca36-495e-ab1a-b22712120c5d/0e47be412be62e798bb5da338e35fb925aeacff293384d7e2fd37017b7de7f6e.jpeg?auto=format",
+      "votes_count": 71,
+      "scores": {
+        "product_value": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "technical_insight": {
+          "score": null,
+          "reason": "分析生成失败"
+        },
+        "transferability": {
+          "score": null,
+          "reason": "分析生成失败"
+        }
+      },
+      "product_analysis": {},
+      "technical_analysis": {},
+      "transferable_insights": [],
+      "validation_questions": [],
+      "category": "",
+      "overall_suggestion": "生成失败",
+      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
+      "scoring_error": "Unterminated string starting at: line 4 column 21 (char 96)"
+    }
+  ]
+}
