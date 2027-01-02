@@ -1,462 +1,490 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "schema_version": 2,
   "analysis_style": "plain_language_v1",
   "source_mode": "producthunt_api",
-  "generated_at": "2027-01-02T00:00:24+08:00",
-  "generation_error": true,
+  "generated_at": "2027-01-02T22:29:49+08:00",
+  "generation_error": false,
   "products": [
     {
-      "id": "1390140",
-      "name": "Firecrawl People Search",
-      "name_zh": "Firecrawl People Search",
-      "tagline_zh": "直接在 ChatGPT 和 Claude 中搜索 2.5 亿多人的资料",
-      "description_zh": "Firecrawl People Search 让你在 ChatGPT 和 Claude 内按职位、公司和地点搜索职业档案，寻找创始人、买家和候选人。介绍称其覆盖 2.5 亿多份档案，一次提问可返回当前职称、工作经历和技能，并通过一个 Firecrawl 连接在 65 家以上数据提供方间自动转用备用来源。",
-      "intro_zh": "给招聘和销售人员用，在 ChatGPT 或 Claude 中按职业条件找人，并查看对方的职位、经历和技能。",
-      "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format",
-      "votes_count": 252,
+      "id": "1393436",
+      "name": "Skope",
+      "name_zh": "Skope",
+      "tagline_zh": "让你的 AI 智能体更有设计品味",
+      "description_zh": "Skope 是供 AI 智能体在动手搭建前检索的设计作品库，涵盖网站、应用界面、交互、发布视频等；每件作品都经人工审核，标注作者并附原作链接。通过 MCP（让 AI 连接外部工具的协议）接入 Claude Code、Codex 或 Cursor 后，智能体可以参考真实作品和你收藏的设计，不必只依赖“做得好看”这类模糊要求；无需账号即可免费浏览。",
+      "intro_zh": "给用 AI 搭界面的开发者和产品团队，提供可搜索、可收藏的设计作品作参考。",
+      "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/bca9c015-cf76-498d-b390-74d56523d8cf/e96b5c57ee31943473ba2aa7ca0a3fac7813d7cd65490852dd1e4cab35669e5e.png?auto=format",
+      "votes_count": 267,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "找人的条件和返回内容清楚，但资料准确性仍待确认。"
+          "reason": "使用场景和省事方式明确，但成品设计是否改善尚未验证。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "多来源切换涉及人员识别问题，但具体处理方法未披露。"
+          "reason": "智能体能否有效读取视觉参考，是具体但尚未说明的问题。"
         },
         "transferability": {
           "score": 4,
-          "reason": "一次查询配合备用来源切换，可借用于其他多来源查询工具。"
+          "reason": "让用户指定参考再生成的做法明确，适合借到界面生成工具中。"
         }
       },
       "product_analysis": {
-        "target_problem": "招聘人员找候选人、销售人员找潜在买家时，需要按职业条件筛人，再核对履历是否符合要求。",
-        "workflow": "在 ChatGPT 或 Claude 中按职位、公司和地点提问，获取匹配人员的当前职称、工作经历和技能。",
-        "ai_value": "AI 对话是查人的入口。介绍没说明模型是否负责理解筛选条件或整理结果。",
-        "differentiation": "查询可以留在现有对话中，减少换工具。若资料不够新，用户可能仍要另查。"
+        "target_problem": "用智能体搭网站或应用时，单说“做得好看”很难讲清想要的布局和风格。",
+        "workflow": "连接 Claude Code、Codex 或 Cursor，让智能体先搜作品再搭建；也可收藏喜欢的设计供它参考。",
+        "ai_value": "AI 负责查找并利用参考，减少对模糊提示词的依赖；成品是否更好仍需验证。",
+        "differentiation": "比只提审美要求多了可指认的作品；但若作品库不贴合项目风格，用户可能仍要自己找参考。"
       },
       "technical_analysis": {
-        "disclosed_facts": "一个 Firecrawl 连接支持在 65 家以上数据提供方间自动转用备用来源。",
-        "possible_approach": "如果自己做，可以先把提问拆成筛选条件，再查询数据源；无结果时改查备用来源，并核对返回的人是否符合条件。",
-        "tradeoffs": "难点是认对人：换用备用来源时，若把同名者当成目标人物，就可能给出错误履历。",
-        "unknowns": "职业资料多久更新一次，介绍没说。"
+        "disclosed_facts": "支持通过 MCP 连接上述工具，作品经人工审核并保留作者和原作链接。",
+        "possible_approach": "如果自己做，可以先给作品标注用途并保存预览，再把检索结果和预览交给智能体，让它提取布局后写界面。",
+        "tradeoffs": "难在让智能体读懂参考。若拿不到图像、只收到标题和链接，它可能仍不知道该借鉴什么布局。",
+        "unknowns": "智能体实际能读取哪些视觉内容，介绍没有说明。"
       },
       "transferable_insights": [
-        "做多来源资料查询工具时，可在后台尝试备用来源，让用户不必换个入口重问一次。"
+        "做页面生成工具时，可让用户收藏并指定参考，把含糊的风格描述换成双方都能查看的作品。"
       ],
       "validation_questions": [
-        "查询一位已知近期换工作的人，检查返回职位是否已经更新。",
-        "查询一位有同名者的人，检查返回经历是否混入另一人的资料。"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "一个连接覆盖多家来源，可能减少分别接入的工作；但切换来源后能否始终认对人，会直接影响结果能不能用。"
-    },
-    {
-      "id": "1391870",
-      "name": "blood-dav",
-      "name_zh": "blood-dav",
-      "tagline_zh": "单个可执行文件的 WebDAV 服务，用 Blood 编写。",
-      "description_zh": "blood-dav 是用纯 Blood 编写的独立 WebDAV（通过网络读写文件的标准）服务端，以单个可执行文件提供，无需额外安装运行环境，支持 macOS 和 Linux。厂商称它小巧、快速，可为每个编程助手或 CI 任务（自动构建、测试代码的任务）分别启动新实例。",
-      "intro_zh": "给开发者提供可独立启动的网络文件服务，供编程助手或自动构建任务读写文件。",
-      "url": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/52d92ff4-3759-4314-82cf-a790be46606d.png?auto=format",
-      "votes_count": 178,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "使用对象和部署上的便利清楚，启动开销仍需实测。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "按任务启动实例带来具体的文件隔离问题，但实现细节未披露。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "单文件分发和每任务启动一份服务，可借给临时开发工具。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "每个自动化任务都要新开文件服务时，安装和维护额外运行环境会增加准备工作。",
-        "workflow": "在 macOS 或 Linux 上运行该程序，启动文件服务。厂商称可为每个编程助手或自动构建任务新开一个实例。",
-        "ai_value": "介绍没提 AI，主要靠单文件部署减少环境准备。",
-        "differentiation": "无需额外安装运行环境，部署所需组件少；但已有共享文件服务的团队，可能不想再管理随任务增减的进程。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "采用纯 Blood 编写，单个可执行文件，无运行时依赖，支持 macOS 和 Linux。",
-        "possible_approach": "如果自己做，可以先实现指定目录的网络读写，再打包成无需另装运行环境的程序，供每个任务单独启动。",
-        "tradeoffs": "要小心实例之间的文件边界：进程分开了，若目录仍共用，任务就可能互相覆盖文件。",
-        "unknowns": "能否把每个实例的文件访问限定在各自目录？"
-      },
-      "transferable_insights": [
-        "做自动化测试工具时，可借用“每任务一份服务”的做法，再为每份分配独立目录，避免测试文件混用。"
-      ],
-      "validation_questions": [
-        "启动两个实例，检查能否把文件访问分别限制在两个任务目录。",
-        "在目标自动构建环境中，只提供可执行文件，检查能否正常启动。"
-      ],
-      "category": "开发工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "免装额外运行环境是最直接的好处；但按任务开实例能否真正隔开文件访问，介绍没交代。"
-    },
-    {
-      "id": "1384029",
-      "name": "Notion Custom Blocks",
-      "name_zh": "Notion Custom Blocks",
-      "tagline_zh": "描述你的需求，在 Notion 里构建自己的工具",
-      "description_zh": "Custom Blocks 可基于实时 Notion 数据构建仪表盘、图表、表单和小型团队工具，你可以向 Notion AI 描述需求，或用 Claude Code、Codex 这类编程助手构建。成品可作为页面区块、数据库视图或全屏页面使用，在沙箱（受限制的运行环境）中运行，用户只能看到原本有权访问的数据；目前在 Business 和 Enterprise 套餐中提供测试版。",
-      "intro_zh": "给用 Notion 协作的团队，把描述的需求做成小工具，直接放在日常工作页面里用。",
-      "url": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/PLYF5FKY7VVWYI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/2b08183e-6204-452a-922a-1b374f82cc00/368be3c738ed05de0ed20a44d2d151e989715799d9035161658a35bd88cde74c.png?auto=format",
-      "votes_count": 156,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "使用场景清楚，但生成工具能否直接投入使用尚未验证。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "生成工具如何遵守原有数据权限，是具体且重要的问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "把定制工具放回数据所在页面，是可借用的具体做法。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "用 Notion 管团队事务的人，可能需要按自己的方式整理数据，现成组件未必够用。",
-        "workflow": "向 Notion AI 描述需求，或用编程助手构建，再把成品放进页面区块、数据库视图或全屏页面。",
-        "ai_value": "AI 把文字需求变成工具，减少手写代码的需要；生成结果仍要检查。",
-        "differentiation": "工具留在 Notion 内，可能减少切换；但未使用相应套餐的团队暂时用不了。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "区块使用实时 Notion 数据，在沙箱中运行，用户只能看到自己有权访问的数据。",
-        "possible_approach": "如果自己做，可以先让 AI 根据需求生成组件，再放进隔离环境；取数据时按当前查看者的权限检查。",
-        "tradeoffs": "最容易出错的是读取数据时用错查看者的权限，让协作者看到原本无权查看的内容。",
-        "unknowns": "生成后能否继续用文字修改，而不用手动改代码？"
-      },
-      "transferable_insights": [
-        "做项目管理产品时，可让用户按需生成统计组件，再直接嵌进项目页，处理团队各不相同的小需求。"
-      ],
-      "validation_questions": [
-        "撤销测试账号的数据库访问权限后，它还能否从区块读到数据？",
-        "给已生成的图表提一次修改要求，能否不写代码完成？"
-      ],
-      "category": "效率工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我最看重工具能留在数据旁边；若生成后每次修改都要写代码，非技术用户的收益就会打折。"
-    },
-    {
-      "id": "1389507",
-      "name": "ActionMeshV2 by Meta",
-      "name_zh": "ActionMeshV2 by Meta",
-      "tagline_zh": "把视频变成会动的三维模型",
-      "description_zh": "ActionMeshV2 是 Meta 的研究模型，能把视频动作复制到三维模型上；可只凭视频生成模型，也可使用自带网格（由顶点和面组成的三维表面）并保留纹理（模型表面的图像）。它还支持 3D Gaussians（用带颜色的小椭球表示物体），并称长片段中形状能保持稳定；可在浏览器体验 Hugging Face 演示，或用 NVIDIA 显卡运行代码，模型参数免费供非商业研究使用。",
-      "intro_zh": "给三维动画创作者和研究者用，把视频动作变成三维动画，也能带入自己的模型。",
-      "url": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/YEIZ7W7QWJR2C7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/a6b73157-fdbf-4109-bf63-227210ecde34/086e5e380f89fa4fe04803e8c4f70d0310c1aa6ced894ab0fc0681e3164df556.jpeg?auto=format",
-      "votes_count": 92,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "视频转三维动画的用途明确，但结果能否接入现有制作流程尚不清楚。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "长片段中如何保持模型形状，是有明确使用后果的技术问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "同时支持直接生成和使用已有素材，适合借鉴到创作工具。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "做三维动画或动作研究的人，可能需要把视频动作用到三维模型上，同时保留已有模型的外观。",
-        "workflow": "给它视频，生成带动作的三维模型；若同时提供已有模型，就把动作转过去并保留纹理。",
-        "ai_value": "AI 承担模型生成和动作转移，用户不用先准备三维模型也能开始。",
-        "differentiation": "保留自带模型的纹理，可能省去重新制作外观的工作。但免费模型参数仅限非商业研究，商业项目不能直接按此授权使用。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "支持网格和 3D Gaussians，代码可在 NVIDIA 显卡上运行。",
-        "possible_approach": "如果自己做，可以先从视频生成基础模型，或读入用户模型；再估计各帧的运动，让同一个模型跟着动。",
-        "tradeoffs": "长片段里，动作变化可能被误当成形状变化，导致模型比例漂移，用户还得修复变形。",
-        "unknowns": "输出格式能否直接用于常用三维软件继续编辑，介绍没说。"
-      },
-      "transferable_insights": [
-        "做创作工具时，可以同时提供“直接生成”和“带入已有素材”两种入口，让已有资产的用户不必从头制作。"
-      ],
-      "validation_questions": [
-        "用一段长视频生成动画，同一部位的比例是否会随时间改变？",
-        "把输出文件导入自己常用的三维软件，能否继续编辑？"
+        "给出一个后台页面需求，检查搜到的作品是否符合页面用途。",
+        "收藏一件作品，检查智能体能否读出其主要布局。"
       ],
       "category": "设计创意",
       "overall_suggestion": "优先研究",
-      "overall_reason": "我更看重它能沿用已有模型的外观，减少重复制作；但输出能否继续编辑，会直接影响它在正式项目里的用途。"
+      "overall_reason": "我看重的是在生成前给 AI 具体参考；最影响判断的是，它究竟能从这些作品中读到多少视觉信息。"
     },
     {
-      "id": "1385660",
-      "name": "Travv World",
-      "name_zh": "Travv World",
-      "tagline_zh": "一起规划旅行，从最初的想法到谁该付给谁多少钱",
-      "description_zh": "把团体旅行集中在一个地方规划，不必分散在聊天、表格和对付款情况的记忆里；说明目的地、时间和同行者，再分享邀请链接，朋友就能加入同一趟旅行。粘贴 Instagram Reel 后挑选要加入的地点，按天和地图查看行程，在行程内聊天、分摊费用；iPhone 和 Android 均可免费下载。",
-      "intro_zh": "给结伴出游的人用，把朋友邀进同一趟旅行，一起选地点、查看每日安排和分摊费用。",
-      "url": "https://www.producthunt.com/products/travv-world?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/DHBD6CMQKLF24X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/40f955a3-c8fa-4fbe-aea8-875d31790021/64d6ce596f007c54e7f9ea0baa462d06276fca6ec400ae35ea4b01fed248f1a1.png?auto=format",
-      "votes_count": 17,
+      "id": "1388130",
+      "name": "Claude Live Translation",
+      "name_zh": "Claude Live Translation",
+      "tagline_zh": "把一部手机变成双向语音翻译工具",
+      "description_zh": "在 iPhone 或 Android 上打开 Claude，请它帮助你与说另一种语言的人交谈。双方轮流说话，Claude 会双向翻译并朗读；该功能目前向 Pro、Max 和 Ultra 订阅用户提供测试版。",
+      "intro_zh": "给需要跨语言交谈的两个人用，用一部手机轮流说话，听 Claude 朗读翻译。",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/WMMF3HVD5FJTGU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/19262df8-cb56-4ecb-bb0c-93992c6e83e2/4e2aa13a16d61405b19f75b402243482d61ba3472abe4b399df57983b65ec88a.png?auto=format",
+      "votes_count": 216,
       "scores": {
         "product_value": {
           "score": 4,
-          "reason": "分散规划和记账的问题清楚，但同行者是否愿意一起用仍待确认。"
+          "reason": "使用场景清楚，但可用语言和翻译质量仍待确认。"
         },
         "technical_insight": {
           "score": 3,
-          "reason": "把视频里的地点对应到地图有具体难点，但处理方式未披露。"
+          "reason": "听错原话会影响后续翻译，但具体实现没有披露。"
         },
         "transferability": {
           "score": 4,
-          "reason": "围绕一次活动组织资料、用邀请链接聚齐成员，可借到其他多人活动工具。"
+          "reason": "共用设备、轮流输入的安排可借用于线下双人任务。"
         }
       },
       "product_analysis": {
-        "target_problem": "朋友结伴出游时，若原先把安排和付款记录分散在聊天、表格里，就得来回核对。现在可以集中查看。",
-        "workflow": "说明目的地、时间和同行者，发链接邀请朋友；粘贴 Reel 挑选地点，按天或地图看行程，在行程里聊天和分账。",
-        "ai_value": "介绍没提 AI，主要靠共享行程、聊天和分账来集中旅行信息。",
-        "differentiation": "省去在几处反复对照资料；但同行者可能不愿为一次旅行再用一个应用。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "可粘贴 Instagram Reel 并挑选地点加入行程；介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先提取视频里出现的地名，再用地图查找候选地点，交给用户确认后加入行程。",
-        "tradeoffs": "最要防的是把同名店匹配到别的城市，用户可能因此把错误地点排进当天行程。",
-        "unknowns": "分账能否让一笔费用只由部分成员承担，介绍没说。"
-      },
-      "transferable_insights": [
-        "做聚餐、露营等多人活动工具时，可以用一个活动邀请链接，把成员带进同一份计划。"
-      ],
-      "validation_questions": [
-        "粘贴一条涉及同名门店的 Reel，检查选出的地点是否在正确城市。",
-        "检查一笔仅部分成员参与的费用，能否只让这些人分摊。"
-      ],
-      "category": "社交生活",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "把费用分摊放在行程里，有望少用一张记账表；但能否只给部分成员分账，仍不清楚。"
-    },
-    {
-      "id": "1391532",
-      "name": "Clipanda",
-      "name_zh": "Clipanda",
-      "tagline_zh": "AI 做出了你的应用，现在也能演示它。",
-      "description_zh": "Clipanda 通过读取应用代码制作演示视频，把录制、剪辑和视频排期放在一起。它为 AI 提供一套框架，用来了解应用、记住用户风格，并在视频里重现应用动画。",
-      "intro_zh": "给需要展示应用的开发者和产品团队用，读取代码制作演示视频，并集中处理剪辑和排期。",
-      "url": "https://www.producthunt.com/products/clipanda?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/CMGJK37CSUJANZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/25617aae-e2a0-4643-99c8-80b8e6739b94/53d0c9a7a24e7edf34eedb3479caa4a64e1805591cd511294bd3f18bdd455399.png?auto=format",
-      "votes_count": 16,
-      "scores": {
-        "product_value": {
-          "score": 4,
-          "reason": "演示制作场景清楚，几项工作可以集中处理，但成片质量待确认。"
-        },
-        "technical_insight": {
-          "score": 4,
-          "reason": "从代码重现应用动画，存在值得检查的画面准确性问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "保存用户风格供后续内容复用，是可以借鉴的具体做法。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "开发者发布或更新应用时，需要让别人看懂功能，录制和剪辑演示也得花时间。",
-        "workflow": "让它读取应用代码，制作演示视频，再在同一处剪辑和排期。介绍未说明具体接入步骤。",
-        "ai_value": "AI 从代码了解应用，并在视频里重现动画；记住用户风格，供后续制作复用。",
-        "differentiation": "集中处理几项制作任务，可能少切换工具；但允许它读取代码，可能让团队犹豫。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "明确提到读取应用代码作为输入，未披露具体模型和录制方式。",
-        "possible_approach": "如果自己做，可以先从代码找出页面和操作，再运行应用录制画面。按保存的风格设置剪辑，最后加入排期管理。",
-        "tradeoffs": "难点可能是正确还原点击后的画面；若理解错代码，视频中的动画就可能与实际应用不符。",
-        "unknowns": "视频画面来自实际运行应用，还是根据代码重新生成？"
-      },
-      "transferable_insights": [
-        "做持续生成内容的工具时，可保存用户确认过的风格设置，让下次输出沿用，减少重复调整。"
-      ],
-      "validation_questions": [
-        "挑一个交互动画，对照应用实际运行的画面，检查视频是否忠实还原。",
-        "连续制作两条演示，检查第二条能否沿用第一次确认的风格。"
-      ],
-      "category": "AI工具",
-      "overall_suggestion": "优先研究",
-      "overall_reason": "我最看重减少反复设置视频风格的机会；但动画能否对应真实交互，会影响成片能不能用于对外展示。"
-    },
-    {
-      "id": "1393047",
-      "name": "Unsloth Creative Studio",
-      "name_zh": "Unsloth Creative Studio",
-      "tagline_zh": "用本地 AI 生成图片、视频和音频",
-      "description_zh": "在自己的电脑上生成图片、视频和音频。Unsloth Creative Studio 免费且开源（程序代码可查看、修改），是 Unsloth Desktop 的一部分。",
-      "intro_zh": "给想在自己电脑上制作素材的创作者，用本地 AI 生成图片、视频和音频。",
-      "url": "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/c6632c92-9e0e-42f2-acc5-65dd3d683902.jpeg?auto=format",
-      "votes_count": 172,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "本机生成素材的用途清楚，但硬件门槛和成品质量未知。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "本机生成的资源限制是具体问题，但缺少实现细节。"
-        },
-        "transferability": {
-          "score": 3,
-          "reason": "把多类生成放进桌面产品可借鉴，实际便利程度待确认。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "需要制作多种素材，又希望生成任务在自己电脑上完成的创作者，会需要这类工具。介绍没有说明他们原来使用什么工具。",
-        "workflow": "在 Unsloth Desktop 中用它生成图片、视频或音频。具体怎么输入需求、修改和导出结果，介绍没说。",
-        "ai_value": "AI 负责生成素材，本机运行是它的使用方式。但不能仅凭“本地”就认定全程无需联网。",
-        "differentiation": "三类生成放进同一桌面产品，可能减少分别找工具的麻烦。最可能影响换用意愿的是电脑带不带得动。"
-      },
-      "technical_analysis": {
-        "disclosed_facts": "支持在本机用 AI 生成图片、视频和音频；免费、开源，属于 Unsloth Desktop。",
-        "possible_approach": "如果自己做，可以先跑通一种本机生成程序，再接入另外两类，统一发起任务和保存结果。",
-        "tradeoffs": "难点是控制任务所需内存。视频生成若超出本机可用内存，可能中断，用户得重新运行。",
-        "unknowns": "介绍没有给出最低硬件要求。"
-      },
-      "transferable_insights": [
-        "做多种 AI 素材工具时，可以把不同生成任务放进一个桌面产品，减少用户切换应用。"
-      ],
-      "validation_questions": [
-        "在自己的电脑上生成一段视频，检查任务能否完成。",
-        "准备好运行所需文件后断网，检查图片生成能否完成。"
-      ],
-      "category": "设计创意",
-      "overall_suggestion": "值得参考",
-      "overall_reason": "免费且开源，方便有开发能力的团队按需改造；但硬件要求不明，不能因为软件免费就判断使用门槛低。"
-    },
-    {
-      "id": "1086168",
-      "name": "Murror: Practice Care",
-      "name_zh": "Murror: Practice Care",
-      "tagline_zh": "练习关怀他人，也感受关怀的回馈",
-      "description_zh": "Murror 把关怀变成每天的小练习：关注重要的人，找到合适的表达，主动联系，记住对方在意的事，一起回顾并在线下见面。每一次关怀行动都会让你的 Reflection 花园开花。",
-      "intro_zh": "给想更主动关心亲友的人，把联系对方、记住重要小事变成每天能做的练习。",
-      "url": "https://www.producthunt.com/products/murror?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/4DUOTUCTI5PJA4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/193054fe-0d0d-4dec-b97d-d075c4e5ddbb.png?auto=format",
-      "votes_count": 124,
-      "scores": {
-        "product_value": {
-          "score": 3,
-          "reason": "关怀练习的场景清楚，但花园能否帮助用户坚持还待确认。"
-        },
-        "technical_insight": {
-          "score": 3,
-          "reason": "如何让花园反映真实行动，而非点击次数，是具体的设计问题。"
-        },
-        "transferability": {
-          "score": 4,
-          "reason": "用可见变化反馈日常小行动，可借用于需要长期坚持的产品。"
-        }
-      },
-      "product_analysis": {
-        "target_problem": "面向想维系亲友关系、又不知道怎样开口的人。要解决的是从想起对方走到实际联系。",
-        "workflow": "先关注重要的人、找到合适表达，再主动联系、记住对方在意的事，一起回顾或线下见面。关怀行动会带动 Reflection 花园开花。",
-        "ai_value": "介绍没提 AI，主要靠日常关怀练习和花园反馈来改善体验。",
-        "differentiation": "花园给日常关怀增加了可见反馈；但不喜欢游戏化的人，可能觉得这是一层额外负担。"
+        "target_problem": "两个人语言不通、需要当面沟通时，既要听懂对方，也要让对方听懂自己。",
+        "workflow": "在手机上打开 Claude，请它帮助翻译。双方轮流说话，听它朗读译文，再继续交谈。",
+        "ai_value": "介绍没提 AI 的具体分工，只说明 Claude 会双向翻译并朗读。",
+        "differentiation": "译文能直接读给对方听，省去自己转述。临时交流的人可能不愿为此开通指定订阅。"
       },
       "technical_analysis": {
         "disclosed_facts": "介绍没说具体用什么技术。",
-        "possible_approach": "如果自己做，可以先让用户确认已完成的关怀，再保存这次记录，用它更新花园的生长状态。",
-        "tradeoffs": "实现时最容易把准备动作误算成关怀完成。若只凭点击让花园生长，用户可能刷了进度，却没有真正联系对方。",
-        "unknowns": "花园依据什么确认一次关怀已经发生，介绍没有说明。"
+        "possible_approach": "如果自己做，可以先把一轮语音转成文字，再翻译成目标语言并朗读，播放结束后接收另一方的话。",
+        "tradeoffs": "最该防的是把原话听错。后面即使译得流畅，也可能让对方误解金额或意图。",
+        "unknowns": "介绍没有列出支持哪些语言组合。"
       },
       "transferable_insights": [
-        "做习惯养成产品时，可以用植物生长反馈已完成的小行动，让用户看到积累，而不只看到次数。"
+        "做线下双人协作工具时，可以借用“同一设备、轮流输入”的安排，减少要求另一方也准备设备的步骤。"
       ],
       "validation_questions": [
-        "完成一次线下见面后，检查怎样让这次行动反映在花园里。",
-        "连续用一周，检查自己主动联系亲友的次数是否增加。"
+        "让双方各说一句含金额的话，检查译音中的金额是否与原话一致。",
+        "确认自己需要的语言组合能否双向使用。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重双方能共用一部手机完成交流；但关键数字能否准确传达，会直接影响它在实际沟通中的可信程度。"
+    },
+    {
+      "id": "1390358",
+      "name": "Metal",
+      "name_zh": "Metal",
+      "tagline_zh": "在 Mac 上并行运行编程助手",
+      "description_zh": "Metal 是面向 Mac 的 AI 编程工作环境，可使用用户自备的订阅，在本地项目上并行运行 Claude Code、Codex、OpenCode、Pi、Grok Build 和 Antigravity。用户可以为每项任务单开对话、选择模型、审阅审批请求，并在助手工作时将后续指令加入队列。",
+      "intro_zh": "给在 Mac 上并行做开发任务的人用，分别管理各项任务的对话、审批请求和后续指令。",
+      "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/AIDJAFSROWEH7S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/738a0fa4-6176-4787-93c2-930c24fc9cd1/f48fe300675c9dd3d3413927709a5a2c8dd788164e43c29ec9c8fae0c4be5807.png?auto=format",
+      "votes_count": 153,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "并行开发的任务管理需求清楚，实际收益仍需试用。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "并行修改文件是具体难点，但资料未说明处理方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "提前排入后续指令的做法，可借到耗时较长的 AI 工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用多个 AI 编程助手处理本地项目时，用户要分清哪些任务需要审批、下一步该做什么。",
+        "workflow": "自备订阅，为任务单开对话并选模型；助手并行工作时，审阅审批请求，把后续指令排入队列。",
+        "ai_value": "编程助手负责执行开发任务，Metal 提供组织任务、审阅审批请求和安排后续指令的界面。",
+        "differentiation": "把不同助手的任务放在一处，可能减少来回切换；但对已有固定工作界面的人，多一层管理也可能是负担。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持在 Mac 的本地项目上并行运行多种编程助手，订阅由用户自备。",
+        "possible_approach": "如果自己做，可以先为每项任务建立记录，再连接编程助手，把审批请求归到对应任务，最后按顺序发送排队指令。",
+        "tradeoffs": "最容易出错的是并行改文件：两个助手若同时修改同一文件，改动可能互相覆盖；分开对话不代表文件也已隔离。",
+        "unknowns": "排队的后续指令在什么时机开始执行，介绍没说。"
+      },
+      "transferable_insights": [
+        "做耗时较长的 AI 工具时，可以让用户先排好后续指令，不必等任务结束再回来输入。"
+      ],
+      "validation_questions": [
+        "让两个任务同时修改同一文件，检查两边的改动能否完整保留。",
+        "任务执行中排入一条后续指令，检查它何时启动。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "能在助手工作时安排下一步，可能减少守候；但能否避免并行改动互相干扰，直接影响我是否敢多开任务。"
+    },
+    {
+      "id": "1394159",
+      "name": "Grumbo",
+      "name_zh": "Grumbo",
+      "tagline_zh": "编程助手干完活后，把你拉回工作的小妖怪",
+      "description_zh": "Grumbo 是住在 Mac 上的小妖怪：Claude Code 完成任务或停下来提问时，它会把当前窗口移出屏幕，让编辑器回到前台；在工作应用里则只举牌提醒。支持 Claude Code、Codex、Cursor、Copilot、Antigravity、OpenCode 和 Gemini CLI，一次性付费 5 美元，无订阅。",
+      "intro_zh": "给使用编程助手的 Mac 用户，在任务完成或需要回答时，把注意力拉回编辑器。",
+      "url": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/YDF75QKPTQLKRC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/cb1e3f1c-1e9b-4a8b-be89-d3fd114c4bc9/e856bccbbad4108734e60cc23ab005f4c41b6b5bf8d94656aebab1a17b0be4bb.png?auto=format",
+      "votes_count": 132,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "等待助手时错过完成或提问的场景明确，但强制切窗是否省事取决于用户习惯。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "怎样区分工作与消遣窗口，是具体且影响体验的问题，但实现方式未披露。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "按当前应用调整提醒力度，可借给其他后台任务工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "用编程助手的 Mac 用户，等待时可能转去看视频，没注意到助手已经完成或正在等回答。",
+        "workflow": "助手完成任务或停下来提问后，Grumbo 把编辑器切回前台；在工作应用里则只举牌。",
+        "ai_value": "介绍没说 Grumbo 自己使用 AI，编程任务仍由它配合的助手执行。",
+        "differentiation": "省掉手动找回编辑器的动作；但强制切窗可能让想继续做别的事的人反感。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "运行在 Mac 上，兼容 Claude Code、Cursor 等七种编程工具。",
+        "possible_approach": "如果自己做，可以先接收助手完成或提问的信号，再根据当前应用选择切回编辑器或只显示提示。",
+        "tradeoffs": "容易错在按应用区分工作与消遣：浏览器里也可能在查工作资料，误判就会打断工作。",
+        "unknowns": "用户能否自行指定只举牌、不切窗的应用？"
+      },
+      "transferable_insights": [
+        "做后台任务工具时，可按用户当前所在的应用调整提醒力度，让工作中的人只收到提示。"
+      ],
+      "validation_questions": [
+        "让 Claude Code 停下来提问，检查是否触发提醒。",
+        "在浏览器查工作资料时，检查能否设为只举牌、不切窗。"
+      ],
+      "category": "效率工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重它照顾到“助手停着等人回答”的空档；如果工作应用不能自行指定，提醒就可能变成干扰。"
+    },
+    {
+      "id": "1394070",
+      "name": "Graphify",
+      "name_zh": "Graphify",
+      "tagline_zh": "让团队与 AI 编程助手共享项目背景",
+      "description_zh": "Graphify 把代码库、文档和业务知识整合成持续更新的关系图，让团队和 AI 编程助手了解系统运作、决策原因，以及跨组织依赖中可能出问题的地方。它可审查代码变更、生成文档，通过 Code Insights 检测未使用和重复的代码，并借助面向 Jira 的 AI SRE 运维助手辅助排障；可与 Claude Code、Cursor、Codex 等配合使用，支持免费开始使用。",
+      "intro_zh": "开发团队可以把代码、文档和业务背景关联起来，让成员与 AI 编程助手共用项目知识。",
+      "url": "https://www.producthunt.com/products/graphify-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/FLNBVXEZFIYRXP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/d9fcac9f-93e2-47bc-81c2-14f3b4dbbbc5/71d8e721b49953d727b800d08115de3b34080d5e0fe4355820b912c65b7467e0.png?auto=format",
+      "votes_count": 115,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "跨代码与业务资料理解改动的需求清楚，实际省时程度待验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "关系更新会影响判断可靠性，但介绍未给出维护方式。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把决策原因连到代码，适合借给有跨团队依赖的开发工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "跨团队改代码的人，需要看懂业务决策和其他团队的依赖。只看眼前的代码，可能漏掉改动的影响。",
+        "workflow": "将代码库、文档和业务知识汇入关系图，供团队和编程助手理解项目；也可用它审查改动、生成文档或辅助排障。",
+        "ai_value": "明确提到 AI SRE 辅助排障，也让编程助手共用项目知识。其他功能是否由 AI 完成，介绍没说。",
+        "differentiation": "把业务背景与代码关系一起提供，可能减少来回查资料；接入内部资料的权限顾虑可能让团队犹豫。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "知识以持续更新的关系图组织，支持与多种 AI 编程工具配合使用。",
+        "possible_approach": "如果自己做，可以先提取代码之间的调用关系，再把文档中的决策说明关联到相关代码；改动后重新检查这些连接。",
+        "tradeoffs": "难在让关系随代码一起更新。旧连接若没清掉，用户可能误判改动会影响哪些部分。",
+        "unknowns": "一次代码变更后，相关知识和依赖关系多久会更新？"
+      },
+      "transferable_insights": [
+        "做复杂项目的开发工具时，可把“为何这样改”的决策说明连到相关代码，帮助后来者理解。"
+      ],
+      "validation_questions": [
+        "改一处代码依赖关系，检查关系图是否同步反映变化。",
+        "用已记录的业务决策提问，检查接入的编程助手能否答对原因。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重把决策原因带进代码理解；若关系图跟不上改动，共享的背景反而可能误导审查。"
+    },
+    {
+      "id": "1393216",
+      "name": "Kelvin",
+      "name_zh": "Kelvin",
+      "tagline_zh": "手动设计电路板，也能用文字指令设计",
+      "description_zh": "Kelvin 是用 Rust 编程语言编写的开源电路板编辑器，代码对外公开，可读写电路设计软件 KiCad 10 的文件。在代理模式下，可以让 Claude Code 或 Codex 绘制原理图（元件连接关系图）、选择元件、为电路板布线，还能围绕电路板设计外壳。",
+      "intro_zh": "给硬件开发者用的电路板编辑器，可以手动画板，也可以用文字指令让 AI 协助设计。",
+      "url": "https://www.producthunt.com/products/kelvin-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/DVG7U5UJQXVNQF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/1707a1cc-67f3-420a-9e51-553d60b9eaf8.png?auto=format",
+      "votes_count": 109,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "手动画板与文字操作的场景清楚，实际省时仍待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "自动布线的正确性是具体问题，但介绍没说明检查办法。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "保留手动操作和既有文件格式，是可借用的具体做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "硬件开发者需要把元件连接关系落实成电路板走线，这些细节操作可能很费工。",
+        "workflow": "可手动编辑，也可在代理模式下用文字指令，让 Claude Code 或 Codex 画原理图、选元件、布线和设计外壳。",
+        "ai_value": "AI 代做具体设计操作，可能省去部分逐项编辑；不能据此认为生成的电路已经能正常工作。",
+        "differentiation": "可读写 KiCad 10 文件，已有项目可能不用重建；文件能否完整保留，会影响换用意愿。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "它是用 Rust 编写的开源编辑器，可读写 KiCad 10 文件。",
+        "possible_approach": "如果自己做，可以先让 AI 列出元件及其连接关系，再让编辑器画图、布线，最后核对连线。",
+        "tradeoffs": "难点是让布线符合原理图的连接关系；一旦接错，做出的板子可能无法工作。",
+        "unknowns": "介绍没说是否自带电路连接检查。"
+      },
+      "transferable_insights": [
+        "做专业编辑器时，可保留手动操作和常用文件格式，再加入文字指令，让用户不必为自动化放弃旧项目。"
+      ],
+      "validation_questions": [
+        "用连接关系已知的小电路试一次，检查生成布线有没有接错。",
+        "把已有的 KiCad 10 文件读入再保存，检查原有内容是否完整保留。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重沿用现有文件的可能；最关键的疑问是 AI 布线后，还需要花多少时间纠错。"
+    },
+    {
+      "id": "1394476",
+      "name": "ZipTwig",
+      "name_zh": "ZipTwig",
+      "tagline_zh": "在自己的域名上部署短链接服务",
+      "description_zh": "页面迁移后仍可保留同一短链接；服务可用 Docker（软件打包运行工具）配合 SQLite（轻量数据库）部署，也可部署到 Cloudflare Workers（云端运行代码的服务），使用自己的域名。可用 CLI（命令行工具）或 REST API（供软件调用的接口）修改目标地址、设置跳转规则，并选择记录哪些访问数据。",
+      "intro_zh": "给维护对外链接的开发者和运营用，在自有域名下管理短链接，让它继续指向迁移后的页面。",
+      "url": "https://www.producthunt.com/products/ziptwig?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/SBGB66UV5CD2M4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/7e09d7bd-fd7f-4652-a039-750547cc69f6.png?auto=format",
+      "votes_count": 91,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "页面迁移后不必重发短链接，价值清楚，但需要自行部署。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "改址后的跳转缓存值得检查，介绍未说明如何处理。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "固定入口与可变目标分开的做法，可用于长期对外发布的链接。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "维护文档或活动页的人，直接分享页面地址后，改址可能要到多个发布位置更新链接。",
+        "workflow": "在自有域名下部署服务，再用命令行或接口修改目标地址、设置跳转规则，并选择记录哪些访问数据。",
+        "ai_value": "介绍没提 AI，主要靠固定短链接和可修改的跳转设置改善体验。",
+        "differentiation": "把改址集中到一处处理，但小团队可能不愿为短链接多维护一项服务。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "支持 Docker 配合 SQLite 部署，也支持 Cloudflare Workers。",
+        "possible_approach": "如果自己做，可以先保存短链接与目标地址的对应关系，再在收到访问时按规则跳转，并只记录用户选定的访问字段。",
+        "tradeoffs": "浏览器可能记住旧的跳转结果，导致修改目标后，用户仍然打开旧页面。",
+        "unknowns": "哪些访问数据可以单独选择记录，介绍没有列出。"
+      },
+      "transferable_insights": [
+        "做长期对外发布的文档或下载入口时，可以把固定链接与可变目标分开，页面迁移时只改目标地址。"
+      ],
+      "validation_questions": [
+        "先访问一次短链接，再修改目标，用原浏览器重新打开，能否进入新页面？",
+        "设置只记录部分访问字段后，实际保存的数据是否包含未选字段？"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重能按需选择记录访问数据；但未选字段是否真的不被保存，还需要验证。"
+    },
+    {
+      "id": "1394253",
+      "name": "Spotyum",
+      "name_zh": "Spotyum",
+      "tagline_zh": "视频里看到想吃的菜？识别菜名，再点外卖或自己做",
+      "description_zh": "把 Instagram、TikTok、YouTube 或 Facebook 的美食视频，或照片、截图交给 Spotyum，它会识别菜名，选中后可打开已搜索该菜名的外卖应用，也可获取菜谱和购物清单。介绍称画面不必拍得完美；目前覆盖 14 个国家，免费、无需账号、无广告，暂时仅支持 Android，可从其网站下载。",
+      "intro_zh": "给刷美食视频却叫不出菜名的人用，识别菜品后可搜外卖，或查看菜谱自己做。",
+      "url": "https://www.producthunt.com/products/spotyum?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/CXDRGZ5OPS6GXS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/96479dd3-9dec-45bb-9afb-46e53b00c660.jpeg?auto=format",
+      "votes_count": 86,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "从认菜到搜索外卖的用途清楚，识别准确度待确认。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "菜名识别错误会影响后续结果，但实现细节未公开。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "把识别结果直接带入下一步搜索，可借给其他识物工具。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "刷到想吃却不认识的菜时，以前可能要去评论区问菜名，现在可以把视频交给它识别。",
+        "workflow": "分享视频，或提交照片、截图。选中识别出的菜后，可打开已搜索菜名的外卖应用，也可获取菜谱和购物清单。",
+        "ai_value": "介绍没提 AI，主要靠识别菜名，再连接外卖搜索或提供菜谱来改善体验。",
+        "differentiation": "把认菜和外卖搜索接在一起，少一次手动输入。但目前仅支持 Android，iPhone 用户暂时用不了。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "目前仅支持 Android，能接收视频、照片和截图；介绍没说具体用什么识别技术。",
+        "possible_approach": "如果自己做，可以先从视频取图并识别菜名，再用菜名打开外卖搜索，或查找菜谱和所需食材。",
+        "tradeoffs": "外观相近的菜可能认错，后面的外卖搜索和菜谱也会跟着偏，用户可能得重新找。",
+        "unknowns": "覆盖的 14 个国家分别支持哪些外卖应用，介绍没有列出。"
+      },
+      "transferable_insights": [
+        "做识物工具时，可以让用户点选识别结果后直接打开搜索，省去记名字和重新输入。"
+      ],
+      "validation_questions": [
+        "用已知菜名的截图测试，检查识别结果是否正确。",
+        "选中一道菜后，检查自己常用的外卖应用是否已显示该菜名的搜索结果。"
       ],
       "category": "社交生活",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我看重的是不用手动输入陌生菜名；但本地外卖应用是否支持，会直接决定这一步能否省下。"
+    },
+    {
+      "id": "1394449",
+      "name": "Hum",
+      "name_zh": "Hum",
+      "tagline_zh": "让你的 AI 代理彼此沟通",
+      "description_zh": "Hum 为你的 AI 代理提供共同沟通和协调的空间。产品称，通过房间、任务交接和明确的文件归属，代理能了解彼此在做什么，避免重复工作和互相覆盖修改。",
+      "intro_zh": "给同时使用多个 AI 代理（自动执行任务的程序）的人用，让代理沟通进度、交接工作并明确文件分工。",
+      "url": "https://www.producthunt.com/products/hum-9?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/B6HV4FIV2R34GN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/3924b403-86d7-4870-8e9f-2bcece005e6d.jpeg?auto=format",
+      "votes_count": 82,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "重复劳动和修改冲突的问题明确，但实际能减少多少返工尚未验证。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "文件交接涉及具体的写入冲突问题，但介绍没有说明如何处理。"
+        },
+        "transferability": {
+          "score": 4,
+          "reason": "让任务交接同时包含文件责任，是多执行者协作工具可借用的做法。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "同一项目由多个代理并行处理时，它们可能不知道彼此在做什么，导致重复劳动或互相改掉结果。",
+        "workflow": "让代理在共享房间中沟通，通过交接传递工作，并明确文件由谁负责。介绍未展示具体设置过程。",
+        "ai_value": "Hum 帮助 AI 代理共享工作信息，未说明它本身是否用 AI 自动分配任务。",
+        "differentiation": "它把沟通、交接和文件分工放在一起。现有代理要改动多少才能接入，可能影响用户换用的意愿。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "介绍明确提到房间、任务交接和文件归属，没说具体实现技术。",
+        "possible_approach": "如果自己做，可以先记录各代理的进度和文件负责人，再让交接同步更新这两项；写文件前检查该代理是否仍有权修改。",
+        "tradeoffs": "最容易出错的是交接后旧代理仍在写文件，导致新代理刚做的修改被覆盖。",
+        "unknowns": "文件归属只是提示，还是能阻止其他代理写入？"
+      },
+      "transferable_insights": [
+        "做多个程序共同处理项目的工具时，可让任务交接同时说明文件负责人，方便接手者确认自己能改哪些文件。"
+      ],
+      "validation_questions": [
+        "让两个代理同时修改同一文件，检查是否会互相覆盖。",
+        "交接一个未完成任务，检查接手代理能否获知当前进度。"
+      ],
+      "category": "开发工具",
+      "overall_suggestion": "优先研究",
+      "overall_reason": "我更看重它把协作分工落实到具体文件；但文件归属能否真正限制冲突写入，是最影响判断的问题。"
+    },
+    {
+      "id": "1394603",
+      "name": "DevRevenue",
+      "name_zh": "DevRevenue",
+      "tagline_zh": "为 Chrome 扩展收费，无需自建后端（服务器上处理业务的程序）",
+      "description_zh": "产品已经有人使用，下一步是提供让用户愿意付费的选择。它支持订阅、终身许可和免费试用，款项进入开发者自己的 Stripe（支付服务）账户。",
+      "intro_zh": "面向准备为 Chrome 扩展收费的开发者，帮助他们提供试用和购买选项，并收取款项。",
+      "url": "https://www.producthunt.com/products/devrevenue?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "website": "https://www.producthunt.com/r/Z6I45XWTEOVKUB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
+      "image_url": "https://ph-files.imgix.net/launch-image-uploads/59e68baf-4df5-433e-9522-3120f8b0404f/3312397748ddcfe5ffe5018d4d407aa93f2cf99cdbd34b1c1facdd28ae18ee11.png?auto=format",
+      "votes_count": 84,
+      "scores": {
+        "product_value": {
+          "score": 4,
+          "reason": "收费对象和支持的方式很明确，免自建后端也对应具体工作。"
+        },
+        "technical_insight": {
+          "score": 3,
+          "reason": "付款与扩展使用权限如何同步值得关注，但介绍没有交代实现。"
+        },
+        "transferability": {
+          "score": 3,
+          "reason": "让卖家用自己的账户收款可以借用，但接入条件尚不明确。"
+        }
+      },
+      "product_analysis": {
+        "target_problem": "Chrome 扩展开发者准备收费时，除了开发功能，还要处理收款、试用期限和订阅规则。",
+        "workflow": "开发者可提供订阅、终身许可或免费试用，收入进入自己的 Stripe 账户。介绍未给出具体接入步骤。",
+        "ai_value": "介绍没提 AI，主要靠现成的收费功能来减少开发工作。",
+        "differentiation": "它主打不用为收费另建后端。若已有收费系统，重新接入的工作量可能让人不愿换。"
+      },
+      "technical_analysis": {
+        "disclosed_facts": "标语称无需自建后端，款项进入开发者自己的 Stripe 账户。",
+        "possible_approach": "如果自己做，可以先用 Stripe 收款，再记录每位用户能用哪些付费功能，让扩展检查后开放功能。",
+        "tradeoffs": "难点是付款状态与使用权限保持同步；一旦更新失败，已付款的用户可能仍被锁在付费功能之外。",
+        "unknowns": "介绍没说如何把付款人对应到扩展里的用户。"
+      },
+      "transferable_insights": [
+        "做插件或数字素材销售工具时，可以让卖家用自己的支付账户收款，产品负责提供试用和收费选项。"
+      ],
+      "validation_questions": [
+        "完成一次付款后，检查同一用户的付费功能是否正确开放。",
+        "让免费试用到期，检查付费功能是否按预期停止开放。"
+      ],
+      "category": "开发工具",
       "overall_suggestion": "值得参考",
-      "overall_reason": "我更看重“记住对方在意的事”这一步，它给下一次联系提供了具体内容；但完成一次关怀需要额外做多少操作，还不清楚。"
-    },
-    {
-      "id": "1392298",
-      "name": "0security",
-      "name_zh": "0security",
-      "tagline_zh": "Open source AI agents that find and fix security holes",
-      "description_zh": "0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
-      "intro_zh": "",
-      "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/4c374ce9-3c28-4b88-ba73-618715ed7207.jpeg?auto=format",
-      "votes_count": 183,
-      "scores": {
-        "product_value": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "technical_insight": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "transferability": {
-          "score": null,
-          "reason": "分析生成失败"
-        }
-      },
-      "product_analysis": {},
-      "technical_analysis": {},
-      "transferable_insights": [],
-      "validation_questions": [],
-      "category": "",
-      "overall_suggestion": "生成失败",
-      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
-      "scoring_error": "Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "id": "1391715",
-      "name": "Stem Fission by Meta",
-      "name_zh": "Stem Fission by Meta",
-      "tagline_zh": "Split any song into vocals, drums, bass and the rest",
-      "description_zh": "Stem Fission is an open-source model from Meta that takes a finished song and splits it into four tracks: vocals, drums, bass and other instruments. Use the large model for the best quality, or the small one, which runs around 40x faster. A third model removes reverb from isolated vocals. Run it with one command on your own GPU, or try a community demo in your browser. Code and weights are free under the MIT license.",
-      "intro_zh": "",
-      "url": "https://www.producthunt.com/products/meta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "website": "https://www.producthunt.com/r/TZNYQAQTRIBRV6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A++%E7%A7%8B%E8%8A%9D%E9%80%89%E9%A2%98%E7%AB%99+%28ID%3A+293818%29",
-      "image_url": "https://ph-files.imgix.net/launch-image-uploads/1e881836-ca36-495e-ab1a-b22712120c5d/0e47be412be62e798bb5da338e35fb925aeacff293384d7e2fd37017b7de7f6e.jpeg?auto=format",
-      "votes_count": 71,
-      "scores": {
-        "product_value": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "technical_insight": {
-          "score": null,
-          "reason": "分析生成失败"
-        },
-        "transferability": {
-          "score": null,
-          "reason": "分析生成失败"
-        }
-      },
-      "product_analysis": {},
-      "technical_analysis": {},
-      "transferable_insights": [],
-      "validation_questions": [],
-      "category": "",
-      "overall_suggestion": "生成失败",
-      "overall_reason": "产品分析生成失败，暂无法判断研究价值",
-      "scoring_error": "Unterminated string starting at: line 4 column 21 (char 96)"
+      "overall_reason": "我最看重少维护一套收费后端；但付款后如何准确开通扩展权限，资料还没说明。"
     }
   ]
 }
